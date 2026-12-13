@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+	<!--===== Chimera Side Turret =====-->
+	
+	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
+		<defName>GW_Chimera_HeavyBolter</defName>
+		<label>Chimera Heavy Bolter</label>
+		<description>A turret-mounted twin-linked heavy bolter used on the Chimera. Fires 0.998 cal bolts.</description>
+		<turretType>Rotatable</turretType>
+		<shotSound>Shot_Autocannon</shotSound>
+		<projectile>GW_Bullet_HeavyBolter</projectile>
+		<reloadTimer>7.8</reloadTimer>
+		<warmUpTimer>1.0</warmUpTimer>
+		<magazineCapacity>100</magazineCapacity>
+		<chargePerAmmoCount>2</chargePerAmmoCount>
+		<genericAmmo>true</genericAmmo>
+		
+		<autoSnapTargeting>false</autoSnapTargeting>
+		<rotationSpeed>2.0</rotationSpeed>
+		<projectileOffset>1.0</projectileOffset>
+		<maxRange>28.9</maxRange>
+		<attachProjectileFlag>GW_Tank</attachProjectileFlag>
+		<fireModes>
+				<li>
+					<shotsPerBurst>5</shotsPerBurst>
+					<ticksBetweenShots>5</ticksBetweenShots>
+					<ticksBetweenBursts>30</ticksBetweenBursts>
+					<accuracyTouch>0.9</accuracyTouch>
+					<accuracyShort>0.85</accuracyShort>
+					<accuracyMedium>0.65</accuracyMedium>
+					<accuracyLong>0.55</accuracyLong>
+					<label>Single</label>
+					<texPath>UI/Gizmos/FireRate_Single</texPath>
+				</li>
+				<li>
+					<shotsPerBurst>10</shotsPerBurst>
+					<ticksBetweenShots>5</ticksBetweenShots>
+					<ticksBetweenBursts>30</ticksBetweenBursts>
+					<accuracyTouch>0.75</accuracyTouch>
+					<accuracyShort>0.65</accuracyShort>
+					<accuracyMedium>0.45</accuracyMedium>
+					<accuracyLong>0.35</accuracyLong>
+					<label>Burst</label>
+					<texPath>UI/Gizmos/FireRate_Burst</texPath>
+				</li>
+				<li>
+					<shotsPerBurst>25</shotsPerBurst>
+					<ticksBetweenShots>5</ticksBetweenShots>
+					<ticksBetweenBursts>45</ticksBetweenBursts>
+					<accuracyTouch>0.60</accuracyTouch>
+					<accuracyShort>0.60</accuracyShort>
+					<accuracyMedium>0.40</accuracyMedium>
+					<accuracyLong>0.25</accuracyLong>
+					<label>Auto</label>
+					<texPath>UI/Gizmos/FireRate_Auto</texPath>
+				</li>
+		</fireModes>
+		<gizmoIconTexPath>Things/Vehicles/Chimera/Chimera_CannonSide</gizmoIconTexPath>
+		<graphicData>
+			<texPath>Things/Vehicles/Chimera/Chimera_CannonSide</texPath>
+			<graphicClass>Vehicles.Graphic_Turret</graphicClass>
+			<shaderType>CutoutComplexPattern</shaderType>
+			<drawSize>(1.75, 1.75)</drawSize>
+		</graphicData>
+		<ammunition>
+			<thingDefs>
+				<li>GW_HeavyBolterNonCE</li>
+			</thingDefs>
+		</ammunition>
+	</Vehicles.VehicleTurretDef>
+	
+	<!--===== Chimera Main Turret =====-->
+	
+	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
+		<defName>GW_Chimera_MainBolter</defName>
+		<label>Chimera Heavy Bolter Main</label>
+		<description>ToDo.</description>
+		<turretType>Rotatable</turretType>
+		<shotSound>Shot_Autocannon</shotSound>
+		<projectile>GW_Bullet_HeavyBolter</projectile>
+		<reloadTimer>7.8</reloadTimer>
+		<warmUpTimer>1.0</warmUpTimer>
+		<magazineCapacity>200</magazineCapacity>
+		<chargePerAmmoCount>2</chargePerAmmoCount>
+		<genericAmmo>true</genericAmmo>
+		
+		<autoSnapTargeting>false</autoSnapTargeting>
+		<rotationSpeed>2.0</rotationSpeed>
+		<projectileOffset>1.0</projectileOffset>
+		<maxRange>28.9</maxRange>
+		<attachProjectileFlag>GW_Tank</attachProjectileFlag>
+		<fireModes>
+				<li>
+					<shotsPerBurst>5</shotsPerBurst>
+					<ticksBetweenShots>5</ticksBetweenShots>
+					<ticksBetweenBursts>30</ticksBetweenBursts>
+					<accuracyTouch>0.9</accuracyTouch>
+					<accuracyShort>0.85</accuracyShort>
+					<accuracyMedium>0.65</accuracyMedium>
+					<accuracyLong>0.55</accuracyLong>
+					<label>Single</label>
+					<texPath>UI/Gizmos/FireRate_Single</texPath>
+				</li>
+				<li>
+					<shotsPerBurst>10</shotsPerBurst>
+					<ticksBetweenShots>5</ticksBetweenShots>
+					<ticksBetweenBursts>30</ticksBetweenBursts>
+					<accuracyTouch>0.75</accuracyTouch>
+					<accuracyShort>0.65</accuracyShort>
+					<accuracyMedium>0.45</accuracyMedium>
+					<accuracyLong>0.35</accuracyLong>
+					<label>Burst</label>
+					<texPath>UI/Gizmos/FireRate_Burst</texPath>
+				</li>
+				<li>
+					<shotsPerBurst>25</shotsPerBurst>
+					<ticksBetweenShots>5</ticksBetweenShots>
+					<ticksBetweenBursts>45</ticksBetweenBursts>
+					<accuracyTouch>0.60</accuracyTouch>
+					<accuracyShort>0.60</accuracyShort>
+					<accuracyMedium>0.40</accuracyMedium>
+					<accuracyLong>0.25</accuracyLong>
+					<label>Auto</label>
+					<texPath>UI/Gizmos/FireRate_Auto</texPath>
+				</li>
+		</fireModes>
+		<gizmoIconTexPath>Things/Vehicles/Chimera/Turret/Chimera_Bolter_Turret</gizmoIconTexPath>
+		<graphicData>
+			<texPath>Things/Vehicles/Chimera/Turret/Chimera_Bolter_Turret</texPath>
+			<graphicClass>Vehicles.Graphic_Turret</graphicClass>
+			<shaderType>CutoutComplexPattern</shaderType>
+			<drawSize>(5, 5)</drawSize>
+		</graphicData>
+		<ammunition>
+			<thingDefs>
+				<li>GW_HeavyBolterNonCE</li>
+			</thingDefs>
+		</ammunition>
+	</Vehicles.VehicleTurretDef>
+	
+	<!--===== Chimera Main Turret Melta =====-->
+	<ThingDef ParentName="GW_LaserBullet" Class="VEF.Weapons.LaserBeamDef">
+        <defName>GW_HOI_Chimera_LascanonShot</defName>
+        <label>lascannon shot</label>
+        <description>An heavily charged beam of focused light fired from a lascannon.</description>
+		<projectile>
+            <damageDef>LasgunBeam</damageDef>
+            <damageAmountBase>60</damageAmountBase>
+            <armorPenetrationBase>1.2</armorPenetrationBase>
+            <stoppingPower>1</stoppingPower>
+            <speed>1000</speed>
+        </projectile>
+		<modExtensions />
+    </ThingDef>
+	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
+		<defName>GW_Chimera_MainLaser</defName>
+		<label>Multi-laser</label>
+		<description>Chimera multi-laser is a turret-mounted energy weapon that fires rapid, concentrated laser beams, effective against infantry and lightly armored targets.</description>
+		<turretType>Rotatable</turretType>
+		<shotSound>GW_Multi_Melta_Gun_Sound</shotSound>
+		<projectile>GW_HOI_Chimera_LascanonShot</projectile>
+		<reloadTimer>6.0</reloadTimer>
+		<warmUpTimer>1.0</warmUpTimer>
+		<magazineCapacity>20</magazineCapacity>
+		<chargePerAmmoCount>1</chargePerAmmoCount>
+		<genericAmmo>true</genericAmmo>
+		
+		<autoSnapTargeting>false</autoSnapTargeting>
+		<rotationSpeed>2.0</rotationSpeed>
+		<!-- <projectileOffset>1.0</projectileOffset> -->
+		<minRange>2</minRange>
+		<maxRange>15.9</maxRange>
+		<attachProjectileFlag>GW_Tank</attachProjectileFlag>
+		<fireModes>
+			<li>
+				<shotsPerBurst>15</shotsPerBurst>
+				<ticksBetweenShots>2</ticksBetweenShots>
+				<ticksBetweenBursts>20</ticksBetweenBursts>
+				<accuracyTouch>0.85</accuracyTouch>
+				<accuracyShort>0.75</accuracyShort>
+				<accuracyMedium>0.55</accuracyMedium>
+				<accuracyLong>0.35</accuracyLong>
+				<label>Burst</label>
+				<texPath>UI/Gizmos/FireRate_Burst</texPath>
+			</li>
+		</fireModes>
+		<gizmoIconTexPath>Things/Vehicles/Chimera/Turret/Chimera_Lasgun_Turret</gizmoIconTexPath>
+		<graphicData>
+			<texPath>Things/Vehicles/Chimera/Turret/Chimera_Lasgun_Turret</texPath>
+			<graphicClass>Vehicles.Graphic_Turret</graphicClass>
+			<shaderType>CutoutComplexPattern</shaderType>
+			<drawSize>(5, 5)</drawSize>
+		</graphicData>
+		<ammunition>
+			<thingDefs>
+				<li>GW_LascannonammoNonCE</li>
+			</thingDefs>
+		</ammunition>
+	</Vehicles.VehicleTurretDef>
+	
+	<!--===== Chimera Sponsor Turret =====-->
+	
+	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
+		<defName>GW_Chimera_Sponsor</defName>
+		<label>Chimera Sponson</label>
+		<description>A sponson mounted heavy bolter turrets.</description>
+		<turretType>Rotatable</turretType>
+		<shotSound>Shot_Autocannon</shotSound>
+		<projectile>GW_Bullet_HeavyBolter</projectile>
+		<reloadTimer>7.8</reloadTimer>
+		<warmUpTimer>1.0</warmUpTimer>
+		<magazineCapacity>200</magazineCapacity>
+		<chargePerAmmoCount>2</chargePerAmmoCount>
+		<genericAmmo>true</genericAmmo>
+		
+		<autoSnapTargeting>false</autoSnapTargeting>
+		<rotationSpeed>2.0</rotationSpeed>
+		<projectileOffset>1.0</projectileOffset>
+		<maxRange>28.9</maxRange>
+		<attachProjectileFlag>GW_Tank</attachProjectileFlag>
+		<fireModes>
+				<li>
+					<shotsPerBurst>5</shotsPerBurst>
+					<ticksBetweenShots>5</ticksBetweenShots>
+					<ticksBetweenBursts>30</ticksBetweenBursts>
+					<accuracyTouch>0.9</accuracyTouch>
+					<accuracyShort>0.85</accuracyShort>
+					<accuracyMedium>0.65</accuracyMedium>
+					<accuracyLong>0.55</accuracyLong>
+					<label>Single</label>
+					<texPath>UI/Gizmos/FireRate_Single</texPath>
+				</li>
+				<li>
+					<shotsPerBurst>10</shotsPerBurst>
+					<ticksBetweenShots>5</ticksBetweenShots>
+					<ticksBetweenBursts>30</ticksBetweenBursts>
+					<accuracyTouch>0.75</accuracyTouch>
+					<accuracyShort>0.65</accuracyShort>
+					<accuracyMedium>0.45</accuracyMedium>
+					<accuracyLong>0.35</accuracyLong>
+					<label>Burst</label>
+					<texPath>UI/Gizmos/FireRate_Burst</texPath>
+				</li>
+				<li>
+					<shotsPerBurst>25</shotsPerBurst>
+					<ticksBetweenShots>5</ticksBetweenShots>
+					<ticksBetweenBursts>45</ticksBetweenBursts>
+					<accuracyTouch>0.60</accuracyTouch>
+					<accuracyShort>0.60</accuracyShort>
+					<accuracyMedium>0.40</accuracyMedium>
+					<accuracyLong>0.25</accuracyLong>
+					<label>Auto</label>
+					<texPath>UI/Gizmos/FireRate_Auto</texPath>
+				</li>
+		</fireModes>
+		<gizmoIconTexPath>Things/Vehicles/Chimera/Chimera_CannonSide</gizmoIconTexPath>
+		<graphicData>
+			<texPath>Things/Vehicles/Chimera/Chimera_CannonSide</texPath>
+			<graphicClass>Vehicles.Graphic_Turret</graphicClass>
+			<shaderType>CutoutComplexPattern</shaderType>
+			<drawSize>(1, 1)</drawSize>
+		</graphicData>
+		<ammunition>
+			<thingDefs>
+				<li>GW_HeavyBolterNonCE</li>
+			</thingDefs>
+		</ammunition>
+	</Vehicles.VehicleTurretDef>
+
+</Defs>

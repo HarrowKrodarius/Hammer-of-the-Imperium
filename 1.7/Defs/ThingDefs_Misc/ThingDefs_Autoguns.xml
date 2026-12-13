@@ -1,0 +1,342 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+    <ThingDef ParentName="BaseBullet">
+        <defName>GW_HOI_Bullet_AutoGun</defName>
+        <label>autogun bullet</label>
+        <graphicData>
+            <texPath>Things/Projectile/Bullet_Small</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <projectile>
+            <damageDef>Bullet</damageDef>
+            <damageAmountBase>20</damageAmountBase>
+            <speed>70</speed>
+        </projectile>
+    </ThingDef>
+
+    <ThingDef ParentName="BaseBullet">
+        <defName>GW_HOI_Bullet_Autopistolgrim</defName>
+        <label>autopistol round</label>
+        <graphicData>
+            <texPath>Things/Projectile/Bullet_Small</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <projectile>
+            <damageDef>Bullet</damageDef>
+            <damageAmountBase>12</damageAmountBase>
+            <speed>55</speed>
+        </projectile>
+    </ThingDef>
+
+            <!-- Autoguns -->
+
+    <ThingDef Abstract="true" ParentName="BaseHumanMakeableGun" Name="GW_HOI_AutogunBase">
+        <graphicData>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <recipeMaker>
+            <researchPrerequisite>GW_Autoguns</researchPrerequisite>
+            <displayPriority>420</displayPriority>
+			<recipeUsers Inherit="False">
+				<li>HP_AM_MilitarumFabricationBench</li>
+			</recipeUsers>
+        </recipeMaker>
+        <thingSetMakerTags>
+            <li>RewardStandardQualitySuper</li>
+        </thingSetMakerTags>
+        <tradeTags>
+            <li>HPAutoguns</li>
+        </tradeTags>
+        <weaponTags>
+            <li>HP_Autogun</li>
+        </weaponTags>
+    </ThingDef>
+
+        <!-- Agripinaa MKII -->
+
+    <ThingDef ParentName="GW_HOI_AutogunBase">
+        <defName>GW_HOI_Gun_Agripinaamkii</defName>
+        <label>Autogun Agripinaa MK II</label>
+        <description>A semi-automatic autogun, similar to an assault rifle, that fires caseless solid-slug rounds. Compared to the assault rifles of modern rimworlds, these more advanced weapons boast greater damage, armor penetration, and range.</description>
+        <graphicData>
+            <texPath>Weapons/GW_HOI_AutogunSemi</texPath>
+        </graphicData>
+        <soundInteract>Interact_Rifle</soundInteract>
+        <recipeMaker>
+            <skillRequirements>
+                <Crafting>6</Crafting>
+            </skillRequirements>
+        </recipeMaker>
+        <statBases>
+            <WorkToMake>5000</WorkToMake>
+            <Mass>3.6</Mass>
+            <AccuracyTouch>0.55</AccuracyTouch>
+            <AccuracyShort>0.72</AccuracyShort>
+            <AccuracyMedium>0.66</AccuracyMedium>
+            <AccuracyLong>0.58</AccuracyLong>
+            <RangedWeapon_Cooldown>1.6</RangedWeapon_Cooldown>
+        </statBases>
+        <costList>
+            <Steel>75</Steel>
+            <ComponentIndustrial>8</ComponentIndustrial>
+        </costList>
+        <verbs>
+            <li>
+                <verbClass>Verb_Shoot</verbClass>
+                <hasStandardCommand>true</hasStandardCommand>
+                <defaultProjectile>GW_HOI_Bullet_AutoGun</defaultProjectile>
+                <warmupTime>1.0</warmupTime>
+                <range>34</range>
+                <burstShotCount>3</burstShotCount>
+                <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+                <soundCast>GW_AM_Gun_Agripinaamkii</soundCast>
+                <soundCastTail>GunTail_Medium</soundCastTail>
+                <muzzleFlashScale>9</muzzleFlashScale>
+            </li>
+        </verbs>
+        <weaponTags>
+            <li>AssaultRifle</li>
+        </weaponTags>
+        <tools>
+            <li>
+                <label>stock</label>
+                <capacities>
+                <li>Blunt</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>2</cooldownTime>
+            </li>
+            <li>
+                <label>barrel</label>
+                <capacities>
+                <li>Blunt</li>
+                <li>Poke</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>2</cooldownTime>
+            </li>
+        </tools>
+    </ThingDef>
+ 
+  <!-- ====================== Tanker Agripinaa MKII ===================== -->
+
+    <ThingDef ParentName="GW_HOI_AutogunBase">
+        <defName>GW_HOI_Gun_Agripinaamkiitanker</defName>
+        <label>Autogun U90</label>
+        <description>A fully-automatic autogun, similar to a submachine gun, at fires caseless solid-slug rounds. Compared to the submachine guns of modern rimworlds, these more advanced weapons boast greater damage, armor penetration, and range.</description>
+        <graphicData>
+            <texPath>Weapons/GW_HOI_AutogunAuto</texPath>
+        </graphicData>
+        <soundInteract>Interact_Rifle</soundInteract>
+        <recipeMaker>
+            <skillRequirements>
+                <Crafting>6</Crafting>
+            </skillRequirements>
+        </recipeMaker>
+        <statBases>
+            <WorkToMake>7000</WorkToMake>
+            <Mass>3.2</Mass>
+            <AccuracyTouch>0.70</AccuracyTouch>
+            <AccuracyShort>0.75</AccuracyShort>
+            <AccuracyMedium>0.40</AccuracyMedium>
+            <AccuracyLong>0.30</AccuracyLong>
+            <RangedWeapon_Cooldown>1.60</RangedWeapon_Cooldown>
+        </statBases>
+        <costList>
+            <Steel>60</Steel>
+            <ComponentIndustrial>7</ComponentIndustrial>
+        </costList>
+        <verbs>
+            <li>
+                <verbClass>Verb_Shoot</verbClass>
+                <hasStandardCommand>true</hasStandardCommand>
+                <defaultProjectile>GW_HOI_Bullet_AutoGun</defaultProjectile>
+                <warmupTime>1.0</warmupTime>
+                <range>26</range>
+                <burstShotCount>3</burstShotCount>
+                <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+                <soundCast>GW_AM_Gun_Agripinaamkii</soundCast>
+                <soundCastTail>GunTail_Medium</soundCastTail>
+                <muzzleFlashScale>9</muzzleFlashScale>
+            </li>
+        </verbs>
+        <weaponClasses>
+            <li>ShortShots</li>
+            <li>RangedHeavy</li>
+        </weaponClasses>
+        <weaponTags>
+            <li>ShortShots</li>
+        </weaponTags>
+        <tools>
+            <li>
+                <label>stock</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>2</cooldownTime>
+            </li>
+            <li>
+                <label>barrel</label>
+                <capacities>
+                    <li>Blunt</li>
+                    <li>Poke</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>2</cooldownTime>
+            </li>
+        </tools>
+    </ThingDef>
+  
+  <!-- ====================== Militarum Shotgun  ===================== -->
+  
+    <ThingDef ParentName="GW_HOI_AutogunBase">
+        <defName>GW_HOI_Shotgun</defName>
+        <label>Militarum shotgun</label>
+        <description>A pump-action shotgun used by some regiments of the Astra Militarum and the Navis Imperialis. These weapons are harder-hitting than typical shotguns found on the rimworlds. While this is a more improvised ar barebones model, better equipped regiments possess unique and improved shotguns.</description>
+        <possessionCount>1</possessionCount>
+        <graphicData>
+            <drawSize>0.8</drawSize>
+            <texPath>Weapons/GW_HOI_AutoShotgun</texPath>
+        </graphicData>
+        <soundInteract>Interact_Shotgun</soundInteract>
+        <weaponClasses>
+            <li>ShortShots</li>
+        </weaponClasses>
+        <weaponTags>
+            <li>ShortShots</li>
+        </weaponTags>
+        <statBases>
+            <WorkToMake>12000</WorkToMake>
+            <Mass>4</Mass>
+            <AccuracyTouch>0.80</AccuracyTouch>
+            <AccuracyShort>0.85</AccuracyShort>
+            <AccuracyMedium>0.40</AccuracyMedium>
+            <AccuracyLong>0.20</AccuracyLong>
+            <RangedWeapon_Cooldown>1.8</RangedWeapon_Cooldown>
+            <MarketValue>600</MarketValue>
+        </statBases>
+        <costList>
+            <Steel>70</Steel>
+            <ComponentIndustrial>3</ComponentIndustrial>
+        </costList>
+        <recipeMaker>
+            <skillRequirements>
+                <Crafting>6</Crafting>
+            </skillRequirements>
+            <displayPriority>430</displayPriority>
+        </recipeMaker>
+        <verbs>
+            <li>
+                <verbClass>Verb_Shoot</verbClass>
+                <hasStandardCommand>true</hasStandardCommand>
+                <defaultProjectile>Bullet_Shotgun</defaultProjectile>
+                <warmupTime>0.65</warmupTime>
+                <range>15</range>
+                <burstShotCount>6</burstShotCount>
+				<ticksBetweenBurstShots>0</ticksBetweenBurstShots>
+                <soundCast>Shot_Shotgun</soundCast>
+                <soundCastTail>GunTail_Heavy</soundCastTail>
+                <muzzleFlashScale>9</muzzleFlashScale>
+      </li>
+        </verbs>
+        <tools>
+            <li>
+                <label>stock</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>2</cooldownTime>
+                <armorPenetration>0.13</armorPenetration>
+            </li>
+            <li>
+                <label>barrel</label>
+                <capacities>
+                    <li>Blunt</li>
+                    <li>Poke</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>2</cooldownTime>
+                <armorPenetration>0.13</armorPenetration>
+            </li>
+        </tools>
+    </ThingDef>
+
+	<!--===== Ripper gun =====-->
+	
+	<!-- <ThingDef ParentName="GW_HOI_AutogunBase"> -->
+        <!-- <defName>GW_HOI_Gun_Rippergun</defName> -->
+        <!-- <label>Ripper Gun</label> -->
+        <!-- <description>A heavy automatic shotgun used by Ogryns of the Astra Militarum. A rough-and-ready design that excels in close combat, this is about as complex as Ogryn weaponry can get. \n\nRipper guns are built solidly to withstand the rough handling of its unintelligent user. This includes being used as a club to bludgeon the nearest enemy to death.</description> -->
+        <!-- <possessionCount>1</possessionCount> -->
+        <!-- <graphicData> -->
+            <!-- <drawSize>1.2</drawSize> -->
+            <!-- <texPath>Weapons/GW_HOI_AH_RipperGun</texPath> -->
+        <!-- </graphicData> -->
+        <!-- <soundInteract>Interact_Shotgun</soundInteract> -->
+        <!-- <weaponClasses> -->
+            <!-- <li>ShortShots</li> -->
+        <!-- </weaponClasses> -->
+        <!-- <weaponTags> -->
+            <!-- <li>ShortShots</li> -->
+            <!-- <li>GW_Rippergun</li> -->
+        <!-- </weaponTags> -->
+        <!-- <statBases> -->
+            <!-- <Mass>4.3</Mass> -->
+            <!-- <WorkToMake>10000</WorkToMake> -->
+            <!-- <AccuracyTouch>0.70</AccuracyTouch> -->
+            <!-- <AccuracyShort>0.60</AccuracyShort> -->
+            <!-- <AccuracyMedium>0.40</AccuracyMedium> -->
+            <!-- <AccuracyLong>0.20</AccuracyLong> -->
+            <!-- <RangedWeapon_Cooldown>2.5</RangedWeapon_Cooldown> -->
+            <!-- <MarketValue>450</MarketValue> -->
+        <!-- </statBases> -->
+        <!-- <costList> -->
+            <!-- <Steel>60</Steel> -->
+            <!-- <ComponentIndustrial>4</ComponentIndustrial> -->
+        <!-- </costList> -->
+        <!-- <recipeMaker> -->
+            <!-- <researchPrerequisite>GW_AM_OgrynIntegration</researchPrerequisite> -->
+            <!-- <skillRequirements> -->
+                <!-- <Crafting>5</Crafting> -->
+            <!-- </skillRequirements> -->
+            <!-- <displayPriority>430</displayPriority> -->
+        <!-- </recipeMaker> -->
+        <!-- <verbs> -->
+            <!-- <li Class="Shotgunz.Verb_Properties_Shotgunz"> -->
+                <!-- <verbClass>Shotgunz.Verb_Shoot_Shotgunz</verbClass> -->
+                <!-- <hasStandardCommand>true</hasStandardCommand> -->
+                <!-- <defaultProjectile>GW_HOI_ShotgunPellet</defaultProjectile> -->
+                <!-- <warmupTime>0.8</warmupTime> -->
+                <!-- <range>12</range> -->
+                <!-- <burstShotCount>3</burstShotCount> -->
+                <!-- <soundCast>Shot_Shotgun</soundCast> -->
+                <!-- <soundCastTail>GunTail_Heavy</soundCastTail> -->
+                <!-- <muzzleFlashScale>10</muzzleFlashScale> -->
+                <!-- <pellets>5</pellets> -->
+      <!-- </li> -->
+        <!-- </verbs> -->
+        <!-- <tools> -->
+            <!-- <li> -->
+                <!-- <label>stock</label> -->
+                <!-- <capacities> -->
+                    <!-- <li>Blunt</li> -->
+                <!-- </capacities> -->
+                <!-- <power>9</power> -->
+                <!-- <cooldownTime>2</cooldownTime> -->
+                <!-- <armorPenetration>0.13</armorPenetration> -->
+            <!-- </li> -->
+            <!-- <li> -->
+                <!-- <label>barrel</label> -->
+                <!-- <capacities> -->
+                    <!-- <li>Blunt</li> -->
+                    <!-- <li>Poke</li> -->
+                <!-- </capacities> -->
+                <!-- <power>9</power> -->
+                <!-- <cooldownTime>2</cooldownTime> -->
+                <!-- <armorPenetration>0.13</armorPenetration> -->
+            <!-- </li> -->
+        <!-- </tools> -->
+    <!-- </ThingDef> -->
+</Defs>

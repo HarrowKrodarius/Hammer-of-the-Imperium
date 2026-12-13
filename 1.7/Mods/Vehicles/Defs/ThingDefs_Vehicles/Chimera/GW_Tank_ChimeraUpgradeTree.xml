@@ -1,0 +1,592 @@
+<Defs>
+
+	<Vehicles.UpgradeTreeDef>
+		<defName>GW_HOI_Chimera_UpgradeTree</defName>
+		
+		<nodes>
+			<li>
+				<key>ImprovedEngine</key>
+				<label>Improved Engine</label>
+				<description>Monthly updates with costs, production and access to the management tables for council members. Fuel consumption increased + Mov. speed + Accel. Speed.</description>
+				
+				<icon>Things/Item/Resource/VehicleParts/Vehicle_Engine</icon>
+				
+				<work>2000</work>
+				<ingredients>
+					<Steel>100</Steel>
+					<HP_Ceramite>100</HP_Ceramite>
+					<ComponentIndustrial>4</ComponentIndustrial>
+				</ingredients>
+				
+				<gridCoordinate>(10, 16)</gridCoordinate>
+				<drawSize>(80, 80)</drawSize>
+				
+				<upgrades>
+					<li Class = "Vehicles.StatUpgrade">
+						<statCategories>
+							<li>
+								<def>FuelConsumptionRate</def>
+								<value>2</value>
+							</li>
+						</statCategories>
+						<vehicleStats>
+							<li MayRequire="oskarpotocki.vanillavehiclesexpanded">
+								<def>AccelerationRate</def>
+								<value>0.03</value>
+							</li>
+							<li>
+								<def>MoveSpeed</def>
+								<value>2</value>
+							</li>
+						</vehicleStats>
+					</li>
+				</upgrades>	
+			</li>
+			<li>
+				<key>ImprovedAspiration</key>
+				<label>Improved aspiration</label>
+				<description>Adapted filters and aspiration system to the planetary surface. Acceleration + minor mov. Speed.</description>
+				
+				<icon>Things/Item/Resource/VehicleParts/Vehicle_Exhaust</icon>
+				
+				<work>2000</work>
+				<ingredients>
+					<Steel>100</Steel>
+					<HP_Ceramite>100</HP_Ceramite>
+					<ComponentIndustrial>4</ComponentIndustrial>
+				</ingredients>
+				
+				<gridCoordinate>(15, 16)</gridCoordinate>
+				<drawSize>(80, 80)</drawSize>
+				
+				<upgrades>
+					<li Class = "Vehicles.StatUpgrade">
+						<statCategories>
+							<li>
+								<def>FuelConsumptionRate</def>
+								<value>2</value>
+							</li>
+						</statCategories>
+						<vehicleStats>
+							<li MayRequire="oskarpotocki.vanillavehiclesexpanded">
+								<def>AccelerationRate</def>
+								<value>0.03</value>
+							</li>
+							<li>
+								<def>MoveSpeed</def>
+								<value>2</value>
+							</li>
+						</vehicleStats>
+					</li>
+				</upgrades>	
+			</li>
+			<li>
+				<key>ImprovedArmor</key>
+				<label>Improved Armor</label>
+				<description>Increased inner and platings and armor. Blunt &amp; Sharp armor + weight increase.</description>
+				
+				<icon>Things/Vehicles/Chimera/TurretPlatform/Chimera_TurretPlatform_south</icon>
+				
+				<work>2000</work>
+				<ingredients>
+					<Steel>100</Steel>
+					<HP_Ceramite>100</HP_Ceramite>
+					<ComponentIndustrial>4</ComponentIndustrial>
+				</ingredients>
+				
+				<gridCoordinate>(20, 16)</gridCoordinate>
+				<drawSize>(80, 80)</drawSize>
+				
+				<upgrades>
+					<li Class = "Vehicles.StatUpgrade">
+						<stats>
+							<li>
+								<def>ArmorRating_Blunt</def>
+								<value>0.25</value>
+							</li>
+							<li>
+								<def>ArmorRating_Sharp</def>
+								<value>0.25</value>
+							</li>
+						</stats>
+						<vehicleStats>
+							<li>
+								<def>Mass</def>
+								<value>10</value>
+							</li>
+							<li>
+								<def>MoveSpeed</def>
+								<value>1</value>
+							</li>
+						</vehicleStats>
+					</li>
+				</upgrades>	
+			</li>
+			<li>
+				<key>DozerBlade</key>
+				<label>Dozer blade</label>
+				<description>Initially designed for moving large quantities of earth, these heavy-duty ceramite blades serve as additional reinforcement, rendering an already resilient tank into a bulwark of steel and fury. In the event that munitions run dry, then these blades allow the tank to serve as an impromptu battering ram</description>
+				
+				<icon>Things/Vehicles/LemanRuss/DozerBlade/GW_HOI_LemanRuss_Dozer_east</icon>
+				
+				<work>2000</work>
+				<ingredients>
+					<Steel>100</Steel>
+					<HP_Ceramite>100</HP_Ceramite>
+					<ComponentIndustrial>4</ComponentIndustrial>
+				</ingredients>
+				
+				<gridCoordinate>(10, 21)</gridCoordinate>
+				<drawSize>(80, 80)</drawSize>
+				
+				<upgrades>
+					<li Class = "Vehicles.StatUpgrade">
+						<stats>
+							<li>
+								<def>ArmorRating_Blunt</def>
+								<value>0.25</value>
+							</li>
+							<li>
+								<def>ArmorRating_Sharp</def>
+								<value>0.25</value>
+							</li>
+						</stats>
+						<vehicleStats>
+							<li>
+								<def>Mass</def>
+								<value>10</value>
+							</li>
+							<li>
+								<def>MoveSpeed</def>
+								<value>1</value>
+							</li>
+						</vehicleStats>
+					</li>
+				</upgrades>	
+				
+				<graphicOverlays>
+					<li>
+						<graphicData>
+							<texPath>Things/Vehicles/LemanRuss/DozerBlade/GW_HOI_LemanRuss_Dozer</texPath>
+							<graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+							<drawOffsetEast>(0,0,0.4)</drawOffsetEast>
+							<drawOffsetWest>(0,0,0.4)</drawOffsetWest>
+							<drawOffsetSouth>(0,0.1,0)</drawOffsetSouth>
+							<drawSize>(5,5)</drawSize>
+							<layer>1</layer>
+							<shaderType>CutoutComplexPattern</shaderType>
+						</graphicData>
+					</li>
+				</graphicOverlays>
+			</li>
+			<li>
+				<key>ImprovedTrack</key>
+				<label>Improved Track</label>
+				<description>The standard issue tracks for the Chimera, and generally found on most light Imperial tracked vehicles, they allow it to cross a variety of terrain, including water</description>
+				
+				<icon>Things/Vehicles/Chimera/Wheels/Chimera_TankTreads_east</icon>
+				
+				<work>2000</work>
+				<ingredients>
+					<Steel>100</Steel>
+					<HP_Ceramite>100</HP_Ceramite>
+					<ComponentIndustrial>4</ComponentIndustrial>
+				</ingredients>
+				
+				<gridCoordinate>(15, 21)</gridCoordinate>
+				<drawSize>(80, 80)</drawSize>
+				
+				<upgrades>
+					<li Class = "Vehicles.StatUpgrade">
+						<vehicleStats>
+							<li>
+								<def>Mass</def>
+								<value>100</value>
+							</li>
+							<li>
+								<def>MoveSpeed</def>
+								<value>-3</value>
+							</li>
+						</vehicleStats>
+					</li>
+					<li Class = "Vehicles.VehicleUpgrade">
+						<health>
+							<li>
+								<key>FrontArmorPlating</key>
+								<value>100</value>
+							</li>
+						</health>
+					</li>
+				</upgrades>	
+			</li>
+			<li>
+				<key>ChimeraTurretMount</key>
+				<label>Turret mount</label>
+				<description>Chimera turret mount is a rotating weapon platform that allows various armaments to engage targets with flexible aiming and 360-degree coverage.</description>
+				<icon>Things/Vehicles/Chimera/TurretPlatform/Chimera_TurretPlatform_south</icon>
+				
+				<work>2000</work>
+				<ingredients>
+					<Steel>100</Steel>
+					<HP_Ceramite>100</HP_Ceramite>
+					<ComponentIndustrial>4</ComponentIndustrial>
+				</ingredients>
+				
+				<gridCoordinate>(5, 16)</gridCoordinate>
+				<drawSize>(80, 80)</drawSize>
+				
+				<graphicOverlays>
+					<li>
+						<graphicData>
+							<texPath>Things/Vehicles/Chimera/TurretPlatform/Chimera_TurretPlatform</texPath>
+							<graphicClass>Vehicles.Graphic_Vehicle</graphicClass>
+							<drawOffset>(0,0,0)</drawOffset>
+							<drawSize>(5,5)</drawSize>
+							<layer>1</layer>
+							<shaderType>CutoutComplexPattern</shaderType>
+						</graphicData>
+					</li>
+				</graphicOverlays>
+			</li>
+			<li>
+				<key>ChimeraHullFlamer</key>
+				<label>Hull Flamer</label>
+				<description>Forward hull-mounted weapon upgrade\n\nUsing promethium fuel, it projects a spray of volatile chemicals that, when ignited, produce a massive jet of flame that burns and clings to anything it touches. They are generally employed in anti-infantry roles.\n\n&lt;color=#bb8f04&gt;Ammo:&lt;/color&gt; Chemfuel</description>
+				<disableIfUpgradeNodesEnabled />
+				<icon>Things/Vehicles/LemanRuss/SponsonGuns/GW_HOI_LemanRuss_SponsonTurret_HeavyFlamers</icon>
+				
+				<work>2000</work>
+				<ingredients>
+					<Steel>100</Steel>
+					<GW_VehicleCannon>1</GW_VehicleCannon>
+					<HP_Ceramite>100</HP_Ceramite>
+					<ComponentIndustrial>4</ComponentIndustrial>
+				</ingredients>
+				
+				<gridCoordinate>(10, 6)</gridCoordinate>
+				<drawSize>(80, 80)</drawSize>
+				
+				<upgrades>
+					<li Class="Vehicles.TurretUpgrade">
+						<turrets>
+							<li>
+								<turretDef>GW_Vehicle_HeavyFlamer</turretDef>
+								<renderProperties>
+									<north>(-0.53, 1.5)</north>
+									<south>(0.53, -1.5)</south>
+									<east>(1.5, 0.7)</east>
+									<west>(-1.5, -0.35)</west>
+								</renderProperties>
+								<gizmoLabel>Front Turret</gizmoLabel>
+								<angleRestricted>(-85, 85)</angleRestricted>
+								<aimPieOffset>(0, 0)</aimPieOffset>
+								<drawLayer>1</drawLayer>
+								<key>frontMountedTurret</key>
+							</li>
+						</turrets>
+						<removeTurrets>
+							<li>frontMountedTurret</li>
+						</removeTurrets>
+					</li>
+				</upgrades>
+			</li>
+			<li>
+				<key>ChimeraHeavyBolterUpgrade</key>
+				<label>Heavy bolter turret</label>
+				<description>Chimera heavy bolter is a turret-mounted, rapid-fire projectile weapon, designed to suppress infantry and light vehicles with sustained fire.</description>
+				<disableIfUpgradeNodesEnabled>
+					<li>ChimeraMultiMeltaUpgrade</li>
+					<li>ChimeraMultiAutocannonUpgrade</li>
+					<li>ChimeraInfernalCannonUpgrade</li>
+				</disableIfUpgradeNodesEnabled>
+				<prerequisiteNodes>
+					<li>ChimeraTurretMount</li>
+				</prerequisiteNodes>
+				<icon>Things/Vehicles/Chimera/Turret/Chimera_Bolter_Turret</icon>
+				
+				<work>2000</work>
+				<ingredients>
+					<Steel>100</Steel>
+					<GW_VehicleCannon>1</GW_VehicleCannon>
+					<HP_Ceramite>100</HP_Ceramite>
+					<ComponentIndustrial>4</ComponentIndustrial>
+				</ingredients>
+				
+				<gridCoordinate>(10, 11)</gridCoordinate>
+				<drawSize>(80, 80)</drawSize>
+				
+				<upgrades>
+					<li Class="Vehicles.TurretUpgrade">
+						<turrets>
+							<li>
+								<turretDef>GW_Chimera_MainBolter</turretDef>
+								<renderProperties>
+									<north>(0.2, 0.9)</north>
+									<south>(-0.2, -0.5)</south>
+									<east>(0.3, 0.1)</east>
+									<west>(-0.3, 0.7)</west>
+								</renderProperties>
+								<gizmoLabel>Main Turret</gizmoLabel>
+								<angleRestricted/>
+								<aimPieOffset>(0, 1.75)</aimPieOffset>
+								<drawLayer>3</drawLayer>
+								<key>mainTurret</key>
+							</li>
+						</turrets>
+					</li>
+				</upgrades>
+			</li>
+			<li>
+				<key>ChimeraMultiLaserUpgrade</key>
+				<label>Multi-laser turret</label>
+				<description>Chimera multi-laser is a turret-mounted energy weapon that fires rapid, concentrated laser beams, effective against infantry and lightly armored targets.</description>
+				<disableIfUpgradeNodesEnabled>
+					<li>ChimeraHeavyBolterUpgrade</li>
+					<li>ChimeraMultiAutocannonUpgrade</li>
+					<li>ChimeraInfernalCannonUpgrade</li>
+				</disableIfUpgradeNodesEnabled>
+				<prerequisiteNodes>
+					<li>ChimeraTurretMount</li>
+				</prerequisiteNodes>
+				<icon>Things/Vehicles/Chimera/Turret/Chimera_Lasgun_Turret</icon>
+				
+				<work>2000</work>
+				<ingredients>
+					<Steel>100</Steel>
+					<GW_VehicleCannon>1</GW_VehicleCannon>
+					<HP_Ceramite>100</HP_Ceramite>
+					<ComponentIndustrial>4</ComponentIndustrial>
+				</ingredients>
+				
+				<gridCoordinate>(5, 11)</gridCoordinate>
+				<drawSize>(80, 80)</drawSize>
+				
+				<upgrades>
+					<li Class="Vehicles.TurretUpgrade">
+						<turrets>
+							<li>
+								<turretDef>GW_Chimera_MainLaser</turretDef>
+								<renderProperties>
+									<north>(0.2, 0.9)</north>
+									<south>(-0.2, -0.5)</south>
+									<east>(0.3, 0.1)</east>
+									<west>(-0.3, 0.7)</west>
+								</renderProperties>
+								<gizmoLabel>Main Turret</gizmoLabel>
+								<angleRestricted/>
+								<aimPieOffset>(0, 1.75)</aimPieOffset>
+								<drawLayer>3</drawLayer>
+								<key>mainTurret</key>
+							</li>
+						</turrets>
+					</li>
+				</upgrades>
+			</li>
+			<!-- <li> -->
+				<!-- <key>ChimeraMultiAutocannonUpgrade</key> -->
+				<!-- <label>Autocannon turret</label> -->
+				<!-- <description>Chimera autocannon turret is a rotating, rapid-fire weapon platform that delivers high-velocity shells, effective against infantry and lightly armored vehicles.</description> -->
+				<!-- <disableIfUpgradeNodesEnabled> -->
+					<!-- <li>ChimeraHeavyBolterUpgrade</li> -->
+					<!-- <li>ChimeraMultiLaserUpgrade</li> -->
+					<!-- <li>ChimeraInfernalCannonUpgrade</li> -->
+				<!-- </disableIfUpgradeNodesEnabled> -->
+				<!-- <prerequisiteNodes> -->
+					<!-- <li>ChimeraTurretMount</li> -->
+				<!-- </prerequisiteNodes> -->
+				<!-- <icon>Things/Vehicles/Chimera/Turret/Chimera_Lasgun_Turret</icon> -->
+				
+				<!-- <work>2000</work> -->
+				<!-- <ingredients> -->
+					<!-- <Steel>100</Steel> -->
+					<!-- <GW_VehicleCannon>1</GW_VehicleCannon> -->
+					<!-- <HP_Ceramite>100</HP_Ceramite> -->
+					<!-- <ComponentIndustrial>4</ComponentIndustrial> -->
+				<!-- </ingredients> -->
+				
+				<!-- <gridCoordinate>(20, 11)</gridCoordinate> -->
+				<!-- <drawSize>(80, 80)</drawSize> -->
+				
+				<!-- <upgrades> -->
+					<!-- <li Class="Vehicles.TurretUpgrade"> -->
+						<!-- <turrets> -->
+							<!-- <li> -->
+								<!-- <turretDef>GW_Chimera_MainLaser</turretDef> -->
+								<!-- <renderProperties> -->
+									<!-- <north>(0.2, 0.9)</north> -->
+									<!-- <south>(-0.2, -0.5)</south> -->
+									<!-- <east>(0.3, 0.1)</east> -->
+									<!-- <west>(-0.3, 0.7)</west> -->
+								<!-- </renderProperties> -->
+								<!-- <gizmoLabel>Main Turret</gizmoLabel> -->
+								<!-- <angleRestricted/> -->
+								<!-- <aimPieOffset>(0, 1.75)</aimPieOffset> -->
+								<!-- <drawLayer>3</drawLayer> -->
+								<!-- <key>mainTurret</key> -->
+							<!-- </li> -->
+						<!-- </turrets> -->
+					<!-- </li> -->
+				<!-- </upgrades> -->
+			<!-- </li> -->
+			<!-- <li> -->
+				<!-- <key>ChimeraInfernalCannonUpgrade</key> -->
+				<!-- <label>Inferno turret</label> -->
+				<!-- <description>Chimera inferno turret is a rotating flamethrower weapon, projecting streams of fire to clear infantry and light obstacles in close-range combat.</description> -->
+				<!-- <disableIfUpgradeNodesEnabled> -->
+					<!-- <li>ChimeraHeavyBolterUpgrade</li> -->
+					<!-- <li>ChimeraMultiLaserUpgrade</li> -->
+					<!-- <li>ChimeraMultiAutocannonUpgrade</li> -->
+				<!-- </disableIfUpgradeNodesEnabled> -->
+				<!-- <prerequisiteNodes> -->
+					<!-- <li>ChimeraTurretMount</li> -->
+				<!-- </prerequisiteNodes> -->
+				<!-- <icon>Things/Vehicles/Chimera/Turret/Chimera_Lasgun_Turret</icon> -->
+				
+				<!-- <work>2000</work> -->
+				<!-- <ingredients> -->
+					<!-- <Steel>100</Steel> -->
+					<!-- <GW_VehicleCannon>1</GW_VehicleCannon> -->
+					<!-- <HP_Ceramite>100</HP_Ceramite> -->
+					<!-- <ComponentIndustrial>4</ComponentIndustrial> -->
+				<!-- </ingredients> -->
+				
+				<!-- <gridCoordinate>(15, 11)</gridCoordinate> -->
+				<!-- <drawSize>(80, 80)</drawSize> -->
+				
+				<!-- <upgrades> -->
+					<!-- <li Class="Vehicles.TurretUpgrade"> -->
+						<!-- <turrets> -->
+							<!-- <li> -->
+								<!-- <turretDef>GW_Chimera_MainLaser</turretDef> -->
+								<!-- <renderProperties> -->
+									<!-- <north>(0.2, 0.9)</north> -->
+									<!-- <south>(-0.2, -0.5)</south> -->
+									<!-- <east>(0.3, 0.1)</east> -->
+									<!-- <west>(-0.3, 0.7)</west> -->
+								<!-- </renderProperties> -->
+								<!-- <gizmoLabel>Main Turret</gizmoLabel> -->
+								<!-- <angleRestricted/> -->
+								<!-- <aimPieOffset>(0, 1.75)</aimPieOffset> -->
+								<!-- <drawLayer>3</drawLayer> -->
+								<!-- <key>mainTurret</key> -->
+							<!-- </li> -->
+						<!-- </turrets> -->
+					<!-- </li> -->
+				<!-- </upgrades> -->
+			<!-- </li> -->
+			<li>
+				<key>SideSponsonUpgrade</key>
+				<label>Side-Bolters</label>
+				<description>Chimera sponson bolter turrets are side-mounted rapid-fire weapons, ideal for engaging infantry and light threats along the vehicle’s flanks.</description>
+				<icon>Things/Vehicles/Chimera/Chimera_CannonSide</icon>
+				<work>5000</work>
+				<gridCoordinate>(20, 21)</gridCoordinate>
+				<drawSize>(80, 80)</drawSize>
+				<disableIfUpgradeNodesEnabled/>
+				<upgrades>
+					<li Class="Vehicles.TurretUpgrade">
+						<turrets>
+							<li>
+								<turretDef>GW_Chimera_Sponsor</turretDef>
+								<renderProperties>
+									<north>(0.75, -1.55)</north>
+									<south>(-0.75, 1.85)</south>
+									<east>(-1.7, -0.35)</east>
+									<west>(1.7, 1.1)</west>
+								</renderProperties>
+								<drawLayer>2</drawLayer>
+								<gizmoLabel>side bolter 1</gizmoLabel>
+								<angleRestricted/>
+								<aimPieOffset>(0.0, 0.2)</aimPieOffset>
+								<angleRestricted>(45,135)</angleRestricted>
+								<key>sideSponsonA</key>
+							</li>
+							<li>
+								<turretDef>GW_Chimera_Sponsor</turretDef>
+								<renderProperties>
+									<north>(0.75, -0.85)</north>									
+									<south>(-0.75, 1.15)</south>
+									<east>(-1.05, -0.35)</east>
+									<west>(1.05, 1.1)</west>
+								</renderProperties>
+								<drawLayer>2</drawLayer>
+								<gizmoLabel>side bolter 2</gizmoLabel>
+								<angleRestricted/>
+								<aimPieOffset>(0.0, 0.2)</aimPieOffset>
+								<angleRestricted>(45,135)</angleRestricted>
+								<key>sideSponsonB</key>
+							</li>
+							<li>
+								<turretDef>GW_Chimera_Sponsor</turretDef>
+								<renderProperties>
+									<north>(0.75, -0.2)</north>
+									<south>(-0.75, 0.5)</south>
+									<east>(-0.4, -0.35)</east>
+									<west>(0.4, 1.1)</west>
+								</renderProperties>
+								<drawLayer>2</drawLayer>
+								<gizmoLabel>side bolter 3</gizmoLabel>
+								<angleRestricted/>
+								<aimPieOffset>(0.0, 0.2)</aimPieOffset>
+								<angleRestricted>(45,135)</angleRestricted>
+								<key>sideSponsonC</key>
+							</li>
+							<li>
+								<turretDef>GW_Chimera_Sponsor</turretDef>
+								<renderProperties>
+									<north>(-0.75, -1.55)</north>
+									<south>(0.75, 1.85)</south>
+									<east>(-1.7, 1.1)</east>
+									<west>(1.7, -0.35)</west>
+								</renderProperties>
+								<drawLayer>2</drawLayer>
+								<gizmoLabel>side bolter 4</gizmoLabel>
+								<angleRestricted/>
+								<aimPieOffset>(0.0, 0.2)</aimPieOffset>
+								<angleRestricted>(-135,-45)</angleRestricted>
+								<key>sideSponsonD</key>
+							</li>
+							<li>
+								<turretDef>GW_Chimera_Sponsor</turretDef>
+								<renderProperties>
+									<north>(-0.75, -0.85)</north>
+									<south>(0.75, 1.15)</south>
+									<east>(-1.05, 1.1)</east>
+									<west>(1.05, -0.35)</west>
+								</renderProperties>
+								<drawLayer>2</drawLayer>
+								<gizmoLabel>side bolter 5</gizmoLabel>
+								<angleRestricted/>
+								<aimPieOffset>(0.0, 0.2)</aimPieOffset>
+								<angleRestricted>(-135,-45)</angleRestricted>
+								<key>sideSponsonE</key>
+							</li>
+							<li>
+								<turretDef>GW_Chimera_Sponsor</turretDef>
+								<renderProperties>
+									<north>(-0.75, -0.2)</north>
+									<south>(0.75, 0.5)</south>
+									<east>(-0.4, 1.1)</east>
+									<west>(0.4, -0.35)</west>
+								</renderProperties>
+								<drawLayer>2</drawLayer>
+								<gizmoLabel>side bolter 6</gizmoLabel>
+								<angleRestricted/>
+								<aimPieOffset>(0.0, 0.2)</aimPieOffset>
+								<angleRestricted>(-135,-45)</angleRestricted>
+								<key>sideSponsonF</key>
+							</li>
+						</turrets>
+					</li>
+				</upgrades>
+				<ingredients>
+					<Steel>100</Steel>
+					<GW_VehicleCannon>6</GW_VehicleCannon>
+					<HP_Ceramite>100</HP_Ceramite>
+					<ComponentIndustrial>4</ComponentIndustrial>
+				</ingredients>
+			</li>
+		</nodes>
+	</Vehicles.UpgradeTreeDef>
+
+</Defs>

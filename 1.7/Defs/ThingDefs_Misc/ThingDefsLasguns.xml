@@ -1,0 +1,405 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+    <ThingDef ParentName="BaseBullet">
+        <defName>GW_HOI_Bullet_Lasgun</defName>
+        <label>Laser</label>
+        <description>a laser</description>
+        <graphicData>
+            <texPath>Things/Projectiles/Las_Bolt</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+	        <drawSize>2</drawSize>
+        </graphicData>
+        <projectile>
+            <damageDef>LasgunBeam</damageDef>
+            <damageAmountBase>15</damageAmountBase>
+            <armorPenetrationBase>0.30</armorPenetrationBase>
+            <stoppingPower>0.5</stoppingPower>
+            <speed>200</speed>
+        </projectile>
+        <modExtensions>
+        </modExtensions>
+    </ThingDef>
+
+<!-- ====================== Lasgun Bases  ===================== -->
+
+    <ThingDef Abstract="true" Name="GW_HOI_LasgunBase" ParentName="BaseHumanMakeableGun">
+        <techLevel>Spacer</techLevel>
+        <graphicData>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <soundInteract>Interact_ChargeRifle</soundInteract>
+        <weaponTags>
+            <li>GW_AM_Lasgun</li>
+        </weaponTags>
+        <tradeTags>
+            <li>HPRanged</li>
+            <li>GW_AM_Lasguns</li>
+        </tradeTags>
+        <thingSetMakerTags>
+          <li>RewardStandardQualitySuper</li>
+        </thingSetMakerTags>
+        <recipeMaker>
+            <skillRequirements>
+                <Crafting>5</Crafting>
+            </skillRequirements>
+            <recipeUsers Inherit="false">
+                <li>HP_AM_MilitarumFabricationBench</li>
+            </recipeUsers>
+            <displayPriority>200</displayPriority>
+        </recipeMaker>
+    </ThingDef>
+
+<!-- ====================== Kantrael MG  ===================== -->
+
+    <ThingDef ParentName="GW_HOI_LasgunBase">
+        <defName>GW_HOI_Gun_Kantrael</defName>
+        <label>Lasgun Kantrael M36 pattern</label>
+        <description>The standard-issue lasgun of the Cadian Shock Troops, and widely copied by other Astra Militarum regiments. Lasguns fire a pulsed beam of laser light at the target, and are powered by rechargeable power packs. \n\nDuring one of the first deployments of Primaris Space Marines, one reckless Unnumbered Son decided to charge across open ground against a trench line of heretic Guardsmen. While their lasguns stood no chance of truly penetrating the Marine’s ceramite at first, each lasbolt dug a small pit in his armor. The Primaris Marine was essentially eroded to death in front of the Imperial battleline - a sobering sight for his peers, who now knew that even an Angel of Death can be cut down by mere mortals.</description>
+        <graphicData>
+            <texPath>Weapons/GW_HOI_CadianLasGun</texPath>
+        </graphicData>
+        <statBases>
+            <WorkToMake>7000</WorkToMake>
+            <Mass>3.5</Mass>
+            <AccuracyTouch>0.60</AccuracyTouch>
+            <AccuracyShort>0.80</AccuracyShort>
+            <AccuracyMedium>0.75</AccuracyMedium>
+            <AccuracyLong>0.60</AccuracyLong>
+            <RangedWeapon_Cooldown>1.00</RangedWeapon_Cooldown>
+            <MarketValue>400</MarketValue>
+        </statBases>
+        <costList>
+            <Steel>60</Steel>
+            <ComponentIndustrial>4</ComponentIndustrial>
+        </costList>
+        <weaponClasses>
+            <li>LongShots</li>
+        </weaponClasses>
+        <weaponTags>
+            <li>GW_HOI_CadianLasGun</li>
+            <li>SpacerGun</li>
+        </weaponTags>
+        <verbs>
+            <li>
+                <verbClass>Verb_Shoot</verbClass>
+                <hasStandardCommand>true</hasStandardCommand>
+                <defaultProjectile>GW_HOI_Bullet_Lasgun</defaultProjectile>
+                <warmupTime>1.00</warmupTime>
+                <range>30.0</range>
+                <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+                <burstShotCount>1</burstShotCount>
+                <soundCast>GW_AM_Gun_Kantrael</soundCast>
+                <soundCastTail>GunTail_Heavy</soundCastTail>
+                <muzzleFlashScale>12</muzzleFlashScale>
+            </li>
+        </verbs>
+		<recipeMaker>
+            <researchPrerequisite>GW_AM_MilitariumArmor</researchPrerequisite>
+		</recipeMaker>
+        <tools>
+            <li>
+                <label>stock</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>2</cooldownTime>
+                <armorPenetration>0.13</armorPenetration>
+            </li>
+            <li>
+                <label>barrel</label>
+                <capacities>
+                    <li>Blunt</li>
+                    <li>Poke</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>2</cooldownTime>
+                <armorPenetration>0.13</armorPenetration>
+            </li>
+        </tools>
+    </ThingDef>
+  
+  <!-- ====================== Kantrael MG Defender  ===================== -->
+
+       <ThingDef ParentName="BaseBullet">
+        <defName>GW_HOI_Bullet_Laspistol</defName>
+        <label>Laser</label>
+        <description>a laser</description>
+        <projectile>
+            <damageDef>LasgunBeam</damageDef>
+            <damageAmountBase>10</damageAmountBase>
+            <armorPenetrationBase>0.25</armorPenetrationBase>
+            <stoppingPower>0.3</stoppingPower>
+            <speed>1000</speed>
+        </projectile>
+        <graphicData>
+            <texPath>Things/Projectiles/Las_Bolt</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+	        <drawSize>2</drawSize>
+        </graphicData>
+        <modExtensions>
+        </modExtensions>
+    </ThingDef>
+  
+    <ThingDef ParentName="GW_HOI_LasgunBase">
+        <defName>GW_HOI_Gun_Kantraeldefender</defName>
+        <label>Kantrael MG Defender</label>
+        <description>A laspistol used by NCOs and officers of the Astra Militarum, particularly the Cadian Shock Troops. While its smaller size results in a lasbolt of lower power, its compactness makes it a useful sidearm. \n\nLasguns are often derided as “flashlights” - sometimes even by their own users. However, a Chaos Space Marine once made a wise observation - he who scoffs at the power of a lasgun has not charged across a field of a hundred of them.</description>
+        <graphicData>
+            <texPath>Weapons/GW_HOI_CadianLasPistol</texPath>
+        </graphicData>
+        <uiIconScale>1.5</uiIconScale>
+        <soundInteract>Interact_Autopistol</soundInteract>
+        <recipeMaker>
+		<researchPrerequisite>GW_AM_CadianShockTroops</researchPrerequisite>
+            <skillRequirements>
+                <Crafting>7</Crafting>
+            </skillRequirements>
+        </recipeMaker>
+        <weaponTags>
+            <li>SpacerGun</li>
+            <li>Autopistol</li>
+            <li>GW_HOI_CommissarRanged</li>
+        </weaponTags>
+        <weaponClasses>
+            <li>RangedLight</li>
+        </weaponClasses>
+        <statBases>
+            <WorkToMake>7000</WorkToMake>
+            <Mass>1.5</Mass>
+            <AccuracyTouch>0.85</AccuracyTouch>
+            <AccuracyShort>0.70</AccuracyShort>
+            <AccuracyMedium>0.35</AccuracyMedium>
+            <AccuracyLong>0.15</AccuracyLong>
+            <RangedWeapon_Cooldown>0.8</RangedWeapon_Cooldown>
+            <MarketValue>210</MarketValue>
+        </statBases>
+		<equippedStatOffsets>
+            <MoveSpeed>0.10</MoveSpeed>
+        </equippedStatOffsets>
+        <costList>
+            <Steel>30</Steel>
+            <ComponentIndustrial>1</ComponentIndustrial>
+        </costList>
+        <verbs>
+        <li>
+            <verbClass>Verb_Shoot</verbClass>
+            <hasStandardCommand>true</hasStandardCommand>
+            <defaultProjectile>GW_HOI_Bullet_Laspistol</defaultProjectile>
+            <warmupTime>0.3</warmupTime>
+            <range>20.0</range>
+            <soundCast>GW_AM_Gun_Kantraeldefender</soundCast>
+            <soundCastTail>GunTail_Heavy</soundCastTail>
+            <muzzleFlashScale>9</muzzleFlashScale>
+        </li>
+        </verbs>
+        <tools>
+            <li>
+                <label>stock</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>5</power>
+                <cooldownTime>2</cooldownTime>
+                <armorPenetration>0.13</armorPenetration>
+            </li>
+            <li>
+                <label>barrel</label>
+                <capacities>
+                    <li>Blunt</li>
+                    <li>Poke</li>
+                </capacities>
+                <power>5</power>
+                <cooldownTime>2</cooldownTime>
+                <armorPenetration>0.13</armorPenetration>
+            </li>
+        </tools>
+    </ThingDef>
+  
+  <!-- ====================== Ryza Hellgun  ===================== -->
+
+    <ThingDef ParentName="GW_LaserBullet" Class="VEF.Weapons.LaserBeamDef">
+        <defName>GW_HOI_Bullet_hellgun</defName>
+        <label>Laser</label>
+        <description>a laser</description>
+        <projectile>
+            <damageDef>Vaporize</damageDef>
+            <damageAmountBase>13</damageAmountBase>
+            <armorPenetrationBase>0.87</armorPenetrationBase>
+            <stoppingPower>0.75</stoppingPower>
+            <speed>1000</speed>
+        </projectile>
+        <modExtensions>
+        </modExtensions>
+    </ThingDef>
+
+    <ThingDef ParentName="GW_HOI_LasgunBase">
+        <defName>GW_HOI_Gun_Hellgun</defName>
+        <label>Hellgun Cadian pattern</label>
+        <description>Hellguns are a special type of high-powered lasgun, also known as a “hot-shot lasgun”. Instead of a standard power pack, hellguns feed from a backpack, allowing it to unleash a long burst of potent lasbolts. \n\nHellguns are generally seen only in the hands of elite Astra Militarum forces, such as the Tempestus Scions and the Cadian Kasrkin. Their superior penetration over normal lasguns gives hellguns a decent chance even against opponents wearing Power Armor.</description>
+        <graphicData>
+            <texPath>Weapons/GW_HOI_CadianHotshot</texPath>
+        </graphicData>
+        <statBases>
+            <WorkToMake>15000</WorkToMake>
+            <Mass>5</Mass>
+            <AccuracyTouch>0.60</AccuracyTouch>
+            <AccuracyShort>0.70</AccuracyShort>
+            <AccuracyMedium>0.40</AccuracyMedium>
+            <AccuracyLong>0.30</AccuracyLong>
+            <RangedWeapon_Cooldown>1.2</RangedWeapon_Cooldown>
+            <MarketValue>650</MarketValue>
+        </statBases>
+		<equippedStatOffsets>
+            <MoveSpeed>-0.10</MoveSpeed>
+        </equippedStatOffsets>
+        <recipeMaker>
+		<researchPrerequisite>GW_AM_TempestusScions</researchPrerequisite>
+            <skillRequirements>
+                <Crafting>9</Crafting>
+            </skillRequirements>
+        </recipeMaker>
+        <costList>
+            <Steel>75</Steel>
+            <ComponentIndustrial>5</ComponentIndustrial>
+        </costList>
+        <thingSetMakerTags>
+            <li>RewardStandardQualitySuper</li>
+        </thingSetMakerTags>
+        <weaponClasses>
+            <li>RangedHeavy</li>
+        </weaponClasses>
+        <weaponTags Inherit="False">
+            <li>SpacerGun</li>
+            <li>GW_AM_SpacerRanged</li>
+        </weaponTags>
+        <verbs>
+            <li>
+                <verbClass>Verb_Shoot</verbClass>
+                <hasStandardCommand>true</hasStandardCommand>
+                <defaultProjectile>GW_HOI_Bullet_hellgun</defaultProjectile>
+                <warmupTime>1.10</warmupTime>
+                <range>27.0</range>
+                <ticksBetweenBurstShots>7</ticksBetweenBurstShots>
+                <burstShotCount>3</burstShotCount>
+                <soundCast>GW_AM_Gun_Hellgun</soundCast>
+                <soundCastTail>GunTail_Heavy</soundCastTail>
+                <muzzleFlashScale>12</muzzleFlashScale>
+            </li>
+        </verbs>
+        <tools>
+            <li>
+                <label>stock</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>2</cooldownTime>
+                <armorPenetration>0.13</armorPenetration>
+            </li>
+            <li>
+                <label>barrel</label>
+                <capacities>
+                    <li>Blunt</li>
+                    <li>Poke</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>2</cooldownTime>
+                <armorPenetration>0.13</armorPenetration>
+            </li>
+        </tools>
+    </ThingDef>
+  
+  <!-- ====================== Longlas  ===================== -->
+
+  <ThingDef ParentName="BaseBullet">
+        <defName>GW_HOI_Bullet_Longlas</defName>
+        <label>Laser</label>
+        <description>a laser</description>
+        <projectile>
+            <damageDef>LasgunBeam</damageDef>
+            <damageAmountBase>27</damageAmountBase>
+            <armorPenetrationBase>0.45</armorPenetrationBase>
+            <stoppingPower>1</stoppingPower>
+            <speed>200</speed>
+        </projectile>
+        <graphicData>
+            <texPath>Things/Projectiles/Las_Bolt</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+	        <drawSize>2</drawSize>
+        </graphicData>
+        <modExtensions>
+        </modExtensions>
+    </ThingDef>
+
+    <ThingDef ParentName="GW_HOI_LasgunBase">
+        <defName>GW_HOI_Gun_Longlas</defName>
+        <label>Long-las Cadian pattern</label>
+        <description>A variant of the lasgun built for long-range combat, formally known as the “Sniper Variant Lasgun”. Longlas power packs are more expensive than a standard power pack, but the lasbolts they power are far more potent. \n\nRatlings, an abhuman subspecies, are generally not employed often by the Astra Militarum due to their lower strength and hedonistic attitude. However, their short stature makes them excellent snipers and infiltrators. \n\nHowever, ratlings are also well-known as black marketeers. Many Guardsmen in need of extra rations, alcohol, and a few weapons that fell off the back of a truck have found luck in buying from a nearby ratling entrepreneur.</description>
+        <graphicData>
+            <drawSize>1.2</drawSize>
+            <texPath>Weapons/GW_HOI_CadianLongLas</texPath>
+        </graphicData>
+        <statBases>
+            <WorkToMake>12000</WorkToMake>
+            <Mass>4</Mass>
+            <AccuracyTouch>0.40</AccuracyTouch>
+            <AccuracyShort>0.65</AccuracyShort>
+            <AccuracyMedium>0.88</AccuracyMedium>
+            <AccuracyLong>0.85</AccuracyLong>
+            <RangedWeapon_Cooldown>1.4</RangedWeapon_Cooldown>
+            <MarketValue>650</MarketValue>
+        </statBases>
+        <recipeMaker>
+            <researchPrerequisite>GW_Tanith1st</researchPrerequisite>
+        </recipeMaker>
+        <costList>
+            <Steel>75</Steel>
+            <ComponentIndustrial>5</ComponentIndustrial>
+        </costList>
+        <weaponClasses>
+            <li>LongShots</li>
+            <li>RangedHeavy</li>
+        </weaponClasses>
+        <weaponTags>
+            <li>SpacerGun</li>
+            <li>GW_AM_LongLas</li>
+        </weaponTags>
+        <verbs>
+            <li>
+                <verbClass>Verb_Shoot</verbClass>
+                <hasStandardCommand>true</hasStandardCommand>
+                <defaultProjectile>GW_HOI_Bullet_Longlas</defaultProjectile>
+                <warmupTime>2.2</warmupTime>
+                <range>40</range>
+                <ticksBetweenBurstShots>12</ticksBetweenBurstShots>
+                <burstShotCount>1</burstShotCount>
+                <soundCast>GW_AM_Gun_Longlas</soundCast>
+                <soundCastTail>GunTail_Heavy</soundCastTail>
+                <muzzleFlashScale>12</muzzleFlashScale>
+            </li>
+        </verbs>
+        <tools>
+            <li>
+                <label>stock</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>2</cooldownTime>
+                <armorPenetration>0.13</armorPenetration>
+            </li>
+            <li>
+                <label>barrel</label>
+                <capacities>
+                    <li>Blunt</li>
+                    <li>Poke</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>2</cooldownTime>
+                <armorPenetration>0.13</armorPenetration>
+            </li>
+        </tools>
+    </ThingDef>
+</Defs>

@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+    <ThingDef Abstract="true" ParentName="ApparelMakeableBase" Name="GW_HOI_OnSkinBase">
+    	<techLevel>Industrial</techLevel>
+        <graphicData>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>CutoutComplex</shaderType>
+            <drawSize>1.0</drawSize>
+        </graphicData>
+        <stuffCategories>
+            <li>Fabric</li>
+        </stuffCategories>
+        <thingCategories>
+            <li>Apparel</li>
+        </thingCategories>
+        <recipeMaker>
+            <recipeUsers Inherit="false">
+                <li>GW_AM_MilitarumArmorBench</li>
+            </recipeUsers>
+        </recipeMaker>
+		<uiIconScale>1.0</uiIconScale>
+        <tradeTags>
+            <li>HPOnSkin</li>
+            <li>GW_AM_OnSkin</li>
+        </tradeTags>
+        <statBases>
+            <Mass>0.3</Mass>
+            <EquipDelay>1.5</EquipDelay>
+        </statBases>
+        <apparel>
+            <useWornGraphicMask>true</useWornGraphicMask>		
+			<tags>
+				<li>RoyalTier2</li>
+			</tags>
+            <countsAsClothingForNudity>true</countsAsClothingForNudity>
+            <bodyPartGroups>
+                <li>Neck</li>
+                <li>Torso</li>
+                <li>Legs</li>
+                <li>Shoulders</li>
+                <li>Arms</li>
+            </bodyPartGroups>
+            <layers>
+                <li>OnSkin</li>
+            </layers>
+            <defaultOutfitTags>
+                <li>Soldier</li>
+            </defaultOutfitTags>
+        </apparel>
+		<!-- <modExtensions> -->
+			<!-- <li Class="VEF.Apparels.ApparelExtension"> -->
+                <!-- <isUnifiedApparel>true</isUnifiedApparel> -->
+				<!-- <hideHead>false</hideHead> -->
+            <!-- </li> -->
+	    <!-- </modExtensions> -->
+    </ThingDef>
+
+            <!-- Cadian Fatigues -->
+
+    <ThingDef ParentName="GW_HOI_OnSkinBase">
+        <defName>GW_HOI_Cadian_Fatigues</defName>
+        <label>Cadian fatigues</label>
+	    <description>Simple fatigues worn by all members of the Cadian Guard. The simple, cheap materials provide modest insulation from the elements but offer little protection in the face of bullets, blades, or teeth.</description>
+        <recipeMaker>
+            <researchPrerequisite>GW_AM_MilitariumArmor</researchPrerequisite>
+        </recipeMaker>
+        <graphicData>
+            <texPath>Things/Cadian/Onskin/GW_HOI_CadianFatigues_Male_south</texPath>
+        </graphicData>
+        <costStuffCount>80</costStuffCount>
+        <statBases>
+            <MaxHitPoints>150</MaxHitPoints>
+            <WorkToMake>8000</WorkToMake>
+			<Mass>1.5</Mass>
+            <StuffEffectMultiplierArmor>0.2</StuffEffectMultiplierArmor>
+            <StuffEffectMultiplierInsulation_Cold>0.3</StuffEffectMultiplierInsulation_Cold>
+            <StuffEffectMultiplierInsulation_Heat>0.2</StuffEffectMultiplierInsulation_Heat>
+            <MarketValue>150</MarketValue>
+        </statBases>
+		<equippedStatOffsets>
+			<WorkSpeedGlobal>0.05</WorkSpeedGlobal>
+		</equippedStatOffsets>
+        <apparel>
+            <wornGraphicPath>Things/Cadian/Onskin/GW_HOI_CadianFatigues</wornGraphicPath>
+			<developmentalStageFilter>Child,Adult</developmentalStageFilter>
+            <tags>
+                <li>40kCadianGuard</li>
+                <li>40kCadianUniform</li>
+            </tags>
+        </apparel>
+    </ThingDef>
+
+    <ThingDef ParentName="GW_HOI_OnSkinBase">
+        <defName>GW_HOI_Cadian_FatiguesGreen</defName>
+        <label>Cadian fatigues(green)</label>
+	    <description>Simple fatigues worn by all members of the Cadian Guard. The simple, cheap materials provide modest insulation from the elements but offer little protection in the face of bullets, blades, or teeth.</description>
+        <recipeMaker>
+            <researchPrerequisite>GW_AM_MilitariumArmor</researchPrerequisite>
+        </recipeMaker>
+        <graphicData>
+            <texPath>Things/Cadian/Onskin/CadianFatigues_Male_south</texPath>
+        </graphicData>
+        <costStuffCount>80</costStuffCount>
+        <statBases>
+            <MaxHitPoints>150</MaxHitPoints>
+            <WorkToMake>8000</WorkToMake>
+			<Mass>1.5</Mass>
+            <StuffEffectMultiplierArmor>0.2</StuffEffectMultiplierArmor>
+            <StuffEffectMultiplierInsulation_Cold>0.3</StuffEffectMultiplierInsulation_Cold>
+            <StuffEffectMultiplierInsulation_Heat>0.2</StuffEffectMultiplierInsulation_Heat>
+            <MarketValue>150</MarketValue>
+        </statBases>
+		<equippedStatOffsets>
+			<WorkSpeedGlobal>0.05</WorkSpeedGlobal>
+		</equippedStatOffsets>
+        <apparel>
+            <wornGraphicPath>Things/Cadian/Onskin/CadianFatigues</wornGraphicPath>
+            <tags>
+                <li>40kCadianGuard</li>
+                <li>40kCadianUniform</li>
+            </tags>
+        </apparel>
+    </ThingDef>
+
+    <ThingDef ParentName="GW_HOI_OnSkinBase">
+        <defName>GW_HOI_Cadian_CrewJumpsuit</defName>
+        <label>Cadian jumpsuit</label>
+	    <description>Rugged, flexible, single-piece fatigues. Its numerous pockets and tool-belts make it a favored outfit for Cadia's artillerists and tank crews.</description>
+        <recipeMaker>
+            <researchPrerequisite>GW_AM_MilitariumArmor</researchPrerequisite>
+        </recipeMaker>
+        <graphicData>
+            <texPath>Things/Cadian/Onskin/GW_HOI_CadianCrewJumpsuit_Male_south</texPath>
+            <shaderType>Cutout</shaderType>			
+        </graphicData>
+        <costStuffCount>80</costStuffCount>
+        <statBases>
+            <MaxHitPoints>150</MaxHitPoints>
+            <WorkToMake>8000</WorkToMake>
+			<Mass>1.5</Mass>
+            <StuffEffectMultiplierArmor>0.2</StuffEffectMultiplierArmor>
+            <StuffEffectMultiplierInsulation_Cold>0.3</StuffEffectMultiplierInsulation_Cold>
+            <StuffEffectMultiplierInsulation_Heat>0.2</StuffEffectMultiplierInsulation_Heat>
+            <MarketValue>150</MarketValue>
+        </statBases>
+		<equippedStatOffsets>
+			<WorkSpeedGlobal>0.05</WorkSpeedGlobal>
+		</equippedStatOffsets>
+        <apparel>
+            <wornGraphicPath>Things/Cadian/Onskin/GW_HOI_CadianCrewJumpsuit</wornGraphicPath>
+			<useWornGraphicMask>true</useWornGraphicMask>
+            <tags>
+                <li>40kCadianGuard</li>
+                <li>40kCadianUniform</li>
+            </tags>
+        </apparel>
+    </ThingDef>
+
+    <ThingDef ParentName="GW_HOI_OnSkinBase">
+        <defName>GW_HOI_CadianCommanderFatigues</defName>
+        <label>Cadian officer uniform</label>
+	    <description>Similar to standard fatigues, the Cadian officer's uniform sports a longer coat. While a modest change compared to the more ostentateous garb of other regimental officers, this uniform cuts an imposing figure, inspiring awe and obedience among the officer's subordinates.</description>
+        <recipeMaker>
+            <researchPrerequisite>GW_AM_MilitariumArmor</researchPrerequisite>
+        </recipeMaker>
+        <graphicData>
+            <texPath>Things/Cadian/Onskin/GW_HOI_CadianOfficerFatigues_Male_south</texPath>
+        </graphicData>
+        <costStuffCount>90</costStuffCount>
+        <statBases>
+            <MaxHitPoints>200</MaxHitPoints>
+            <WorkToMake>15000</WorkToMake>
+			<Mass>2</Mass>
+            <StuffEffectMultiplierArmor>0.3</StuffEffectMultiplierArmor>
+            <StuffEffectMultiplierInsulation_Cold>0.3</StuffEffectMultiplierInsulation_Cold>
+            <StuffEffectMultiplierInsulation_Heat>0.2</StuffEffectMultiplierInsulation_Heat>
+            <MarketValue>170</MarketValue>
+        </statBases>
+		<equippedStatOffsets>
+			<SocialImpact>0.10</SocialImpact>
+            <SlaveSuppressionOffset MayRequire="Ludeon.Rimworld.Ideology">0.05</SlaveSuppressionOffset>
+            <MentalBreakThreshold>0.05</MentalBreakThreshold>
+		</equippedStatOffsets>
+        <apparel>
+            <wornGraphicPath>Things/Cadian/Onskin/GW_HOI_CadianOfficerFatigues</wornGraphicPath>
+            <tags>
+                <li>40kCadianGuardOfficer</li>
+            </tags>
+        </apparel>
+    </ThingDef>
+
+	<!-- Commissar Uniform -->
+
+    <ThingDef ParentName="GW_HOI_OnSkinBase">
+        <defName>GW_HOI_CommissarUniform</defName>
+        <label>Cadian Commissar uniform</label>
+		<description>Trained in the offworld academy of the Schola Progenium, every Commisar is taught to command obedience by any means necessary. While some inspire awe through great deeds, most settle for commanding fear from the end of the bolter.</description>
+       <recipeMaker>
+            <researchPrerequisite>GW_AM_OfficersOfAM</researchPrerequisite>
+        </recipeMaker>
+        <graphicData>
+            <texPath>Things/Cadian/Onskin/GW_HOI_CadianCommissarUniform_Male_south</texPath>
+        </graphicData>
+        <costStuffCount>90</costStuffCount>
+        <equippedStatOffsets>
+            <SocialImpact>0.05</SocialImpact>
+			<SlaveSuppressionOffset MayRequire="Ludeon.Rimworld.Ideology">0.05</SlaveSuppressionOffset>
+        </equippedStatOffsets>	
+        <statBases>
+            <MaxHitPoints>250</MaxHitPoints>
+            <WorkToMake>8500</WorkToMake>
+			<MarketValue>200</MarketValue>
+			<Mass>1.5</Mass>
+            <StuffEffectMultiplierArmor>0.2</StuffEffectMultiplierArmor>
+            <StuffEffectMultiplierInsulation_Cold>0.5</StuffEffectMultiplierInsulation_Cold>
+            <StuffEffectMultiplierInsulation_Heat>0.3</StuffEffectMultiplierInsulation_Heat>
+        </statBases>
+        <apparel>
+            <wornGraphicPath>Things/Cadian/Onskin/GW_HOI_CadianCommissarUniform</wornGraphicPath>
+            <tags>
+                <li>40kCommissar</li>
+                <li>40kCommissarOnSkin</li>
+            </tags>
+        </apparel>
+    </ThingDef>
+</Defs>

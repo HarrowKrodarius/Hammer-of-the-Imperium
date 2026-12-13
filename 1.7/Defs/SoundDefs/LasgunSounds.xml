@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<SoundDef>
+		<defName>GW_AM_Gun_Kantrael</defName>
+		<context>MapOnly</context>
+		<eventNames />  
+		<maxSimultaneous>10</maxSimultaneous>  
+        <subSounds>
+          <li>
+            <grains>
+              <li Class="AudioGrain_Folder">
+                <clipPath>Weapons/HammerOfTheImperium/Lasgun</clipPath>
+              </li>
+            </grains>      
+            <volumeRange>35~35</volumeRange>      
+          </li>
+        </subSounds>
+	</SoundDef>
+
+	<SoundDef>
+		<defName>GW_AM_Gun_Lascarbinefour</defName>
+		<context>MapOnly</context>
+		<eventNames />  
+		<maxSimultaneous>10</maxSimultaneous>  
+        <subSounds>
+          <li>
+            <grains>
+              <li Class="AudioGrain_Folder">
+                <clipPath>Weapons/HammerOfTheImperium/LasgunB</clipPath>
+              </li>
+            </grains>      
+            <volumeRange>40~40</volumeRange>      
+          </li>
+        </subSounds>
+	</SoundDef>
+
+	<SoundDef>
+		<defName>GW_AM_Gun_VossPattern</defName>
+		<context>MapOnly</context>
+		<eventNames />  
+		<maxSimultaneous>10</maxSimultaneous>  
+        <subSounds>
+          <li>
+            <grains>
+              <li Class="AudioGrain_Folder">
+                <clipPath>Weapons/HammerOfTheImperium/LasgunB</clipPath>
+              </li>
+            </grains>      
+            <volumeRange>35~35</volumeRange>      
+          </li>
+        </subSounds>
+	</SoundDef>
+
+	<SoundDef>
+		<defName>GW_AM_Gun_Accatranfive</defName>
+		<context>MapOnly</context>
+		<eventNames />  
+		<maxSimultaneous>10</maxSimultaneous>  
+        <subSounds>
+          <li>
+            <grains>
+              <li Class="AudioGrain_Folder">
+                <clipPath>Weapons/HammerOfTheImperium/Lasgun</clipPath>
+              </li>
+            </grains>      
+            <volumeRange>30~30</volumeRange>      
+          </li>
+        </subSounds>
+	</SoundDef>
+
+	<SoundDef>
+		<defName>GW_AM_Gun_Lucius</defName>
+		<context>MapOnly</context>
+		<eventNames />  
+		<maxSimultaneous>10</maxSimultaneous>  
+        <subSounds>
+          <li>
+            <grains>
+              <li Class="AudioGrain_Folder">
+                <clipPath>Weapons/HammerOfTheImperium/Lasgun</clipPath>
+              </li>
+            </grains>      
+            <volumeRange>50~50</volumeRange>      
+          </li>
+        </subSounds>
+	</SoundDef>
+
+	<SoundDef>
+		<defName>GW_AM_Gun_Kantraeldefender</defName>
+		<context>MapOnly</context>
+		<eventNames />  
+		<maxSimultaneous>10</maxSimultaneous>  
+        <subSounds>
+          <li>
+            <grains>
+              <li Class="AudioGrain_Folder">
+                <clipPath>Weapons/HammerOfTheImperium/LasgunB</clipPath>
+              </li>
+            </grains>      
+            <volumeRange>30~30</volumeRange>      
+          </li>
+        </subSounds>
+	</SoundDef>
+
+	<SoundDef>
+		<defName>GW_AM_Gun_Hellgun</defName>
+		<context>MapOnly</context>
+		<eventNames />  
+		<maxSimultaneous>10</maxSimultaneous>  
+        <subSounds>
+          <li>
+            <grains>
+              <li Class="AudioGrain_Folder">
+                <clipPath>Weapons/HammerOfTheImperium/Hellgun</clipPath>
+              </li>
+            </grains>      
+            <volumeRange>50~50</volumeRange>      
+          </li>
+        </subSounds>
+	</SoundDef>
+
+	<SoundDef>
+		<defName>GW_AM_Gun_Locke</defName>
+		<context>MapOnly</context>
+		<eventNames />  
+		<maxSimultaneous>10</maxSimultaneous>  
+        <subSounds>
+          <li>
+            <grains>
+              <li Class="AudioGrain_Folder">
+                <clipPath>Weapons/HammerOfTheImperium/Lasgun</clipPath>
+              </li>
+            </grains>      
+            <volumeRange>30~30</volumeRange>      
+          </li>
+        </subSounds>
+	</SoundDef>
+
+	<SoundDef>
+		<defName>GW_AM_Gun_Longlas</defName>
+		<context>MapOnly</context>
+		<eventNames />  
+		<maxSimultaneous>10</maxSimultaneous>  
+        <subSounds>
+          <li>
+            <grains>
+              <li Class="AudioGrain_Folder">
+                <clipPath>Weapons/HammerOfTheImperium/Lasgun</clipPath>
+              </li>
+            </grains>      
+            <volumeRange>50~50</volumeRange>      
+          </li>
+        </subSounds>
+	</SoundDef>
+  <SoundDef>
+		<defName>GW_Lascannon_Gun_Sound</defName>
+		<context>MapOnly</context>
+		<eventNames />  
+		<maxSimultaneous>10</maxSimultaneous>  
+        <subSounds>
+          <li>
+            <grains>
+              <li Class="AudioGrain_Folder">
+                <clipPath>Weapons/HammerOfTheImperium/Lasgun</clipPath>
+              </li>
+            </grains>      
+            <volumeRange>80~100</volumeRange>      
+          </li>
+        </subSounds>
+	</SoundDef>
+</Defs>

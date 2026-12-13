@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<ScenarioDef ParentName="ScenarioBase">
+		<defName>HOI_FaultyRecon</defName>
+		<label>Faulty Recon</label>
+		<description>Five inexperienced recruits are stranded on a “barren” world that turns out to be anything but empty.</description>
+		<scenario>
+			<name>Faulty Recon</name>
+			<summary>Five inexperienced recruits are stranded on a “barren” world that turns out to be anything but empty.</summary>
+			<description>Five freshly trained recruits of the Imperial Guard have been dispatched to a distant planet, reported to be barren and devoid of life. Their mission was simple: establish an observation post and prepare the site for a future military base. But moments after landing, it became clear the intelligence reports were wrong — the planet is not empty, and its inhabitants are far from welcoming.</description>
+			<playerFaction>
+				<def>PlayerFaction</def>
+				<factionDef>GW_HOI_FaultyRecon</factionDef>
+			</playerFaction>
+			<parts>
+				<li Class="ScenPart_ConfigPage_ConfigureStartingPawns_KindDefs">
+					<def>GW_ConfigurePawnsKindDefs</def>
+					<pawnChoiceCount>5</pawnChoiceCount>
+					<leftBehindPawnKind>GW_HOI_FaultyRecon_Starter</leftBehindPawnKind>
+					<kindCounts>
+						<li>
+							<kindDef>GW_HOI_FaultyRecon_Starter</kindDef>
+							<count>5</count>
+							<requiredAtStart>true</requiredAtStart>
+						</li>
+					</kindCounts>
+				</li>
+				<li Class="ScenPart_PlayerPawnsArriveMethod">
+					<def>PlayerPawnsArriveMethod</def>
+					<method>DropPods</method>
+				</li>
+				<li Class="ScenPart_ScatterThingsNearPlayerStart">
+					<def>ScatterThingsNearPlayerStart</def>
+					<thingDef>Steel</thingDef>
+					<count>450</count>
+					<allowRoofed>True</allowRoofed>
+				</li>
+				<li Class="ScenPart_ScatterThingsNearPlayerStart">
+					<def>ScatterThingsNearPlayerStart</def>
+					<thingDef>WoodLog</thingDef>
+					<count>300</count>
+					<allowRoofed>True</allowRoofed>
+				</li>
+				<li Class="ScenPart_ScatterThingsAnywhere">
+					<def>ScatterThingsAnywhere</def>
+					<thingDef>ShipChunk</thingDef>
+					<count>3</count>
+				</li>
+				<li Class="ScenPart_ScatterThingsAnywhere">
+					<def>ScatterThingsAnywhere</def>
+					<thingDef>Steel</thingDef>
+					<count>720</count>
+					<allowRoofed>True</allowRoofed>
+				</li>
+				<li Class="ScenPart_ScatterThingsAnywhere">
+					<def>ScatterThingsAnywhere</def>
+					<thingDef>MealSurvivalPack</thingDef>
+					<count>7</count>
+					<allowRoofed>True</allowRoofed>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>FieldMedkit</thingDef>
+					<count>10</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>GW_HOI_Melee_Chainsword</thingDef>
+					<stuff>HP_Ceramite</stuff>
+					<count>2</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>GW_HOI_Gun_Kantraeldefender</thingDef>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>GW_HOI_Gun_Kantrael</thingDef>
+					<count>2</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>GW_HOI_Gun_Agripinaamkii</thingDef>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>GW_HOI_Cadian_FlakArmor</thingDef>
+					<count>4</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>GW_HOI_Cadian_Helmet</thingDef>
+					<count>4</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>GW_HOI_CommissarMiddle</thingDef>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>GW_HOI_Cadian_CommissarGorget</thingDef>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>GW_HOI_CommissarOuter</thingDef>
+					<stuff>Synthread</stuff>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>GW_HOI_CommissarUniform</thingDef>
+					<stuff>Synthread</stuff>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>GW_HOI_CommissarCap</thingDef>
+					<stuff>Synthread</stuff>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>CorpseStarch</thingDef>
+					<count>100</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>GW_Rockcrete</thingDef>
+					<count>150</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>GW_HOI_SmallBackpack</thingDef>
+					<stuff>Cloth</stuff>
+				</li>
+				<li Class="ScenPart_GameStartDialog">
+					<def>GameStartDialog</def>
+					<text>Five freshly trained recruits of the Imperial Guard have been dispatched to a distant planet, reported to be barren and devoid of life. Their mission was simple: establish an observation post and prepare the site for a future military base. But moments after landing, it became clear the intelligence reports were wrong — the planet is not empty, and its inhabitants are far from welcoming..</text>
+					<closeSound>GameStartSting</closeSound>
+				</li>
+			</parts>
+		</scenario>
+	</ScenarioDef>
+	
+	<ScenarioDef ParentName="ScenarioBase">
+		<defName>HOI_AloneInTheWild</defName>
+		<label>Alone in the Wild</label>
+		<description>The crash came without warning — one moment the sky was clear, the next it was fire and screaming metal. You are the sole survivor of an airship disaster, stranded in an unforgiving wilderness on a remote rimworld. With nothing but the clothes on your back and whatever you can scavenge from the wreckage, you must endure hunger, weather, and whatever prowls the darkness. No one is coming. If you are to live, it will be because you made yourself too stubborn to die</description>
+		<scenario>
+			<name>Alone in the Wild</name>
+			<summary>One survivor, no rescue, only the will to outlast the wild.</summary>
+			<description>The crash came without warning — one moment the sky was clear, the next it was fire and screaming metal. You are the sole survivor of an airship disaster, stranded in an unforgiving wilderness on a remote rimworld. With nothing but the clothes on your back and whatever you can scavenge from the wreckage, you must endure hunger, weather, and whatever prowls the darkness. No one is coming. If you are to live, it will be because you made yourself too stubborn to die</description>
+			<playerFaction>
+				<def>PlayerFaction</def>
+				<factionDef>GW_HOI_FaultyRecon</factionDef>
+			</playerFaction>
+			<parts>
+				<li Class="ScenPart_ConfigPage_ConfigureStartingPawns_KindDefs">
+					<def>GW_ConfigurePawnsKindDefs</def>
+					<pawnChoiceCount>1</pawnChoiceCount>
+					<leftBehindPawnKind>GW_HOI_FaultyRecon_Starter</leftBehindPawnKind>
+					<kindCounts>
+						<li>
+							<kindDef>GW_HOI_FaultyRecon_Starter</kindDef>
+							<count>1</count>
+							<requiredAtStart>true</requiredAtStart>
+						</li>
+					</kindCounts>
+				</li>
+				<li Class="ScenPart_PlayerPawnsArriveMethod">
+					<def>PlayerPawnsArriveMethod</def>
+					<method>DropPods</method>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>MealSurvivalPack</thingDef>
+					<count>5</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>GW_HOI_Gun_Kantrael</thingDef>
+				</li>
+				<li Class="ScenPart_ScatterThingsNearPlayerStart">
+					<def>ScatterThingsNearPlayerStart</def>
+					<thingDef>Steel</thingDef>
+					<count>450</count>
+					<allowRoofed>True</allowRoofed>
+				</li>
+				<li Class="ScenPart_ScatterThingsNearPlayerStart">
+					<def>ScatterThingsNearPlayerStart</def>
+					<thingDef>WoodLog</thingDef>
+					<count>300</count>
+					<allowRoofed>True</allowRoofed>
+				</li>
+				<li Class="ScenPart_ScatterThingsAnywhere">
+					<def>ScatterThingsAnywhere</def>
+					<thingDef>ShipChunk</thingDef>
+					<count>38</count>
+				</li>
+				<li Class="ScenPart_ScatterThingsAnywhere">
+					<def>ScatterThingsAnywhere</def>
+					<thingDef>Steel</thingDef>
+					<count>1720</count>
+					<allowRoofed>True</allowRoofed>
+				</li>
+				<li Class="ScenPart_ScatterThingsAnywhere">
+					<def>ScatterThingsAnywhere</def>
+					<thingDef>MealSurvivalPack</thingDef>
+					<count>7</count>
+					<allowRoofed>True</allowRoofed>
+				</li>
+				<li Class="ScenPart_GameStartDialog">
+					<def>GameStartDialog</def>
+					<text>The crash came without warning — one moment the sky was clear, the next it was fire and screaming metal. You are the sole survivor of an airship disaster, stranded in an unforgiving wilderness on a remote rimworld. With nothing but the clothes on your back and whatever you can scavenge from the wreckage, you must endure hunger, weather, and whatever prowls the darkness. No one is coming. If you are to live, it will be because you made yourself too stubborn to die.</text>
+					<closeSound>GameStartSting</closeSound>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>GW_HOI_Cadian_CrewHelmet</thingDef>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>GW_HOI_Cadian_Fatigues</thingDef>
+				</li>
+				<li Class="ScenPart_CreateIncident">
+					<def>CreateIncident</def>
+					<incident>RaidEnemy</incident>
+					<intervalDays>21.2142963</intervalDays>
+					<minDays>1</minDays>
+					<maxDays>3</maxDays>
+				</li>
+			</parts>
+		</scenario>
+	</ScenarioDef>
+
+	<FactionDef ParentName="PlayerFactionBase">
+		<defName>GW_HOI_FaultyRecon</defName>
+		<label>Imperial Guard</label>
+		<description>A colony of recently crashlanded Imperial Guard.</description>
+		<isPlayer>true</isPlayer>
+		<basicMemberKind>GW_HOI_FaultyRecon</basicMemberKind>
+		<pawnSingular>Guardsmen</pawnSingular>
+		<pawnsPlural>Guardsmens</pawnsPlural>
+		<techLevel>Industrial</techLevel>
+		<factionNameMaker>NamerFactionOutlander</factionNameMaker>
+		<settlementNameMaker>NamerSettlementOutlander</settlementNameMaker>
+		<allowedCultures><li>Astropolitan</li></allowedCultures>
+		<backstoryFilters>
+			<li>
+				<categories>
+					<li>Offworld</li>
+				</categories>
+			</li>
+		</backstoryFilters>
+		<factionIconPath>World/WorldObjects/Expanding/Town</factionIconPath>
+		<startingResearchTags>
+			<li>ClassicStart</li>
+		</startingResearchTags>
+		<startingTechprintsResearchTags>
+			<li>ClassicStart</li>
+			<li>ClassicStartTechprints</li>
+		</startingTechprintsResearchTags>
+		<apparelStuffFilter>
+			<thingDefs>
+				<li>Synthread</li>
+			</thingDefs>
+		</apparelStuffFilter>
+	</FactionDef>
+
+	<PawnKindDef ParentName="BasePlayerPawnKind">
+		<defName>GW_HOI_FaultyRecon_Starter</defName>
+		<label>cadian conscript</label>
+		<defaultFactionType>GW_HOI_FaultyRecon</defaultFactionType>
+		<chemicalAddictionChance>0</chemicalAddictionChance>
+		<fixedGender>Male</fixedGender>
+		<skills>
+			<li>
+				<skill>Melee</skill>
+				<range>5~10</range>
+			</li>
+			<li>
+				<skill>Shooting</skill>
+				<range>5~10</range>
+			</li>
+		</skills>
+		<apparelTags Inherit="False">
+			<!-- <li>40kCadianGuard</li> -->
+		</apparelTags>
+		<apparelRequired Inherit="False">
+			<li>GW_HOI_Cadian_Fatigues</li>
+		</apparelRequired>
+		<apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+		<apparelMoney>0~0</apparelMoney>
+		<initialResistanceRange>13~21</initialResistanceRange>
+	</PawnKindDef>
+
+	<PawnKindDef ParentName="BasePlayerPawnKind">
+		<defName>GW_HOI_FaultyRecon</defName>
+		<label>cadian conscript</label>
+		<defaultFactionType>GW_HOI_FaultyRecon</defaultFactionType>
+		<chemicalAddictionChance>0</chemicalAddictionChance>
+		<skills>
+			<li>
+				<skill>Melee</skill>
+				<range>5~10</range>
+			</li>
+			<li>
+				<skill>Shooting</skill>
+				<range>5~10</range>
+			</li>
+		</skills>
+		<apparelTags Inherit="False">
+			<!-- <li>40kCadianGuard</li> -->
+		</apparelTags>
+		<apparelRequired Inherit="False">
+			<li>GW_HOI_Cadian_Fatigues</li>
+		</apparelRequired>
+		<apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+		<apparelMoney>0~0</apparelMoney>
+		<initialResistanceRange>13~21</initialResistanceRange>
+	</PawnKindDef>
+</Defs>

@@ -1,0 +1,419 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <ThingDef Abstract="true" Name="GW_HOI_ArmorBase" ParentName="ArmorMachineableBase">
+        <techLevel>Industrial</techLevel>
+		<recipeMaker>
+			<unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
+			<recipeUsers Inherit="false">
+				<li>GW_AM_MilitarumArmorBench</li>
+			</recipeUsers>
+		</recipeMaker>
+		<graphicData>
+			<graphicClass>Graphic_Single</graphicClass>
+			<shaderType>CutoutComplex</shaderType>
+            <drawSize>1.0</drawSize>
+		</graphicData>
+		<uiIconScale>1.0</uiIconScale>
+		<thingCategories>
+			<li>ApparelArmor</li>
+		</thingCategories>
+        <tradeTags>
+            <li>HPArmor</li>
+            <li>GW_HOI_Armor</li>
+        </tradeTags>
+        <statBases>
+            <Flammability>0.6</Flammability>
+        </statBases>
+		<apparel>
+			<useWornGraphicMask>true</useWornGraphicMask>
+			<tags>
+				<li>GW_HOI_Armor</li>
+			</tags>
+			<countsAsClothingForNudity>false</countsAsClothingForNudity>
+			<bodyPartGroups>
+                <li>Neck</li>
+                <li>Torso</li>
+                <li>Shoulders</li>
+			</bodyPartGroups>
+			<layers>
+				<li>Middle</li>
+			</layers>
+			<defaultOutfitTags>
+				<li>Soldier</li>
+			</defaultOutfitTags>
+		</apparel>
+    </ThingDef>
+
+            <!-- Cadian Flak Armor  -->
+
+    <ThingDef ParentName="GW_HOI_ArmorBase">
+        <defName>GW_HOI_Cadian_FlakArmor</defName>
+        <label>Cadian flak armor</label>
+        <description>The iconic Cadian Flak Armor is a testament to both reliability and resilience. Crafted for the soldiers of Cadia, this battle-tested armor strikes a balance between durability and mobility. The distinctive design not only offers protection against small-arms fire, but also stands as a symbol of the regiment's unflinching resolve.</description>
+        <recipeMaker>
+            <researchPrerequisite>GW_AM_MilitariumArmor</researchPrerequisite>
+            <skillRequirements>
+                <Crafting>8</Crafting>
+            </skillRequirements>
+        </recipeMaker>
+        <graphicData>
+            <texPath>Things/Cadian/Middle/GW_HOI_CadianFlakArmor</texPath>
+        </graphicData>
+        <statBases>
+            <WorkToMake>9500</WorkToMake>
+            <MaxHitPoints>800</MaxHitPoints>
+            <Mass>4</Mass>
+            <ArmorRating_Sharp>0.85</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0.45</ArmorRating_Blunt>
+            <ArmorRating_Heat>0.50</ArmorRating_Heat>
+            <Insulation_Cold>15</Insulation_Cold>
+			<Insulation_Heat>5</Insulation_Heat>
+            <EquipDelay>3</EquipDelay>
+        </statBases>
+        <equippedStatOffsets>
+			<MentalBreakThreshold>-0.15</MentalBreakThreshold>
+        </equippedStatOffsets>
+        <costList>
+            <Steel>55</Steel>
+			<ComponentIndustrial>1</ComponentIndustrial>
+			<HP_Ceramite>20</HP_Ceramite>
+        </costList>	
+        <apparel>
+			<developmentalStageFilter>Child,Adult</developmentalStageFilter>
+            <!-- <wornGraphicPath>Things/Cadian/Middle/GW_HOI_CadianCrewFlakArmor</wornGraphicPath> -->
+			<wornGraphicPaths>
+				<li>Things/Cadian/Middle/GW_HOI_CadianFlakArmor</li>
+			</wornGraphicPaths>
+            <tags>
+                <li>40kCadianGuard</li>
+                <li>40kCadianArmor</li>
+            </tags>
+        </apparel>
+    </ThingDef>
+
+            <!-- Cadian Crew Armor  -->
+
+    <ThingDef ParentName="GW_HOI_ArmorBase">
+        <defName>GW_HOI_Cadian_CrewArmor</defName>
+        <label>Cadian crew armor</label>
+        <description>This light flak armor has little use in direct combat, but offers rudimentary protection for tank and artillery crews. Cadian combat doctrine favors liberal use of war machines and is thus incentivised to keep those who man them alive.</description>
+        <recipeMaker>
+            <researchPrerequisite>GW_AM_MilitariumArmor</researchPrerequisite>
+            <skillRequirements>
+                <Crafting>8</Crafting>
+            </skillRequirements>
+        </recipeMaker>
+        <graphicData>
+            <texPath>Things/Cadian/Middle/GW_HOI_CadianCrewFlakArmor</texPath>
+        </graphicData>
+        <statBases>
+            <WorkToMake>8000</WorkToMake>
+            <MaxHitPoints>800</MaxHitPoints>
+            <Mass>4</Mass>
+            <ArmorRating_Sharp>0.79</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0.41</ArmorRating_Blunt>
+            <ArmorRating_Heat>0.48</ArmorRating_Heat>
+            <Insulation_Cold>15</Insulation_Cold>
+			<Insulation_Heat>5</Insulation_Heat>
+            <EquipDelay>3</EquipDelay>
+        </statBases>
+        <equippedStatOffsets>
+			<MentalBreakThreshold>-0.05</MentalBreakThreshold>
+            <MoveSpeed>1</MoveSpeed>
+        </equippedStatOffsets>
+        <costList>
+            <Steel>55</Steel>
+			<ComponentIndustrial>1</ComponentIndustrial>
+        </costList>	
+        <apparel>
+            <!-- <wornGraphicPath>Things/Cadian/Middle/GW_HOI_CadianCrewFlakArmor</wornGraphicPath> -->
+			<wornGraphicPaths>
+				<li>Things/Cadian/Middle/GW_HOI_CadianCrewFlakArmor</li>
+			</wornGraphicPaths>
+            <tags>
+                <li>40kCadianGuard</li>
+                <li>40kCadianArmor</li>
+            </tags>
+        </apparel>
+    </ThingDef>
+	
+	<!-- Cadian Commander -->
+
+    <ThingDef ParentName="GW_HOI_ArmorBase">
+        <defName>GW_HOI_CadianCommanderArmor</defName>
+        <label>Cadian castellan armor</label>
+        <description>Light, durable, and sporting the distinct markings, to don the Castellan Armor is to take on the responsibilities of command. While few commanders enter the battlefield, the Castellan is always prepared to take up arms and lead from the front.</description>
+        <recipeMaker>
+            <researchPrerequisite>GW_AM_MilitariumArmor</researchPrerequisite>
+            <skillRequirements>
+                <Crafting>8</Crafting>
+            </skillRequirements>
+        </recipeMaker>
+        <graphicData>
+            <texPath>Things/Cadian/Middle/GW_HOI_CadianCastellanArmor</texPath>
+        </graphicData>
+        <statBases>
+            <WorkToMake>12000</WorkToMake>
+            <MaxHitPoints>850</MaxHitPoints>
+			<MarketValue>1250</MarketValue>
+            <Mass>5</Mass>
+            <ArmorRating_Sharp>1</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0.15</ArmorRating_Blunt>
+            <ArmorRating_Heat>0.50</ArmorRating_Heat>
+            <Insulation_Cold>15</Insulation_Cold>
+			<Insulation_Heat>5</Insulation_Heat>
+            <EquipDelay>3</EquipDelay>
+        </statBases>
+        <equippedStatOffsets>
+			<SocialImpact>0.2</SocialImpact>
+			<MentalBreakThreshold>-0.1</MentalBreakThreshold>
+			<SlaveSuppressionOffset MayRequire="Ludeon.Rimworld.Ideology">0.1</SlaveSuppressionOffset>
+        </equippedStatOffsets>
+        <costList>
+            <Steel>60</Steel>
+			<ComponentIndustrial>2</ComponentIndustrial>
+			<HP_Ceramite>25</HP_Ceramite>
+        </costList>	
+        <apparel>
+            <wornGraphicPath>Things/Cadian/Middle/GW_HOI_CadianCastellanArmor</wornGraphicPath>
+            <tags>
+                <li>40kCadianOfficer</li>
+            </tags>
+        </apparel>
+    </ThingDef>
+	
+	<!-- Cadian Officer -->
+
+    <ThingDef ParentName="GW_HOI_ArmorBase">
+        <defName>GW_HOI_CadianOfficerArmor</defName>
+        <label>Cadian officer armor</label>
+        <description>More durable than humble Flak, Carapace armor is issues to those considered to be less expendible than the rank-and-file. This suit of Carapace has been modified with a built-in gorget, denoting an Officer's rank. To wear such armor without the proper rank is considered "Impersonation of an officer" and grounds for immediate execution.</description>
+        <recipeMaker>
+            <researchPrerequisite>GW_AM_MilitariumArmor</researchPrerequisite>
+            <skillRequirements>
+                <Crafting>8</Crafting>
+            </skillRequirements>
+        </recipeMaker>
+        <graphicData>
+            <texPath>Things/Cadian/Middle/GW_HOI_CadianOfficerArmor</texPath>
+        </graphicData>
+        <statBases>
+            <WorkToMake>10000</WorkToMake>
+            <MaxHitPoints>850</MaxHitPoints>
+			<MarketValue>1250</MarketValue>
+            <Mass>5</Mass>
+            <ArmorRating_Sharp>0.82</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0.43</ArmorRating_Blunt>
+            <ArmorRating_Heat>0.50</ArmorRating_Heat>
+            <Insulation_Cold>15</Insulation_Cold>
+			<Insulation_Heat>5</Insulation_Heat>
+            <EquipDelay>3</EquipDelay>
+        </statBases>
+        <equippedStatOffsets>
+			<SocialImpact>0.2</SocialImpact>
+			<MentalBreakThreshold>-0.05</MentalBreakThreshold>
+			<SlaveSuppressionOffset MayRequire="Ludeon.Rimworld.Ideology">0.1</SlaveSuppressionOffset>
+        </equippedStatOffsets>
+        <costList>
+            <Steel>60</Steel>
+			<ComponentIndustrial>2</ComponentIndustrial>
+			<HP_Ceramite>25</HP_Ceramite>
+        </costList>	
+        <apparel>
+            <wornGraphicPath>Things/Cadian/Middle/GW_HOI_CadianOfficerArmor</wornGraphicPath>
+            <tags>
+                <li>40kCadianOfficer</li>
+            </tags>
+        </apparel>
+    </ThingDef>
+  
+            <!-- Kasrkin Flak Armor  -->
+
+    <ThingDef ParentName="GW_HOI_ArmorBase">
+        <defName>GW_HOI_CadianKasrkin_FlakArmor</defName>
+        <label>Kasrkin carapace armor</label>
+        <description>Crafted from layers of Ceramite and Armaplas, Carapace armor is favored by officers and elite soldiers for its supreme protection and durability. This particular model is favored by the Kasrkin elites, prized for its ability to keep them fighting even in the face of withering gunfire.</description>
+        <recipeMaker>
+            <researchPrerequisite>GW_AM_CadianShockTroops</researchPrerequisite>
+            <skillRequirements>
+                <Crafting>9</Crafting>
+            </skillRequirements>
+        </recipeMaker>
+        <graphicData>
+            <texPath>Things/Cadian/Middle/GW_HOI_KarskinCarapaceArmor</texPath>
+        </graphicData>
+        <statBases>
+            <WorkToMake>13000</WorkToMake>
+            <MaxHitPoints>1100</MaxHitPoints>
+			<MarketValue>1500</MarketValue>
+            <Mass>9</Mass>
+            <ArmorRating_Sharp>1</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0.65</ArmorRating_Blunt>
+            <ArmorRating_Heat>0.55</ArmorRating_Heat>
+            <Insulation_Cold>30.0</Insulation_Cold>
+			<Insulation_Heat>8</Insulation_Heat>
+            <EquipDelay>6</EquipDelay>
+        </statBases>
+        <equippedStatOffsets>
+            <MoveSpeed>-0.1</MoveSpeed>
+        </equippedStatOffsets>
+		<costList>
+			<Steel>100</Steel>
+			<Plasteel>60</Plasteel>
+			<ComponentIndustrial>3</ComponentIndustrial>
+			<HP_Ceramite>25</HP_Ceramite>
+            <!-- <DevilstrandCloth>10</DevilstrandCloth> -->
+        </costList>
+        <apparel>
+            <bodyPartGroups>
+                <li>Legs</li>
+                <li>Arms</li>
+				<li MayRequire="ceteam.combatextended">Hands</li>
+				<li MayRequire="ceteam.combatextended">Feet</li>
+            </bodyPartGroups>
+            <wornGraphicPath>Things/Cadian/Middle/GW_HOI_KarskinCarapaceArmor</wornGraphicPath>
+            <tags>
+                <li>40kCadianGuard</li>
+                <li>40kKasrkinArmor</li>
+            </tags>
+        </apparel>
+	    <modExtensions>
+            <li Class="CombatExtended.PartialArmorExt" MayRequire="ceteam.combatextended">
+                <stats>		  				  
+                    <li>
+                        <ArmorRating_Sharp>0.7</ArmorRating_Sharp>
+                        <parts>
+                            <li>Hand</li>
+                        </parts>
+                    </li>
+                    <li>
+                        <ArmorRating_Blunt>0.7</ArmorRating_Blunt>
+                        <parts>
+                            <li>Hand</li>
+                        </parts>
+                    </li>
+                </stats>
+            </li>
+	    </modExtensions>
+    </ThingDef>  
+
+    <ThingDef ParentName="GW_HOI_ArmorBase">
+        <defName>GW_HOI_CadianKasrkin_HeavyArmor</defName>
+        <label>Kasrkin heavy armor</label>
+        <description>Heavier and more durable than even standard Carapace, this armor exchanges maneuverability for additional protection.</description>
+        <recipeMaker>
+            <researchPrerequisite>GW_AM_CadianShockTroops</researchPrerequisite>
+            <skillRequirements>
+                <Crafting>9</Crafting>
+            </skillRequirements>
+        </recipeMaker>
+        <graphicData>
+            <texPath>Things/Cadian/Middle/GW_HOI_KarskinCarapaceHeavyArmor</texPath>
+        </graphicData>
+        <statBases>
+            <WorkToMake>15000</WorkToMake>
+            <MaxHitPoints>1100</MaxHitPoints>
+			<MarketValue>1500</MarketValue>
+            <Mass>10.5</Mass>
+            <ArmorRating_Sharp>1.10</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0.54</ArmorRating_Blunt>
+            <ArmorRating_Heat>0.60</ArmorRating_Heat>
+            <Insulation_Cold>32.0</Insulation_Cold>
+			<Insulation_Heat>10</Insulation_Heat>
+            <EquipDelay>6</EquipDelay>
+        </statBases>
+        <equippedStatOffsets>
+            <MoveSpeed>-0.5</MoveSpeed>
+        </equippedStatOffsets>
+		<costList>
+			<Steel>120</Steel>
+			<Plasteel>70</Plasteel>
+			<ComponentIndustrial>4</ComponentIndustrial>
+			<HP_Ceramite>30</HP_Ceramite>
+            <!-- <DevilstrandCloth>10</DevilstrandCloth> -->
+        </costList>
+        <apparel>
+            <bodyPartGroups>
+                <li>Legs</li>
+                <li>Arms</li>
+				<li MayRequire="ceteam.combatextended">Hands</li>
+				<li MayRequire="ceteam.combatextended">Feet</li>
+            </bodyPartGroups>
+            <wornGraphicPath>Things/Cadian/Middle/GW_HOI_KarskinCarapaceHeavyArmor</wornGraphicPath>
+            <tags>
+                <li>40kCadianGuard</li>
+                <li>40kKasrkinArmor</li>
+            </tags>
+        </apparel>
+	    <modExtensions>
+            <li Class="CombatExtended.PartialArmorExt" MayRequire="ceteam.combatextended">
+                <stats>		  				  
+                    <li>
+                        <ArmorRating_Sharp>0.7</ArmorRating_Sharp>
+                        <parts>
+                            <li>Hand</li>
+                        </parts>
+                    </li>
+                    <li>
+                        <ArmorRating_Blunt>0.7</ArmorRating_Blunt>
+                        <parts>
+                            <li>Hand</li>
+                        </parts>
+                    </li>
+                </stats>
+            </li>
+	    </modExtensions>
+    </ThingDef>  
+    
+		<!-- Priest Gear -->
+		
+	<ThingDef ParentName="GW_HOI_ArmorBase">
+        <defName>GW_AM_PriestGear</defName>
+        <label>Priest robe</label>
+        <description>The robes of a Ministorum Priest, intended to be worn in the field. Ornate, but more rugged than the lavish outfits of civilian Priests. \n\nFew know that the true roots of the Imperial Cult lies in the “Lectitio Divinitatus”, a book written by the traitor Primarch Lorgar of the Word Bearers. If such a fact was ever widely revealed, the Ecclesiarchy (and in turn the Imperium) would fall into chaos - quite literally.</description>
+        <recipeMaker>
+            <researchPrerequisite>GW_AM_OfficersOfAM</researchPrerequisite>
+            <skillRequirements>
+                <Crafting>8</Crafting>
+            </skillRequirements>
+        </recipeMaker>
+        <graphicData>
+            <texPath>Things/Priestgear/Priest</texPath>
+        </graphicData>
+        <statBases>
+            <WorkToMake>8500</WorkToMake>
+            <MaxHitPoints>250</MaxHitPoints>
+			<MarketValue>150</MarketValue>
+            <Mass>1.5</Mass>
+            <StuffEffectMultiplierArmor>0.2</StuffEffectMultiplierArmor>
+            <StuffEffectMultiplierInsulation_Cold>0.5</StuffEffectMultiplierInsulation_Cold>
+            <StuffEffectMultiplierInsulation_Heat>0.3</StuffEffectMultiplierInsulation_Heat>
+            <EquipDelay>3</EquipDelay>
+        </statBases>
+        <equippedStatOffsets>
+            <!-- <MentalBreakThreshold>-0.2</MentalBreakThreshold> -->
+            <PainShockThreshold>0.1</PainShockThreshold>
+        </equippedStatOffsets>
+        <!-- <costList> -->
+            <!-- <Steel>240</Steel> -->
+            <!-- <ComponentIndustrial>7</ComponentIndustrial> -->
+        <!-- </costList> -->
+		<stuffCategories>
+			<!-- <li>Metallic</li> -->
+			<li>Fabric</li>
+			<li>Leathery</li>
+		</stuffCategories>
+		<costStuffCount>90</costStuffCount>
+        <apparel>
+            <wornGraphicPath>Things/Priestgear/Priest</wornGraphicPath>
+            <tags>
+                <li>40kPriest</li>
+                <li>40kPriestGear</li>
+            </tags>
+			<layers Inherit="False">
+                <li>Shell</li>
+				<li>Middle</li>
+            </layers>
+        </apparel>
+    </ThingDef>
+</Defs>
