@@ -37,15 +37,18 @@
 		<uiIconPath>Things/Building/TrenchAlternative/GW_Trench_UI</uiIconPath>
 
 		<comps>
-			<li Class="VFESecurity.CompProperties_TerrainSetter" MayRequire="VanillaExpanded.VFESecurity">
-				<terrainDef>VFES_TrenchTerrain</terrainDef>
-			</li>
 			<li Class="CompProperties_CauseHediff_AoE">
 				<range>1.9</range>
 				<checkInterval>10</checkInterval>
 				<hediff>GW_TrenchSlow</hediff>
 			</li>
 		</comps>
+
+		<modExtensions>
+			<li Class="VFESecurity.HediffOnBuildingExtension" MayRequire="VanillaExpanded.VFESecurity">
+				<hediff>VFES_TrenchTerrain</hediff>
+			</li>
+		</modExtensions>
 		
 		<constructEffect>ConstructWood</constructEffect>
 		<repairEffect>ConstructWood</repairEffect>
@@ -85,7 +88,7 @@
 		<fillPercent>0.9</fillPercent>
 		<coversFloor>false</coversFloor>
 		<drawStyleCategory>Walls</drawStyleCategory>
-		<tickerType>Never</tickerType>
+		<tickerType>Normal</tickerType>
 		<rotatable>false</rotatable>
 		<selectable>true</selectable>
 		<neverMultiSelect>false</neverMultiSelect>
