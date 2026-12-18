@@ -1,0 +1,9 @@
+# GW-005: keep new build output and IDE state out of commits.
+# Tracked historical files under Source/ are unaffected by these rules
+# and remain byte-for-byte.
+/Source/**/bin/
+/Source/**/obj/
+/Source/**/.vs/
+/Source/**/.idea/
+*.user
+*.suo
