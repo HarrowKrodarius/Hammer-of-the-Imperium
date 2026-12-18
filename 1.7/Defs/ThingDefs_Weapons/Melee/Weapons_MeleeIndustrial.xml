@@ -73,6 +73,7 @@
                 </capacities>
                 <power>9</power>
                 <cooldownTime>2.6</cooldownTime>
+                <soundMeleeHit>ChainSword</soundMeleeHit>
 				<armorPenetration>0.9</armorPenetration>
                 <extraMeleeDamages>
                     <li>
