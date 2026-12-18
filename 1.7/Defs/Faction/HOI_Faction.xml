@@ -57,8 +57,6 @@
         <xenotypeSet>
             <xenotypeChances>
                 <Baseliner MayRequire="Ludeon.RimWorld.Biotech">0.86</Baseliner>
-                <BEWH_Ratling MayRequire="Phonicmas.40kAbhumans">0.07</BEWH_Ratling>
-                <BEWH_Ogryn MayRequire="Phonicmas.40kAbhumans">0.07</BEWH_Ogryn>
             </xenotypeChances>
         </xenotypeSet>
         <maxPawnCostPerTotalPointsCurve>
@@ -89,17 +87,6 @@
                     <GW_HOI_Commissar>1</GW_HOI_Commissar>
                 </options>
             </li>
-
-            <!--The misfits-->
-            <li MayRequire="Phonicmas.40kAbhumans">
-                <kindDef>Combat</kindDef>
-                <commonality>1</commonality>
-                <options>
-                    <GW_OgrynEnforcer MayRequire="Phonicmas.40kAbhumans">2</GW_OgrynEnforcer>
-                    <GW_OgrynGunner MayRequire="Phonicmas.40kAbhumans">2</GW_OgrynGunner>
-                    <GW_RatlingSniper MayRequire="Phonicmas.40kAbhumans">4</GW_RatlingSniper>
-                </options>
-            </li>
         
                 <!-- Traders and Base Defense will pull from any of the tier 3 pawns -->
             <li>
@@ -118,9 +105,6 @@
                     <GW_HOI_Cadian_MeleeTier2>2</GW_HOI_Cadian_MeleeTier2>
                     <GW_HOI_Cadian_RangedTier3>4</GW_HOI_Cadian_RangedTier3>
                     <GW_HOI_Cadian_MeleeTier3>2</GW_HOI_Cadian_MeleeTier3>
-                    <GW_OgrynEnforcer MayRequire="Phonicmas.40kAbhumans">2</GW_OgrynEnforcer>
-                    <GW_OgrynGunner MayRequire="Phonicmas.40kAbhumans">2</GW_OgrynGunner>
-                    <GW_RatlingSniper MayRequire="Phonicmas.40kAbhumans">4</GW_RatlingSniper>
                 </guards>
             </li>
             <li>
@@ -130,9 +114,6 @@
                     <GW_HOI_Cadian_MeleeTier2>2</GW_HOI_Cadian_MeleeTier2>
                     <GW_HOI_Cadian_RangedTier3>4</GW_HOI_Cadian_RangedTier3>
                     <GW_HOI_Cadian_MeleeTier3>2</GW_HOI_Cadian_MeleeTier3>
-                    <GW_OgrynEnforcer MayRequire="Phonicmas.40kAbhumans">2</GW_OgrynEnforcer>
-                    <GW_OgrynGunner MayRequire="Phonicmas.40kAbhumans">2</GW_OgrynGunner>
-                    <GW_RatlingSniper MayRequire="Phonicmas.40kAbhumans">4</GW_RatlingSniper>
                 </options>
             </li>
             <li>
@@ -142,9 +123,6 @@
                     <GW_HOI_Cadian_MeleeTier2>2</GW_HOI_Cadian_MeleeTier2>
                     <GW_HOI_Cadian_RangedTier3>4</GW_HOI_Cadian_RangedTier3>
                     <GW_HOI_Cadian_MeleeTier3>2</GW_HOI_Cadian_MeleeTier3>
-                    <GW_OgrynEnforcer MayRequire="Phonicmas.40kAbhumans">2</GW_OgrynEnforcer>
-                    <GW_OgrynGunner MayRequire="Phonicmas.40kAbhumans">2</GW_OgrynGunner>
-                    <GW_RatlingSniper MayRequire="Phonicmas.40kAbhumans">4</GW_RatlingSniper>
                 </options>
             </li>
         </pawnGroupMakers>

@@ -13,6 +13,5 @@
     <li>1.7</li>
     <!-- <li IfModActive="Ludeon.RimWorld.Royalty">1.7/Royalty</li> -->
     <li IfModActive = "SmashPhil.VehicleFramework">1.7/Mods/Vehicles</li>
-    <li IfModActive="Phonicmas.40kAbhumans">1.7/Mods/Abhumans</li>
   </v1.7>
 </loadFolders>
