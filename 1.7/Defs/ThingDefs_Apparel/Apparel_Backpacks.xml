@@ -74,7 +74,7 @@
 	<ThingDef ParentName="GW_HOI_BackpackBase">
 		<defName>GW_HOI_SmallBackpack</defName>
 		<thingCategories Inherit="False">
-			<li>GW_Apparel_AstraMilitarum_Backpacks</li>
+			<li>GW_Apparel_AstraMilitarum_General</li>
 		</thingCategories>
 		<label>small backpack</label>
 		<description>A small backpack used by Imperial Guardsmen. It helps the user carry more equipment. \n\nEven the rookie Guardsman quickly learns to fend for themselves by grabbing what they can. A loose power pack here, an extra grenade there, a laspistol from a dead officer.</description>
@@ -125,7 +125,7 @@
 	<ThingDef ParentName="GW_HOI_BackpackBase">
 		<defName>GW_HOI_LargeBackpack</defName>
 		<thingCategories Inherit="False">
-			<li>GW_Apparel_AstraMilitarum_Backpacks</li>
+			<li>GW_Apparel_AstraMilitarum_General</li>
 		</thingCategories>
 		<label>large backpack</label>
 		<description>A larger backpack for Astra Militarum use. While it helps carry even more equipment than smaller backpacks do, it slows down the user due to its bulk. \n\nThe veteran Guardsman knows that on the battlefield, supplies from the Munitorum are irregular at best and nonexistent at worst. Going through the pockets of the dead during a lull in the fighting may turn the stomach of a rookie, but it can and has saved lives - many a salvaged plasma pistol has been the salvation of a wise Guardsman.</description>
@@ -176,7 +176,7 @@
 	<ThingDef ParentName="GW_HOI_BackpackBase">
 		<defName>GW_HOI_BattlelineBackpack</defName>
 		<thingCategories Inherit="False">
-			<li>GW_Apparel_AstraMilitarum_Backpacks</li>
+			<li>GW_Apparel_AstraMilitarum_General</li>
 		</thingCategories>
 		<label>battleline backpack</label>
 		<description>A standard backpack utilized by infantry to aid in the transport of extra equipment.</description>
@@ -226,7 +226,7 @@
 	<ThingDef ParentName="GW_HOI_BackpackBase">
 		<defName>GW_HOI_MedicalBackpack</defName>
 		<thingCategories Inherit="False">
-			<li>GW_Apparel_AstraMilitarum_Backpacks</li>
+			<li>GW_Apparel_AstraMilitarum_General</li>
 		</thingCategories>
 		<label>medicae backpack</label>
 		<description>A backpack containing medical supplies. Wearing it assists the user in tending to wounded troops in the field, yielding better tend quality. \n\nWhile the Guardsmen of the Astra Militarum are indeed expendable, they are still resources to be conserved, and combat medics save wounded soldiers who would otherwise be lost.</description>
@@ -281,7 +281,7 @@
 	<ThingDef ParentName="GW_HOI_BackpackBase">
 		<defName>GW_HOI_KarskinMedicalBackpack</defName>
 		<thingCategories Inherit="False">
-			<li>GW_Apparel_AstraMilitarum_Backpacks</li>
+			<li>GW_Apparel_AstraMilitarum_Cadian</li>
 		</thingCategories>
 		<label>Kasrkin medicae backpack</label>
 		<description>A backpack containing medical supplies. Wearing it assists the user in tending to wounded troops in the field, yielding better tend quality. \n\nWhile the Guardsmen of the Astra Militarum are indeed expendable, they are still resources to be conserved, and combat medics save wounded soldiers who would otherwise be lost.</description>
@@ -337,7 +337,7 @@
 	<ThingDef ParentName="GW_HOI_BackpackBase">
 		<defName>GW_HOI_VoxBackpack</defName>
 		<thingCategories Inherit="False">
-			<li>GW_Apparel_AstraMilitarum_Backpacks</li>
+			<li>GW_Apparel_AstraMilitarum_General</li>
 		</thingCategories>
 		<label>Vox-caster backpack</label>
 		<description>A large backpack containing a vox-caster, an Imperial Guard device. Similar to a modern radio backpack, this vox-caster allows the user to communicate over long distances on the battlefield. This particular vox-caster communicates with all nearby soldiers, increasing their mobility and shooting accuracy.</description>
@@ -393,9 +393,9 @@
 	<ThingDef ParentName="GW_HOI_BackpackBase">
 		<defName>GW_HOI_KarskinVoxBackpack</defName>
 		<thingCategories Inherit="False">
-			<li>GW_Apparel_AstraMilitarum_Backpacks</li>
+			<li>GW_Apparel_AstraMilitarum_Cadian</li>
 		</thingCategories>
-		<label>Karskin vox-caster backpack</label>
+		<label>Kasrkin vox-caster backpack</label>
 		<description>An adapted version of the standard Kasrkin backpack, it comes with vox network accessibility, allowing for the unit to communicate with distant vox signals.\n\nIt provides power to weapons.</description>
 		<graphicData>
 			<texPath>Things/Backpacks/GW_HOI_KarskinVoxBackpack_north</texPath>
@@ -504,7 +504,7 @@
 	<ThingDef ParentName="GW_HOI_BackpackBase">
 		<defName>GW_HOI_EngineseererBackpack</defName>
 		<thingCategories Inherit="False">
-			<li>GW_Apparel_AstraMilitarum_Backpacks</li>
+			<li>GW_Apparel_AstraMilitarum_Support</li>
 		</thingCategories>
 		<label>Enginseer backpack</label>
 		<description>The backpack of an Imperial Guard Enginseer, complete with an additional arm (or “mechadendrite”) and a servo skull. Though the mechadendrite is wired into the central nervous system, it is strangely modified into a more “plug-and-play” format, allowing any user to wear it and benefit from increased work speed. \n\nEnginseers are low-ranking tech-priests that are assigned to repair equipment and vehicles, and are a common sight in the Imperial Guard and Imperial Navy. This includes field repairs - enginseers are no stranger to enemy contact and will fight hard for the Omnissiah.</description>
@@ -566,9 +566,9 @@
 	<ThingDef ParentName="GW_HOI_BackpackBase">
 		<defName>GW_HOI_KarskinPowerBackpack</defName>
 		<thingCategories Inherit="False">
-			<li>GW_Apparel_AstraMilitarum_Backpacks</li>
+			<li>GW_Apparel_AstraMilitarum_Cadian</li>
 		</thingCategories>
-		<label>Karskin backpack</label>
+		<label>Kasrkin backpack</label>
 		<description>A compact, armored power unit integrated into gear. Supplies energy to integrated critical systems and their special equipment.\n\nIt provides power to weapons.</description>
 		<graphicData>
 			<texPath>Things/Backpacks/GW_HOI_KarskinPowerBackpack_north</texPath>
@@ -629,7 +629,7 @@
 	<ThingDef ParentName="GW_HOI_BackpackBase">
 		<defName>GW_HOI_CadianFlamerWebbing</defName>
 		<thingCategories Inherit="False">
-			<li>GW_Apparel_AstraMilitarum_Backpacks</li>
+			<li>GW_Apparel_AstraMilitarum_Cadian</li>
 		</thingCategories>
 		<label>Cadian flamer webbing</label>
 		<description>Special webbings which allow guardsman to wield flamer. It is only cosmetic item.</description>
@@ -690,7 +690,7 @@
 	<ThingDef ParentName="GW_HOI_BackpackBase">
 		<defName>GW_HOI_PowerpackWebbing</defName>
 		<thingCategories Inherit="False">
-			<li>GW_Apparel_AstraMilitarum_Backpacks</li>
+			<li>GW_Apparel_AstraMilitarum_Cadian</li>
 		</thingCategories>
 		<label>Cadian powerpack webbing</label>
 		<description>Special webbings which allow guardsman to wield power weapons such plasmagun. It is only cosmetic item.</description>

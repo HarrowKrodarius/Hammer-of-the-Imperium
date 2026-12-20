@@ -65,7 +65,7 @@
 	<ThingDef ParentName="GW_HOI_Hat_CapBase">
 		<defName>GW_HOI_Cadian_Fieldcap</defName>
 		<thingCategories Inherit="False">
-			<li>GW_Apparel_AstraMilitarum_Headgear</li>
+			<li>GW_Apparel_AstraMilitarum_Cadian</li>
 		</thingCategories>
 		<label>Cadian fieldcap</label>
 		<description>An unarmored field cap worn by Cadian guardsmen. The pronounced bill makes it a favorite among marksmen and sergeants who exchange the fleeting protection of flak for the ability to keep the sun out of their eyes.</description>
@@ -282,7 +282,7 @@
 	<ThingDef ParentName="GW_HOI_Hat_CapBase">
 		<defName>GW_HOI_PriestHat</defName>
 		<thingCategories Inherit="False">
-			<li>GW_Apparel_AstraMilitarum_Headgear</li>
+			<li>GW_Apparel_AstraMilitarum_Support</li>
 		</thingCategories>
 		<label>Priest hat</label>
 		<description>A hat, akin to that of a 2nd Millennium bishop, that shows the wearer is a Ministorum Priest - a religious leader attached to the Astra Militarum. \n\nThe various priests of the Adeptus Ministorum - more commonly known as the Ecclesiarchy - preach the Imperial Cult to the Guardsmen, worshiping the Emperor as a god. Their teachings strengthen resolve and ensure faith, keeping the Guard a motivated fighting force.</description>
@@ -339,7 +339,7 @@
 	<ThingDef ParentName="GW_HOI_Hat_CapBase">
 		<defName>GW_HOI_PriestHood</defName>
 		<thingCategories Inherit="False">
-			<li>GW_Apparel_AstraMilitarum_Headgear</li>
+			<li>GW_Apparel_AstraMilitarum_Support</li>
 		</thingCategories>
 		<label>Priest hood</label>
 		<description>A hood suited to Ministorum Priests. Such apparel is more suited to the battlefield, where Priests preach to their followers under enemy fire. \n\nWith a number of Priests dead and no prospect of returning to the Imperium any time soon, some Guardsmen have had their faith shaken. An increasing number of them have started to rediscover the older, atheistic Imperial Truth instead, while others are drifting away to follow the various Chaplains of the Adeptus Astartes instead - most of the Space Marine cults do not worship the Emperor as a god, but merely as the greatest man who has ever and will ever live.</description>
@@ -396,7 +396,7 @@
 	<ThingDef ParentName="GW_HOI_Hat_CapBase">
 		<defName>GW_HOI_PriestHoodDown</defName>
 		<thingCategories Inherit="False">
-			<li>GW_Apparel_AstraMilitarum_Headgear</li>
+			<li>GW_Apparel_AstraMilitarum_Support</li>
 		</thingCategories>
 		<label>Priest hood (down)</label>
 		<description>A hood suited to Ministorum Priests. Such apparel is more suited to the battlefield, where Priests preach to their followers under enemy fire. \n\nWith a number of Priests dead and no prospect of returning to the Imperium any time soon, some Guardsmen have had their faith shaken. An increasing number of them have started to rediscover the older, atheistic Imperial Truth instead, while others are drifting away to follow the various Chaplains of the Adeptus Astartes instead - most of the Space Marine cults do not worship the Emperor as a god, but merely as the greatest man who has ever and will ever live.</description>
@@ -458,7 +458,7 @@
 	<ThingDef ParentName="GW_HOI_Hat_CapBase">
 		<defName>GW_HOI_CommissarCap</defName>
 		<thingCategories Inherit="False">
-			<li>GW_Apparel_AstraMilitarum_Headgear</li>
+			<li>GW_Apparel_AstraMilitarum_Commissariat</li>
 		</thingCategories>
 		<label>Commissar cap</label>
 		<description>The black peaked cap of an Imperial Commissar. It is such a symbol of their status that Orks like to take them as battlefield trophies. \n\nThe Commissars in the Astra Militarum remnant are hard-pressed to keep order. The Guardsmen are spending too much time in contact with the local population for the Commissariat's liking, hearing too much about heretic and apostate ideoligions. Such insidious ideas as “democracy” and “freedom” must not take root in the Guard, lest disorder sweep through the ranks.</description>
@@ -503,7 +503,7 @@
 	<ThingDef ParentName="GW_HOI_Hat_CapBase">
 		<defName>GW_HOI_CadianOfficerCap</defName>
 		<thingCategories Inherit="False">
-			<li>GW_Apparel_AstraMilitarum_Headgear</li>
+			<li>GW_Apparel_AstraMilitarum_Cadian</li>
 		</thingCategories>
 		<label>Cadian officer cap</label>
 		<description>An ornate cap commonly worn by officers of the Astra Militarum. The Intricate Death's Head emblazoned on the front sends a wordless message; To defy The Emperor is to meet a swift, inevitable death.</description>

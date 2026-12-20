@@ -69,7 +69,7 @@
 			<HP_Ceramite>25</HP_Ceramite>
         </costList>	
         <thingCategories Inherit="False">
-            <li>GW_Apparel_AstraMilitarum_Armour</li>
+            <li>GW_Apparel_AstraMilitarum_Commissariat</li>
         </thingCategories>
         <statBases>
             <MaxHitPoints>350</MaxHitPoints>
@@ -120,7 +120,7 @@
             <graphicClass>Graphic_Single</graphicClass>
         </graphicData>
         <thingCategories Inherit="False">
-            <li>GW_Apparel_AstraMilitarum_Armour</li>
+            <li>GW_Apparel_AstraMilitarum_Support</li>
         </thingCategories>
         <statBases>
             <MaxHitPoints>150</MaxHitPoints>

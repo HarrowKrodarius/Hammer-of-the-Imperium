@@ -61,7 +61,7 @@
             <li>Leathery</li>
         </stuffCategories>
         <thingCategories Inherit="False">
-            <li>GW_Apparel_AstraMilitarum_Armour</li>
+            <li>GW_Apparel_AstraMilitarum_Commissariat</li>
         </thingCategories>
         <statBases>
             <MaxHitPoints>250</MaxHitPoints>
@@ -110,7 +110,7 @@
             <li>Leathery</li>
         </stuffCategories>
         <thingCategories Inherit="False">
-            <li>GW_Apparel_AstraMilitarum_Armour</li>
+            <li>GW_Apparel_AstraMilitarum_Support</li>
         </thingCategories>
         <!-- <costList> -->
             <!-- <ComponentIndustrial>2</ComponentIndustrial> -->
@@ -181,7 +181,7 @@
 			<HP_Ceramite>25</HP_Ceramite>
         </costList>	
         <thingCategories Inherit="False">
-            <li>GW_Apparel_AstraMilitarum_Backpacks</li>
+            <li>GW_Apparel_AstraMilitarum_Cadian</li>
         </thingCategories>
         <statBases>
             <MaxHitPoints>350</MaxHitPoints>
