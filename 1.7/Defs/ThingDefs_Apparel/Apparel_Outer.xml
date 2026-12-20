@@ -60,8 +60,8 @@
             <li>Fabric</li>
             <li>Leathery</li>
         </stuffCategories>
-        <thingCategories>
-            <li>ApparelMisc</li>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Armour</li>
         </thingCategories>
         <statBases>
             <MaxHitPoints>250</MaxHitPoints>
@@ -109,8 +109,8 @@
             <li>Fabric</li>
             <li>Leathery</li>
         </stuffCategories>
-        <thingCategories>
-            <li>ApparelMisc</li>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Armour</li>
         </thingCategories>
         <!-- <costList> -->
             <!-- <ComponentIndustrial>2</ComponentIndustrial> -->
@@ -180,8 +180,8 @@
 			<ComponentIndustrial>2</ComponentIndustrial>
 			<HP_Ceramite>25</HP_Ceramite>
         </costList>	
-        <thingCategories>
-            <li>ApparelMisc</li>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Backpacks</li>
         </thingCategories>
         <statBases>
             <MaxHitPoints>350</MaxHitPoints>

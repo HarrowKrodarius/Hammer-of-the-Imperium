@@ -68,8 +68,8 @@
 			<ComponentIndustrial>2</ComponentIndustrial>
 			<HP_Ceramite>25</HP_Ceramite>
         </costList>	
-        <thingCategories>
-            <li>ApparelMisc</li>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Armour</li>
         </thingCategories>
         <statBases>
             <MaxHitPoints>350</MaxHitPoints>
@@ -119,8 +119,8 @@
             <texPath>Things/Cadian/CadianPsyker/CadianPsykerMiddle/GW_HOI_CadianPsykerMiddle</texPath>
             <graphicClass>Graphic_Single</graphicClass>
         </graphicData>
-        <thingCategories>
-            <li>ApparelMisc</li>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Armour</li>
         </thingCategories>
         <statBases>
             <MaxHitPoints>150</MaxHitPoints>

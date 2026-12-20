@@ -90,6 +90,9 @@
 
     <ThingDef ParentName="GW_HOI_HelmetBase">
         <defName>GW_HOI_Cadian_Helmet</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Headgear</li>
+        </thingCategories>
         <label>Cadian helmet</label>
         <description>With its distinctive shape and signature Death's Head Aquila, the Cadian flak helmet has become an enduring symbol of service in Astra Militarum. These mass-produced helmets offer minor protection against impact and ballistics, but in a galaxy of psychic horror and brutal weaponry, a few layers of duraplast do little more than offer some fleeting sense of security.</description>
         <graphicData>
@@ -129,6 +132,9 @@
 
     <ThingDef ParentName="GW_HOI_HelmetBase">
         <defName>GW_HOI_Cadian_CrewHelmet</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Headgear</li>
+        </thingCategories>
         <label>Cadian crew helmet</label>
         <description>Tank crews who distinguish themselves may have the privelege of wearing more protective headgear. This helm in particular offers greater impact protection along with a set of earmuffs designed to protect the crew's hearing from being damaged by the tank cannon and its thunderous roar.</description>
         <graphicData>
@@ -166,6 +172,9 @@
 	
     <ThingDef ParentName="GW_HOI_HelmetBase">
         <defName>GW_HOI_Cadian_CrewHelmetSoft</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Headgear</li>
+        </thingCategories>
         <label>Cadian crew soft-helmet</label>
         <description>Tank crews who distinguish themselves may have the privelege of wearing more protective headgear. This helm in particular offers greater impact protection along with a set of earmuffs designed to protect the crew's hearing from being damaged by the tank cannon and its thunderous roar.</description>
         <graphicData>
@@ -205,6 +214,9 @@
 
     <ThingDef ParentName="GW_HOI_HelmetBase">
         <defName>GW_HOI_Cadian_CastellenHelmet</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Headgear</li>
+        </thingCategories>
         <label>Cadian castellan helmet</label>
         <description>A carapace helm accentuated with golden laurels, convey an air of regal command. The laurel wreath has been a symbol of command since the days of old Terra, its image persisting long after the plants extinction.</description>
         <graphicData>
@@ -244,6 +256,9 @@
 
     <ThingDef ParentName="GW_HOI_HelmetBase">
         <defName>GW_HOI_Cadian_WhiteShieldHelmet</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Headgear</li>
+        </thingCategories>
         <label>Cadian Whiteshields helmet</label>
         <description>When its detractors seek to highlight the Imperium's brutality, it need only point to the Whiteshields. A grim tradition among the Cadians, Whiteshield platoons will often be referred to as "Cadets" or "Conscripts" to avoid calling them what they truly are; child soldiers.</description>
         <graphicData>
@@ -284,6 +299,9 @@
 
     <ThingDef ParentName="GW_HOI_HelmetBase">
         <defName>GW_HOI_CadianKasrkin_Helmet</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Headgear</li>
+        </thingCategories>
         <label>Kasrkin helmet</label>
         <description>Also made of Carapace armor, the Kasrkin helmet comes standard with a rebreather mask and an array of sensors, providing Cadia's elite warriors with every possible advantage.</description>
         <graphicData>
@@ -331,6 +349,9 @@
 	
     <ThingDef ParentName="GW_HOI_HelmetBase">
         <defName>GW_HOI_EngineseererHood</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Headgear</li>
+        </thingCategories>
         <label>Enginseer hood</label>
         <description>A red hood adorned with the cog-patterns of the Adeptus Mechanicus. This hood is fit for an enginseer of the Imperial Guard. \n\nEnginseers are somewhat looked-down on in the hierarchy of the Adeptus Mechanicus, because they do not usually contribute to the holy quest for knowledge.</description>
         <techLevel>Industrial</techLevel>
@@ -371,6 +392,9 @@
 	
     <ThingDef ParentName="GW_HOI_HelmetBase">
         <defName>GW_HOI_EngineseererMask</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Headgear</li>
+        </thingCategories>
         <label>Enginseer mask</label>
         <description>A respirator worn by Imperial Enginseers. It protects very well against environmental toxins, as well as being resistant to enemy attack. \n\nMany Enginseers are members of the mighty Titan Legions, their every hour dedicated to repairing and maintaining those holy avatars of the Omnissiah.</description>
         <techLevel>Industrial</techLevel>
@@ -437,6 +461,9 @@
 
     <ThingDef ParentName="GW_HOI_HelmetBase">
         <defName>GW_HOI_CadianPsyker_Helmet</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Headgear</li>
+        </thingCategories>
         <label>Sanctioned Psyker helmet</label>
         <description>The standard Psykana hood is lined with psionically-reactive crystals designed to bleed off excessive warp energy while blocking out excess stimuli, granting the psyker a level of relative stability for their otherwise volatile powers. While this protects the psyker from threats to the soul, the delicate machinery does little to protect the flesh from errant bullets or sharpened blades.</description>
         <graphicData>

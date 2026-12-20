@@ -59,6 +59,9 @@
 
     <ThingDef ParentName="GW_HOI_OnSkinBase">
         <defName>GW_HOI_Cadian_Fatigues</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Other</li>
+        </thingCategories>
         <label>Cadian fatigues</label>
 	    <description>Simple fatigues worn by all members of the Cadian Guard. The simple, cheap materials provide modest insulation from the elements but offer little protection in the face of bullets, blades, or teeth.</description>
         <recipeMaker>
@@ -92,6 +95,9 @@
 
     <ThingDef ParentName="GW_HOI_OnSkinBase">
         <defName>GW_HOI_Cadian_FatiguesGreen</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Other</li>
+        </thingCategories>
         <label>Cadian fatigues(green)</label>
 	    <description>Simple fatigues worn by all members of the Cadian Guard. The simple, cheap materials provide modest insulation from the elements but offer little protection in the face of bullets, blades, or teeth.</description>
         <recipeMaker>
@@ -124,6 +130,9 @@
 
     <ThingDef ParentName="GW_HOI_OnSkinBase">
         <defName>GW_HOI_Cadian_CrewJumpsuit</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Other</li>
+        </thingCategories>
         <label>Cadian jumpsuit</label>
 	    <description>Rugged, flexible, single-piece fatigues. Its numerous pockets and tool-belts make it a favored outfit for Cadia's artillerists and tank crews.</description>
         <recipeMaker>
@@ -158,6 +167,9 @@
 
     <ThingDef ParentName="GW_HOI_OnSkinBase">
         <defName>GW_HOI_CadianCommanderFatigues</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Other</li>
+        </thingCategories>
         <label>Cadian officer uniform</label>
 	    <description>Similar to standard fatigues, the Cadian officer's uniform sports a longer coat. While a modest change compared to the more ostentateous garb of other regimental officers, this uniform cuts an imposing figure, inspiring awe and obedience among the officer's subordinates.</description>
         <recipeMaker>
@@ -193,6 +205,9 @@
 
     <ThingDef ParentName="GW_HOI_OnSkinBase">
         <defName>GW_HOI_CommissarUniform</defName>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Other</li>
+        </thingCategories>
         <label>Cadian Commissar uniform</label>
 		<description>Trained in the offworld academy of the Schola Progenium, every Commisar is taught to command obedience by any means necessary. While some inspire awe through great deeds, most settle for commanding fear from the end of the bolter.</description>
        <recipeMaker>

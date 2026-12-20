@@ -23,8 +23,8 @@
         <costList>
             <Steel>10</Steel>
         </costList>
-        <thingCategories>
-            <li>ApparelUtility</li>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Other</li>
         </thingCategories>
         <tradeTags>
             <li>HPUtility</li>
@@ -92,8 +92,8 @@
         <costList>
             <Steel>10</Steel>
         </costList>
-        <thingCategories>
-            <li>ApparelUtility</li>
+        <thingCategories Inherit="False">
+            <li>GW_Apparel_AstraMilitarum_Other</li>
         </thingCategories>
         <tradeTags>
             <li>HPUtility</li>
