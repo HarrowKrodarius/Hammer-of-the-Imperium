@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Fixes to CE's Leman Russ upgrade patch. CE adds the pintle storm bolter's turret data
+	(AmmoSet_Bolter75) to the hull lascannon by mistake, so the hull lascannon read a bolter
+	ammo set and the storm bolter had no CE turret data. Las turrets get a projectile speed
+	(CE's lascannon round has none, so shots were aimed on a bad arc) and twin-barrel turrets
+	recoil 0 (Vehicle Framework adds recoil x barrel index to the CE shot angle).
+	Loaded only with Vehicle Framework (loadFolders: 1.7/Mods/Vehicles) and applied only with
+	Combat Extended. The module loads after Combat Extended, so these operations see CE's own
+	GrimWorld patches. Full conversions are skipped when the turret already has CE turret data,
+	and field fixes only set a value (replace or add), so nothing is applied twice if CE fixes
+	its own patch later (GW-053).
+-->
+<Patch>
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Combat Extended</li>
+		</mods>
+		<match Class="PatchOperationSequence">
+			<operations>
+
+				<!--===== GW_LemanRuss_HullLascannon: remove the misplaced storm bolter turret data =====-->
+				<li Class="PatchOperationConditional">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_HullLascannon"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"][ammoSet="AmmoSet_Bolter75"]</xpath>
+					<match Class="PatchOperationRemove">
+						<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_HullLascannon"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"][ammoSet="AmmoSet_Bolter75"]</xpath>
+					</match>
+				</li>
+
+				<!--===== GW_Vehicle_StormBolter: CE turret data meant for it =====-->
+				<li Class="PatchOperationConditional">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Vehicle_StormBolter"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]</xpath>
+					<nomatch Class="PatchOperationSequence">
+						<operations>
+							<li Class="PatchOperationAddModExtension">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Vehicle_StormBolter"]</xpath>
+								<value>
+									<li Class="Vehicles.CETurretDataDefModExtension">
+										<ammoSet>AmmoSet_Bolter75</ammoSet>
+										<shotHeight>1.5</shotHeight>
+										<speed>129</speed>
+										<sway>1.0</sway>
+										<spread>0.01</spread>
+										<recoil>0</recoil>
+									</li>
+								</value>
+							</li>
+						</operations>
+					</nomatch>
+				</li>
+
+				<!--===== GW_LemanRuss_HullLascannon: las projectile speed =====-->
+				<li Class="PatchOperationConditional">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_HullLascannon"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]</xpath>
+					<match Class="PatchOperationSequence">
+						<operations>
+							<li Class="PatchOperationConditional">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_HullLascannon"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]/speed</xpath>
+								<match Class="PatchOperationReplace">
+									<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_HullLascannon"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]/speed</xpath>
+									<value>
+										<speed>400</speed>
+									</value>
+								</match>
+								<nomatch Class="PatchOperationAdd">
+									<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_HullLascannon"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]</xpath>
+									<value>
+										<speed>400</speed>
+									</value>
+								</nomatch>
+							</li>
+							<li Class="PatchOperationConditional">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_HullLascannon"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]/shotHeight</xpath>
+								<match Class="PatchOperationReplace">
+									<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_HullLascannon"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]/shotHeight</xpath>
+									<value>
+										<shotHeight>1.5</shotHeight>
+									</value>
+								</match>
+								<nomatch Class="PatchOperationAdd">
+									<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_HullLascannon"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]</xpath>
+									<value>
+										<shotHeight>1.5</shotHeight>
+									</value>
+								</nomatch>
+							</li>
+						</operations>
+					</match>
+				</li>
+
+				<!--===== GW_LemanRuss_AnnihilatorTurret: las projectile speed, twin barrels =====-->
+				<li Class="PatchOperationConditional">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_AnnihilatorTurret"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]</xpath>
+					<match Class="PatchOperationSequence">
+						<operations>
+							<li Class="PatchOperationConditional">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_AnnihilatorTurret"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]/speed</xpath>
+								<match Class="PatchOperationReplace">
+									<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_AnnihilatorTurret"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]/speed</xpath>
+									<value>
+										<speed>400</speed>
+									</value>
+								</match>
+								<nomatch Class="PatchOperationAdd">
+									<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_AnnihilatorTurret"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]</xpath>
+									<value>
+										<speed>400</speed>
+									</value>
+								</nomatch>
+							</li>
+							<li Class="PatchOperationConditional">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_AnnihilatorTurret"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]/shotHeight</xpath>
+								<match Class="PatchOperationReplace">
+									<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_AnnihilatorTurret"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]/shotHeight</xpath>
+									<value>
+										<shotHeight>1.5</shotHeight>
+									</value>
+								</match>
+								<nomatch Class="PatchOperationAdd">
+									<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_AnnihilatorTurret"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]</xpath>
+									<value>
+										<shotHeight>1.5</shotHeight>
+									</value>
+								</nomatch>
+							</li>
+							<li Class="PatchOperationConditional">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_AnnihilatorTurret"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]/recoil</xpath>
+								<match Class="PatchOperationReplace">
+									<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_AnnihilatorTurret"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]/recoil</xpath>
+									<value>
+										<recoil>0</recoil>
+									</value>
+								</match>
+								<nomatch Class="PatchOperationAdd">
+									<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_AnnihilatorTurret"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]</xpath>
+									<value>
+										<recoil>0</recoil>
+									</value>
+								</nomatch>
+							</li>
+						</operations>
+					</match>
+				</li>
+
+				<!--===== GW_LemanRuss_ExterminatorTurret: twin barrels =====-->
+				<li Class="PatchOperationConditional">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_ExterminatorTurret"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]</xpath>
+					<match Class="PatchOperationSequence">
+						<operations>
+							<li Class="PatchOperationConditional">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_ExterminatorTurret"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]/recoil</xpath>
+								<match Class="PatchOperationReplace">
+									<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_ExterminatorTurret"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]/recoil</xpath>
+									<value>
+										<recoil>0</recoil>
+									</value>
+								</match>
+								<nomatch Class="PatchOperationAdd">
+									<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_ExterminatorTurret"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]</xpath>
+									<value>
+										<recoil>0</recoil>
+									</value>
+								</nomatch>
+							</li>
+						</operations>
+					</match>
+				</li>
+			</operations>
+		</match>
+	</Operation>
+</Patch>

@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Combat Extended support for the Chimera turrets that CE's own Chimera patch misses.
+	CE still targets the old turret name GW_Chimera_Main; the current upgrade turrets
+	GW_Chimera_MainBolter, GW_Chimera_MainLaser and GW_Chimera_Sponsor were left on the
+	NonCE ammo that CE removes with Vehicle Framework, so they could not be reloaded.
+	Loaded only with Vehicle Framework (loadFolders: 1.7/Mods/Vehicles) and applied only with
+	Combat Extended. The module loads after Combat Extended, so these operations see CE's own
+	GrimWorld patches. Full conversions are skipped when the turret already has CE turret data,
+	and field fixes only set a value (replace or add), so nothing is applied twice if CE fixes
+	its own patch later (GW-053).
+-->
+<Patch>
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Combat Extended</li>
+		</mods>
+		<match Class="PatchOperationSequence">
+			<operations>
+
+				<!--===== GW_Chimera_MainBolter: CE conversion (values from CE's GW_Chimera_HeavyBolter) =====-->
+				<li Class="PatchOperationConditional">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Chimera_MainBolter"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]</xpath>
+					<nomatch Class="PatchOperationSequence">
+						<operations>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Chimera_MainBolter"]/projectile</xpath>
+								<value>
+									<projectile>Bullet_Bolter998_Standard</projectile>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Chimera_MainBolter"]/reloadTimer</xpath>
+								<value>
+									<reloadTimer>7.8</reloadTimer>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Chimera_MainBolter"]/warmUpTimer</xpath>
+								<value>
+									<warmUpTimer>2.3</warmUpTimer>
+								</value>
+							</li>
+							<li Class="PatchOperationRemove">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Chimera_MainBolter"]/chargePerAmmoCount</xpath>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Chimera_MainBolter"]/genericAmmo</xpath>
+								<value>
+									<genericAmmo>false</genericAmmo>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Chimera_MainBolter"]/maxRange</xpath>
+								<value>
+									<maxRange>62</maxRange>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Chimera_MainBolter"]/ammunition/thingDefs</xpath>
+								<value>
+									<thingDefs>
+										<li>Ammo_Bolter998_Standard</li>
+										<li>Ammo_Bolter998_MetalStorm</li>
+										<li>Ammo_Bolter998_Kraken</li>
+										<li>Ammo_Bolter998_Inferno</li>
+									</thingDefs>
+								</value>
+							</li>
+							<li Class="PatchOperationAddModExtension">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Chimera_MainBolter"]</xpath>
+								<value>
+									<li Class="Vehicles.CETurretDataDefModExtension">
+										<ammoSet>AmmoSet_Bolter998</ammoSet>
+										<shotHeight>1.25</shotHeight>
+										<speed>229</speed>
+										<sway>1.0</sway>
+										<spread>0.01</spread>
+									</li>
+								</value>
+							</li>
+						</operations>
+					</nomatch>
+				</li>
+
+				<!--===== GW_Chimera_MainLaser: CE conversion (values from CE's GW_LemanRuss_HullLascannon) =====-->
+				<li Class="PatchOperationConditional">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Chimera_MainLaser"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]</xpath>
+					<nomatch Class="PatchOperationSequence">
+						<operations>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Chimera_MainLaser"]/magazineCapacity</xpath>
+								<value>
+									<magazineCapacity>300</magazineCapacity>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Chimera_MainLaser"]/genericAmmo</xpath>
+								<value>
+									<genericAmmo>false</genericAmmo>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Chimera_MainLaser"]/projectile</xpath>
+								<value>
+									<projectile>Bullet_Lasgun_Cannon</projectile>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Chimera_MainLaser"]/maxRange</xpath>
+								<value>
+									<maxRange>75</maxRange>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Chimera_MainLaser"]/ammunition/thingDefs</xpath>
+								<value>
+									<thingDefs>
+										<li>Ammo_LasgunPowerPack</li>
+									</thingDefs>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Chimera_MainLaser"]/chargePerAmmoCount</xpath>
+								<value>
+									<chargePerAmmoCount>5</chargePerAmmoCount>
+								</value>
+							</li>
+							<li Class="PatchOperationAddModExtension">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Chimera_MainLaser"]</xpath>
+								<value>
+									<li Class="Vehicles.CETurretDataDefModExtension">
+										<ammoSet>AmmoSet_Lasgun_Cannon</ammoSet>
+										<shotHeight>1.5</shotHeight>
+										<sway>1.0</sway>
+										<spread>0.01</spread>
+										<speed>400</speed>
+									</li>
+								</value>
+							</li>
+						</operations>
+					</nomatch>
+				</li>
+
+				<!--===== GW_Chimera_Sponsor: CE conversion (values from CE's GW_Chimera_HeavyBolter) =====-->
+				<li Class="PatchOperationConditional">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Chimera_Sponsor"]/modExtensions/li[@Class="Vehicles.CETurretDataDefModExtension"]</xpath>
+					<nomatch Class="PatchOperationSequence">
+						<operations>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Chimera_Sponsor"]/projectile</xpath>
+								<value>
+									<projectile>Bullet_Bolter998_Standard</projectile>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Chimera_Sponsor"]/reloadTimer</xpath>
+								<value>
+									<reloadTimer>7.8</reloadTimer>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Chimera_Sponsor"]/warmUpTimer</xpath>
+								<value>
+									<warmUpTimer>2.3</warmUpTimer>
+								</value>
+							</li>
+							<li Class="PatchOperationRemove">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Chimera_Sponsor"]/chargePerAmmoCount</xpath>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Chimera_Sponsor"]/genericAmmo</xpath>
+								<value>
+									<genericAmmo>false</genericAmmo>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Chimera_Sponsor"]/maxRange</xpath>
+								<value>
+									<maxRange>62</maxRange>
+								</value>
+							</li>
+							<li Class="PatchOperationReplace">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Chimera_Sponsor"]/ammunition/thingDefs</xpath>
+								<value>
+									<thingDefs>
+										<li>Ammo_Bolter998_Standard</li>
+										<li>Ammo_Bolter998_MetalStorm</li>
+										<li>Ammo_Bolter998_Kraken</li>
+										<li>Ammo_Bolter998_Inferno</li>
+									</thingDefs>
+								</value>
+							</li>
+							<li Class="PatchOperationAddModExtension">
+								<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Chimera_Sponsor"]</xpath>
+								<value>
+									<li Class="Vehicles.CETurretDataDefModExtension">
+										<ammoSet>AmmoSet_Bolter998</ammoSet>
+										<shotHeight>1.25</shotHeight>
+										<speed>229</speed>
+										<sway>1.0</sway>
+										<spread>0.01</spread>
+									</li>
+								</value>
+							</li>
+						</operations>
+					</nomatch>
+				</li>
+			</operations>
+		</match>
+	</Operation>
+</Patch>
