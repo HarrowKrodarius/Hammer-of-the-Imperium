@@ -65,7 +65,7 @@
 	<ThingDef ParentName="GW_HOI_Hat_CapBase">
 		<defName>GW_HOI_Cadian_Fieldcap</defName>
 		<thingCategories Inherit="False">
-			<li>GW_Apparel_AstraMilitarum_Cadian</li>
+			<li>GW_Apparel_AstraMilitarum_Cadian_Troopers</li>
 		</thingCategories>
 		<label>Cadian fieldcap</label>
 		<description>An unarmored field cap worn by Cadian guardsmen. The pronounced bill makes it a favorite among marksmen and sergeants who exchange the fleeting protection of flak for the ability to keep the sun out of their eyes.</description>
@@ -503,7 +503,7 @@
 	<ThingDef ParentName="GW_HOI_Hat_CapBase">
 		<defName>GW_HOI_CadianOfficerCap</defName>
 		<thingCategories Inherit="False">
-			<li>GW_Apparel_AstraMilitarum_Cadian</li>
+			<li>GW_Apparel_AstraMilitarum_Cadian_Officers</li>
 		</thingCategories>
 		<label>Cadian officer cap</label>
 		<description>An ornate cap commonly worn by officers of the Astra Militarum. The Intricate Death's Head emblazoned on the front sends a wordless message; To defy The Emperor is to meet a swift, inevitable death.</description>

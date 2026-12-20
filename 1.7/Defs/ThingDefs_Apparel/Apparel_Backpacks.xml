@@ -281,7 +281,7 @@
 	<ThingDef ParentName="GW_HOI_BackpackBase">
 		<defName>GW_HOI_KarskinMedicalBackpack</defName>
 		<thingCategories Inherit="False">
-			<li>GW_Apparel_AstraMilitarum_Cadian</li>
+			<li>GW_Apparel_AstraMilitarum_Cadian_Kasrkin</li>
 		</thingCategories>
 		<label>Kasrkin medicae backpack</label>
 		<description>A backpack containing medical supplies. Wearing it assists the user in tending to wounded troops in the field, yielding better tend quality. \n\nWhile the Guardsmen of the Astra Militarum are indeed expendable, they are still resources to be conserved, and combat medics save wounded soldiers who would otherwise be lost.</description>
@@ -393,7 +393,7 @@
 	<ThingDef ParentName="GW_HOI_BackpackBase">
 		<defName>GW_HOI_KarskinVoxBackpack</defName>
 		<thingCategories Inherit="False">
-			<li>GW_Apparel_AstraMilitarum_Cadian</li>
+			<li>GW_Apparel_AstraMilitarum_Cadian_Kasrkin</li>
 		</thingCategories>
 		<label>Kasrkin vox-caster backpack</label>
 		<description>An adapted version of the standard Kasrkin backpack, it comes with vox network accessibility, allowing for the unit to communicate with distant vox signals.\n\nIt provides power to weapons.</description>
@@ -566,7 +566,7 @@
 	<ThingDef ParentName="GW_HOI_BackpackBase">
 		<defName>GW_HOI_KarskinPowerBackpack</defName>
 		<thingCategories Inherit="False">
-			<li>GW_Apparel_AstraMilitarum_Cadian</li>
+			<li>GW_Apparel_AstraMilitarum_Cadian_Kasrkin</li>
 		</thingCategories>
 		<label>Kasrkin backpack</label>
 		<description>A compact, armored power unit integrated into gear. Supplies energy to integrated critical systems and their special equipment.\n\nIt provides power to weapons.</description>
@@ -629,7 +629,7 @@
 	<ThingDef ParentName="GW_HOI_BackpackBase">
 		<defName>GW_HOI_CadianFlamerWebbing</defName>
 		<thingCategories Inherit="False">
-			<li>GW_Apparel_AstraMilitarum_Cadian</li>
+			<li>GW_Apparel_AstraMilitarum_Cadian_Troopers</li>
 		</thingCategories>
 		<label>Cadian flamer webbing</label>
 		<description>Special webbings which allow guardsman to wield flamer. It is only cosmetic item.</description>
@@ -690,7 +690,7 @@
 	<ThingDef ParentName="GW_HOI_BackpackBase">
 		<defName>GW_HOI_PowerpackWebbing</defName>
 		<thingCategories Inherit="False">
-			<li>GW_Apparel_AstraMilitarum_Cadian</li>
+			<li>GW_Apparel_AstraMilitarum_Cadian_Troopers</li>
 		</thingCategories>
 		<label>Cadian powerpack webbing</label>
 		<description>Special webbings which allow guardsman to wield power weapons such plasmagun. It is only cosmetic item.</description>

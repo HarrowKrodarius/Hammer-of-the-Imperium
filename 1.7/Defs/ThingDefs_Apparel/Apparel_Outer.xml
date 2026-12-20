@@ -181,7 +181,7 @@
 			<HP_Ceramite>25</HP_Ceramite>
         </costList>	
         <thingCategories Inherit="False">
-            <li>GW_Apparel_AstraMilitarum_Cadian</li>
+            <li>GW_Apparel_AstraMilitarum_Cadian_Troopers</li>
         </thingCategories>
         <statBases>
             <MaxHitPoints>350</MaxHitPoints>

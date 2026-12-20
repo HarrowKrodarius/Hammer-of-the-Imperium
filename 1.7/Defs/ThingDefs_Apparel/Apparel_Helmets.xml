@@ -91,7 +91,7 @@
     <ThingDef ParentName="GW_HOI_HelmetBase">
         <defName>GW_HOI_Cadian_Helmet</defName>
         <thingCategories Inherit="False">
-            <li>GW_Apparel_AstraMilitarum_Cadian</li>
+            <li>GW_Apparel_AstraMilitarum_Cadian_Troopers</li>
         </thingCategories>
         <label>Cadian helmet</label>
         <description>With its distinctive shape and signature Death's Head Aquila, the Cadian flak helmet has become an enduring symbol of service in Astra Militarum. These mass-produced helmets offer minor protection against impact and ballistics, but in a galaxy of psychic horror and brutal weaponry, a few layers of duraplast do little more than offer some fleeting sense of security.</description>
@@ -133,7 +133,7 @@
     <ThingDef ParentName="GW_HOI_HelmetBase">
         <defName>GW_HOI_Cadian_CrewHelmet</defName>
         <thingCategories Inherit="False">
-            <li>GW_Apparel_AstraMilitarum_Cadian</li>
+            <li>GW_Apparel_AstraMilitarum_Cadian_Crew</li>
         </thingCategories>
         <label>Cadian crew helmet</label>
         <description>Tank crews who distinguish themselves may have the privelege of wearing more protective headgear. This helm in particular offers greater impact protection along with a set of earmuffs designed to protect the crew's hearing from being damaged by the tank cannon and its thunderous roar.</description>
@@ -173,7 +173,7 @@
     <ThingDef ParentName="GW_HOI_HelmetBase">
         <defName>GW_HOI_Cadian_CrewHelmetSoft</defName>
         <thingCategories Inherit="False">
-            <li>GW_Apparel_AstraMilitarum_Cadian</li>
+            <li>GW_Apparel_AstraMilitarum_Cadian_Crew</li>
         </thingCategories>
         <label>Cadian crew soft-helmet</label>
         <description>Tank crews who distinguish themselves may have the privelege of wearing more protective headgear. This helm in particular offers greater impact protection along with a set of earmuffs designed to protect the crew's hearing from being damaged by the tank cannon and its thunderous roar.</description>
@@ -215,7 +215,7 @@
     <ThingDef ParentName="GW_HOI_HelmetBase">
         <defName>GW_HOI_Cadian_CastellenHelmet</defName>
         <thingCategories Inherit="False">
-            <li>GW_Apparel_AstraMilitarum_Cadian</li>
+            <li>GW_Apparel_AstraMilitarum_Cadian_Officers</li>
         </thingCategories>
         <label>Cadian castellan helmet</label>
         <description>A carapace helm accentuated with golden laurels, convey an air of regal command. The laurel wreath has been a symbol of command since the days of old Terra, its image persisting long after the plants extinction.</description>
@@ -257,7 +257,7 @@
     <ThingDef ParentName="GW_HOI_HelmetBase">
         <defName>GW_HOI_Cadian_WhiteShieldHelmet</defName>
         <thingCategories Inherit="False">
-            <li>GW_Apparel_AstraMilitarum_Cadian</li>
+            <li>GW_Apparel_AstraMilitarum_Cadian_Troopers</li>
         </thingCategories>
         <label>Cadian Whiteshields helmet</label>
         <description>When its detractors seek to highlight the Imperium's brutality, it need only point to the Whiteshields. A grim tradition among the Cadians, Whiteshield platoons will often be referred to as "Cadets" or "Conscripts" to avoid calling them what they truly are; child soldiers.</description>
@@ -300,7 +300,7 @@
     <ThingDef ParentName="GW_HOI_HelmetBase">
         <defName>GW_HOI_CadianKasrkin_Helmet</defName>
         <thingCategories Inherit="False">
-            <li>GW_Apparel_AstraMilitarum_Cadian</li>
+            <li>GW_Apparel_AstraMilitarum_Cadian_Kasrkin</li>
         </thingCategories>
         <label>Kasrkin helmet</label>
         <description>Also made of Carapace armor, the Kasrkin helmet comes standard with a rebreather mask and an array of sensors, providing Cadia's elite warriors with every possible advantage.</description>

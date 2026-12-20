@@ -49,7 +49,7 @@
     <ThingDef ParentName="GW_HOI_ArmorBase">
         <defName>GW_HOI_Cadian_FlakArmor</defName>
         <thingCategories Inherit="False">
-            <li>GW_Apparel_AstraMilitarum_Cadian</li>
+            <li>GW_Apparel_AstraMilitarum_Cadian_Troopers</li>
         </thingCategories>
         <label>Cadian flak armor</label>
         <description>The iconic Cadian Flak Armor is a testament to both reliability and resilience. Crafted for the soldiers of Cadia, this battle-tested armor strikes a balance between durability and mobility. The distinctive design not only offers protection against small-arms fire, but also stands as a symbol of the regiment's unflinching resolve.</description>
@@ -99,7 +99,7 @@
     <ThingDef ParentName="GW_HOI_ArmorBase">
         <defName>GW_HOI_Cadian_CrewArmor</defName>
         <thingCategories Inherit="False">
-            <li>GW_Apparel_AstraMilitarum_Cadian</li>
+            <li>GW_Apparel_AstraMilitarum_Cadian_Crew</li>
         </thingCategories>
         <label>Cadian crew armor</label>
         <description>This light flak armor has little use in direct combat, but offers rudimentary protection for tank and artillery crews. Cadian combat doctrine favors liberal use of war machines and is thus incentivised to keep those who man them alive.</description>
@@ -148,7 +148,7 @@
     <ThingDef ParentName="GW_HOI_ArmorBase">
         <defName>GW_HOI_CadianCommanderArmor</defName>
         <thingCategories Inherit="False">
-            <li>GW_Apparel_AstraMilitarum_Cadian</li>
+            <li>GW_Apparel_AstraMilitarum_Cadian_Officers</li>
         </thingCategories>
         <label>Cadian castellan armor</label>
         <description>Light, durable, and sporting the distinct markings, to don the Castellan Armor is to take on the responsibilities of command. While few commanders enter the battlefield, the Castellan is always prepared to take up arms and lead from the front.</description>
@@ -196,7 +196,7 @@
     <ThingDef ParentName="GW_HOI_ArmorBase">
         <defName>GW_HOI_CadianOfficerArmor</defName>
         <thingCategories Inherit="False">
-            <li>GW_Apparel_AstraMilitarum_Cadian</li>
+            <li>GW_Apparel_AstraMilitarum_Cadian_Officers</li>
         </thingCategories>
         <label>Cadian officer armor</label>
         <description>More durable than humble Flak, Carapace armor is issues to those considered to be less expendible than the rank-and-file. This suit of Carapace has been modified with a built-in gorget, denoting an Officer's rank. To wear such armor without the proper rank is considered "Impersonation of an officer" and grounds for immediate execution.</description>
@@ -244,7 +244,7 @@
     <ThingDef ParentName="GW_HOI_ArmorBase">
         <defName>GW_HOI_CadianKasrkin_FlakArmor</defName>
         <thingCategories Inherit="False">
-            <li>GW_Apparel_AstraMilitarum_Cadian</li>
+            <li>GW_Apparel_AstraMilitarum_Cadian_Kasrkin</li>
         </thingCategories>
         <label>Kasrkin carapace armor</label>
         <description>Crafted from layers of Ceramite and Armaplas, Carapace armor is favored by officers and elite soldiers for its supreme protection and durability. This particular model is favored by the Kasrkin elites, prized for its ability to keep them fighting even in the face of withering gunfire.</description>
@@ -315,7 +315,7 @@
     <ThingDef ParentName="GW_HOI_ArmorBase">
         <defName>GW_HOI_CadianKasrkin_HeavyArmor</defName>
         <thingCategories Inherit="False">
-            <li>GW_Apparel_AstraMilitarum_Cadian</li>
+            <li>GW_Apparel_AstraMilitarum_Cadian_Kasrkin</li>
         </thingCategories>
         <label>Kasrkin heavy armor</label>
         <description>Heavier and more durable than even standard Carapace, this armor exchanges maneuverability for additional protection.</description>
