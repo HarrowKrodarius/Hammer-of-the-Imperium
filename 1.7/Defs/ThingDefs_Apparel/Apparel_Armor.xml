@@ -283,8 +283,6 @@
             <bodyPartGroups>
                 <li>Legs</li>
                 <li>Arms</li>
-				<li MayRequire="ceteam.combatextended">Hands</li>
-				<li MayRequire="ceteam.combatextended">Feet</li>
             </bodyPartGroups>
             <wornGraphicPath>Things/Cadian/Middle/GW_HOI_KarskinCarapaceArmor</wornGraphicPath>
             <tags>
@@ -292,24 +290,6 @@
                 <li>40kKasrkinArmor</li>
             </tags>
         </apparel>
-	    <modExtensions>
-            <li Class="CombatExtended.PartialArmorExt" MayRequire="ceteam.combatextended">
-                <stats>		  				  
-                    <li>
-                        <ArmorRating_Sharp>0.7</ArmorRating_Sharp>
-                        <parts>
-                            <li>Hand</li>
-                        </parts>
-                    </li>
-                    <li>
-                        <ArmorRating_Blunt>0.7</ArmorRating_Blunt>
-                        <parts>
-                            <li>Hand</li>
-                        </parts>
-                    </li>
-                </stats>
-            </li>
-	    </modExtensions>
     </ThingDef>  
 
     <ThingDef ParentName="GW_HOI_ArmorBase">
@@ -354,8 +334,6 @@
             <bodyPartGroups>
                 <li>Legs</li>
                 <li>Arms</li>
-				<li MayRequire="ceteam.combatextended">Hands</li>
-				<li MayRequire="ceteam.combatextended">Feet</li>
             </bodyPartGroups>
             <wornGraphicPath>Things/Cadian/Middle/GW_HOI_KarskinCarapaceHeavyArmor</wornGraphicPath>
             <tags>
@@ -364,22 +342,7 @@
             </tags>
         </apparel>
 	    <modExtensions>
-            <li Class="CombatExtended.PartialArmorExt" MayRequire="ceteam.combatextended">
-                <stats>		  				  
-                    <li>
-                        <ArmorRating_Sharp>0.7</ArmorRating_Sharp>
-                        <parts>
-                            <li>Hand</li>
-                        </parts>
-                    </li>
-                    <li>
-                        <ArmorRating_Blunt>0.7</ArmorRating_Blunt>
-                        <parts>
-                            <li>Hand</li>
-                        </parts>
-                    </li>
-                </stats>
-            </li>
+            <!-- Combat Extended: CE's own Hammer patch replaces this node with its partial armour values. -->
 	    </modExtensions>
     </ThingDef>  
     

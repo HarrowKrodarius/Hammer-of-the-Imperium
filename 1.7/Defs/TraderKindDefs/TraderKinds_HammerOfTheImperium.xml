@@ -125,17 +125,6 @@
                     <max>3</max>
                 </thingDefCountRange>
             </li>
-            <li Class="StockGenerator_Tag" MayRequire="ceteam.combatextended">
-                <tradeTag>GW_AM_Ammo</tradeTag>
-                <countRange>
-                    <min>100</min>
-                    <max>150</max>
-                </countRange>
-                <thingDefCountRange>
-                    <min>7</min>
-                    <max>15</max>
-                </thingDefCountRange>
-            </li>
 			<li Class="StockGenerator_BuyExpensiveSimple" />
         </stockGenerators>
     </TraderKindDef>
@@ -264,17 +253,6 @@
                 <thingDefCountRange>
                     <min>0</min>
                     <max>2</max>
-                </thingDefCountRange>
-            </li>
-            <li Class="StockGenerator_Tag" MayRequire="ceteam.combatextended">
-                <tradeTag>GW_AM_Ammo</tradeTag>
-                <countRange>
-                    <min>50</min>
-                    <max>100</max>
-                </countRange>
-                <thingDefCountRange>
-                    <min>3</min>
-                    <max>7</max>
                 </thingDefCountRange>
             </li>
 			<li Class="StockGenerator_BuyExpensiveSimple" />

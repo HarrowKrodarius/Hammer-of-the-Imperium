@@ -98,7 +98,6 @@
 			<MoveSpeed>-0.1</MoveSpeed>
 			<CarryingCapacity>20</CarryingCapacity>
 			<VEF_MassCarryCapacity>20</VEF_MassCarryCapacity>
-			<CarryBulk MayRequire="CETeam.CombatExtended">15</CarryBulk>
 		</equippedStatOffsets>
 		<apparel>
 			<wornGraphicPath>Things/Backpacks/Small_Backpack</wornGraphicPath>
@@ -149,7 +148,6 @@
 			<MoveSpeed>-0.35</MoveSpeed>
 			<CarryingCapacity>40</CarryingCapacity>
 			<VEF_MassCarryCapacity>40</VEF_MassCarryCapacity>
-			<CarryBulk MayRequire="CETeam.CombatExtended">30</CarryBulk>
 		</equippedStatOffsets>
 		<apparel>
 			<wornGraphicPath>Things/Backpacks/Large_Backpack</wornGraphicPath>
@@ -199,7 +197,6 @@
 			<WorkSpeedGlobal>0.1</WorkSpeedGlobal>
 			<CarryingCapacity>5</CarryingCapacity>
 			<VEF_MassCarryCapacity>5</VEF_MassCarryCapacity>
-			<CarryBulk MayRequire="CETeam.CombatExtended">5</CarryBulk>
 		</equippedStatOffsets>
 		<apparel>
 			<wornGraphicPath>Things/Backpacks/GW_HOI_CadianBattlelineBackpack</wornGraphicPath>
@@ -251,7 +248,6 @@
 			<MedicalTendQuality>0.3</MedicalTendQuality>
 			<!-- <MedicalOperationSpeed>0.2</MedicalOperationSpeed> -->
 			<MedicalSurgerySuccessChance>0.15</MedicalSurgerySuccessChance>
-			<CarryBulk MayRequire="CETeam.CombatExtended">5</CarryBulk>
 		</equippedStatOffsets>
 		<costList>
 			<Cloth>150</Cloth>
@@ -306,7 +302,6 @@
 			<MedicalTendQuality>0.3</MedicalTendQuality>
 			<!-- <MedicalOperationSpeed>0.2</MedicalOperationSpeed> -->
 			<MedicalSurgerySuccessChance>0.15</MedicalSurgerySuccessChance>
-			<CarryBulk MayRequire="CETeam.CombatExtended">5</CarryBulk>
 		</equippedStatOffsets>
 		<stuffCategories Inherit="false" IsNull="True" />
 		<costStuffCount Inherit="false" />
@@ -596,8 +591,6 @@
 			<WorkSpeedGlobal>0.2</WorkSpeedGlobal>
 			<CarryingCapacity>25</CarryingCapacity>
 			<VEF_MassCarryCapacity>25</VEF_MassCarryCapacity>
-			<CarryBulk MayRequire="CETeam.CombatExtended">35</CarryBulk>
-			<CarryWeight MayRequire="CETeam.CombatExtended">20</CarryWeight>
 		</equippedStatOffsets>
 		<stuffCategories Inherit="false" IsNull="True" />
 		<costStuffCount Inherit="false" />

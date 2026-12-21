@@ -60,26 +60,6 @@
         <disallowedTraits>
             <li>Brawler</li>
         </disallowedTraits>
-        <modExtensions>
-            <li Class="CombatExtended.LoadoutPropertiesExtension" MayRequire="ceteam.combatextended">
-			    <primaryMagazineCount>
-				    <min>3</min>
-				    <max>5</max>
-			    </primaryMagazineCount>
-				<sidearms>
-					<li>
-						<generateChance>0.5</generateChance>
-						<sidearmMoney>
-							<min>300</min>
-							<max>500</max>
-						</sidearmMoney>
-						<weaponTags>
-							<li>CE_Sidearm_Melee</li>
-						</weaponTags>
-					</li>
-				</sidearms>
-		    </li>
-        </modExtensions>
     </PawnKindDef>
 
     <PawnKindDef Name="GW_HOI_MeleeTier1" ParentName="GW_HOI_PawnBase" Abstract="True">
@@ -128,26 +108,6 @@
         <disallowedTraits>
             <li>Brawler</li>
         </disallowedTraits>
-        <modExtensions>
-            <li Class="CombatExtended.LoadoutPropertiesExtension" MayRequire="ceteam.combatextended">
-			    <primaryMagazineCount>
-				    <min>3</min>
-				    <max>5</max>
-			    </primaryMagazineCount>
-				<sidearms>
-					<li>
-						<generateChance>0.7</generateChance>
-						<sidearmMoney>
-							<min>400</min>
-							<max>700</max>
-						</sidearmMoney>
-						<weaponTags>
-							<li>CE_Sidearm_Melee</li>
-						</weaponTags>
-					</li>
-				</sidearms>
-		    </li>
-        </modExtensions>
     </PawnKindDef>
 
     <PawnKindDef Name="GW_HOI_MeleeTier2" ParentName="GW_HOI_PawnBase" Abstract="True">
@@ -194,26 +154,6 @@
         <disallowedTraits>
             <li>Brawler</li>
         </disallowedTraits>
-        <modExtensions>
-            <li Class="CombatExtended.LoadoutPropertiesExtension" MayRequire="ceteam.combatextended">
-			    <primaryMagazineCount>
-				    <min>3</min>
-				    <max>5</max>
-			    </primaryMagazineCount>
-				<sidearms>
-					<li>
-						<generateChance>0.9</generateChance>
-						<sidearmMoney>
-							<min>750</min>
-							<max>1000</max>
-						</sidearmMoney>
-						<weaponTags>
-							<li>CE_Sidearm_Melee</li>
-						</weaponTags>
-					</li>
-				</sidearms>
-		    </li>
-        </modExtensions>
     </PawnKindDef>
 
     <PawnKindDef Name="GW_HOI_MeleeTier3" ParentName="GW_HOI_PawnBase" Abstract="True">
@@ -258,26 +198,6 @@
                 <range>5~12</range>
             </li>
         </skills>
-        <modExtensions>
-            <li Class="CombatExtended.LoadoutPropertiesExtension" MayRequire="ceteam.combatextended">
-			    <primaryMagazineCount>
-				    <min>3</min>
-				    <max>5</max>
-			    </primaryMagazineCount>
-				<sidearms>
-					<li>
-						<generateChance>0.9</generateChance>
-						<sidearmMoney>
-							<min>750</min>
-							<max>2500</max>
-						</sidearmMoney>
-						<weaponTags>
-							<li>GW_HOI_CommissarMelee</li>
-						</weaponTags>
-					</li>
-				</sidearms>
-		    </li>
-        </modExtensions>
     </PawnKindDef>
 
     <PawnKindDef Name="GW_HOI_Commissar" ParentName="GW_HOI_PawnBase" Abstract="True">
@@ -302,26 +222,6 @@
                 <range>8~14</range>
             </li>
         </skills>
-        <modExtensions>
-            <li Class="CombatExtended.LoadoutPropertiesExtension" MayRequire="ceteam.combatextended">
-			    <primaryMagazineCount>
-				    <min>3</min>
-				    <max>5</max>
-			    </primaryMagazineCount>
-				<sidearms>
-					<li>
-						<generateChance>0.9</generateChance>
-						<sidearmMoney>
-							<min>750</min>
-							<max>3000</max>
-						</sidearmMoney>
-						<weaponTags>
-							<li>GW_HOI_CommissarMelee</li>
-						</weaponTags>
-					</li>
-				</sidearms>
-		    </li>
-        </modExtensions>
     </PawnKindDef>
 
             <!-- Pawns -->
@@ -521,25 +421,5 @@
                 <range>10~15</range>
             </li>
         </skills>
-        <modExtensions>
-            <li Class="CombatExtended.LoadoutPropertiesExtension" MayRequire="ceteam.combatextended">
-			    <primaryMagazineCount>
-				    <min>3</min>
-				    <max>5</max>
-			    </primaryMagazineCount>
-				<sidearms>
-					<li>
-						<generateChance>1</generateChance>
-						<sidearmMoney>
-							<min>2500</min>
-							<max>3000</max>
-						</sidearmMoney>
-						<weaponTags>
-							<li>CE_Sidearm_Melee</li>
-						</weaponTags>
-					</li>
-				</sidearms>
-		    </li>
-        </modExtensions>
     </PawnKindDef>
 </Defs>

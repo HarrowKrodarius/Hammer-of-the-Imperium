@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+	<!-- GW-057 Step 02.4: Combat Extended values moved out of 1.7/Defs/ThingDefs_Apparel/Apparel_Backpacks.xml
+	     (they were written inline with MayRequire). Same values; loads only with CE. -->
+
+	<!-- GW_HOI_SmallBackpack -->
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="GW_HOI_SmallBackpack"]/equippedStatOffsets</xpath>
+		<value>
+			<CarryBulk>15</CarryBulk>
+		</value>
+	</Operation>
+	<!-- GW_HOI_LargeBackpack -->
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="GW_HOI_LargeBackpack"]/equippedStatOffsets</xpath>
+		<value>
+			<CarryBulk>30</CarryBulk>
+		</value>
+	</Operation>
+	<!-- GW_HOI_BattlelineBackpack -->
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="GW_HOI_BattlelineBackpack"]/equippedStatOffsets</xpath>
+		<value>
+			<CarryBulk>5</CarryBulk>
+		</value>
+	</Operation>
+	<!-- GW_HOI_MedicalBackpack -->
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="GW_HOI_MedicalBackpack"]/equippedStatOffsets</xpath>
+		<value>
+			<CarryBulk>5</CarryBulk>
+		</value>
+	</Operation>
+	<!-- GW_HOI_KarskinMedicalBackpack -->
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="GW_HOI_KarskinMedicalBackpack"]/equippedStatOffsets</xpath>
+		<value>
+			<CarryBulk>5</CarryBulk>
+		</value>
+	</Operation>
+	<!-- GW_HOI_KarskinPowerBackpack -->
+	<Operation Class="PatchOperationAdd">
+		<xpath>Defs/ThingDef[defName="GW_HOI_KarskinPowerBackpack"]/equippedStatOffsets</xpath>
+		<value>
+			<CarryBulk>35</CarryBulk>
+			<CarryWeight>20</CarryWeight>
+		</value>
+	</Operation>
+
+</Patch>
