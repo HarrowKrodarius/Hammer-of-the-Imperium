@@ -52,7 +52,7 @@ introduce new gameplay balance changes.
 | Repository organization | Complete |
 | Technical migration validation | Passed within documented scope |
 | Development integration | Technical validation and remote staging integration complete; release permissions remain under maintainer responsibility |
-| Workshop release | Pending collection release readiness |
+| Workshop release | In preparation (Phase 02) |
 
 Historical RimWorld 1.5 and 1.6 files remain preserved but are
 not actively maintained or newly validated game versions.
@@ -104,14 +104,10 @@ Back up existing saves before changing installed mod versions.
 
 ### Steam Workshop
 
-The original Workshop publication identifier has been removed
-from the continuation's active metadata.
-
-No new continuation Workshop publication is announced here.
-
-The initial collection-wide release belongs to Phase 02 and
-remains subject to collection acceptance and applicable
-redistribution permissions.
+The first Workshop release of the collection is in preparation
+(Phase 02). Until it is announced here, there is no Workshop
+version of this continuation. See [CHANGELOG.md](CHANGELOG.md)
+for what is in version 1.0.0.
 
 ## RimWorld 1.7 Migration
 
@@ -201,6 +197,7 @@ Existing definition identifiers and texture paths remain unchanged.
     |-- WeaponTweakData/
     |-- loadFolders.xml
     |-- BUILDING.md
+    |-- CHANGELOG.md
     |-- LICENSE
     |-- NOTICE.md
     |-- README.md
@@ -263,21 +260,15 @@ profiles and scenarios.
 
 ## Known Limitations
 
-The following areas remain outside the completed migration scope:
+- Saves made with the original 1.6 versions should load. Keep a backup before you switch.
+- Lascannons do less damage than intended, because this module replaces the Core Imperialis
+  lascannon shot with a weaker one (GW-056). Planned for an update after the release.
+- Ogryns, Ratlings and the trench map generator are not active.
+- The Even More Linkables patch is untested, because that mod has no RimWorld 1.7 version.
+- Most gameplay testing was done with Combat Extended. Without it, the module was only
+  started and spot-checked.
 
-- Gameplay without Combat Extended, and without Vanilla
-  Expanded Security.
-- Combat Extended's own GrimWorld vehicle patches target older
-  turret names and produce vehicle ammunition errors with
-  Vehicle Framework (tracked collection-wide).
-- Duplicate definitions shared with Core Imperialis: the
-  lascannon shot and the backpack apparel layer.
-- The Even More Linkables patch, retained unchanged but untested
-  because its target mod is unsupported on 1.7.
-- Abhumans integration and the trench map generator (dormant).
-- Broader third-party mod compatibility.
-- Historical save compatibility outside the tested colony.
-- Final collection-wide redistribution and release review.
+Report problems on the [issue page](https://github.com/HarrowKrodarius/Hammer-of-the-Imperium/issues).
 
 ## Development
 
