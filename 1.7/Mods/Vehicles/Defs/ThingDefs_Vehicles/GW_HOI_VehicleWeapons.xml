@@ -25,7 +25,10 @@
     <Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_Vehicle_HeavyBolter</defName>
 		<label>Heavy Bolter</label>
-		<description>A sponson-mounted heavy bolter used on the Imperial vehicles. Fires 0.998 cal bolts.</description>
+		<description>A sponson-mounted heavy bolter used on the Imperial vehicles. Fires 0.998 cal bolts.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; 0.998cal heavy bolter ammo</description>
+		<descriptionHyperlinks>
+			<ThingDef>GW_HeavyBolterNonCE</ThingDef>
+		</descriptionHyperlinks>
 		<turretType>Rotatable</turretType>
 		<shotSound>Shot_Autocannon</shotSound>
 		<projectile>GW_Bullet_HeavyBolter</projectile>
@@ -91,7 +94,10 @@
     <Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_Vehicle_HeavyFlamer</defName>
 		<label>Heavy Flamer</label>
-		<description>A sponson-mounted heavy flamer used on the Imperial vehicles.</description>
+		<description>A sponson-mounted heavy flamer used on the Imperial vehicles.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; chemfuel</description>
+		<descriptionHyperlinks>
+			<ThingDef>Chemfuel</ThingDef>
+		</descriptionHyperlinks>
 		<turretType>Rotatable</turretType>
 		<shotSound>GW_AM_Flamer_Sound</shotSound>
 		<projectile>GW_Bullet_HeavyFlamer</projectile>

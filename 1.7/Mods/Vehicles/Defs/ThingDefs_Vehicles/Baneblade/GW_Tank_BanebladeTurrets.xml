@@ -46,7 +46,10 @@
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_Baneblade_PrimaryTurret</defName>
 		<label>Baneblade main cannon</label>
-		<description>A turret-mounted Baneblade Cannon, used on the eponymous Baneblade heavy tank. Fires 250mm Battle Cannon shells.</description>
+		<description>A turret-mounted Baneblade Cannon, used on the eponymous Baneblade heavy tank. Fires 250mm Battle Cannon shells.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; 250mm battle cannon shells</description>
+		<descriptionHyperlinks>
+			<ThingDef>GW_BanePrimaryCannonShellNonCE</ThingDef>
+		</descriptionHyperlinks>
 		<turretType>Rotatable</turretType>
 		<shotSound>Shot_TurretSniper</shotSound>
 		<projectile>Bullet_Baneblade_MainTurret</projectile>
@@ -108,7 +111,10 @@
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_Baneblade_CoaaxTurret</defName>
 		<label>Baneblade Coax cannon</label>
-		<description>A coaxial autocannon slaved to the Baneblade Cannon. Fires 0.787 cal autocannon rounds.</description>
+		<description>A coaxial autocannon slaved to the Baneblade Cannon. Fires 0.787 cal autocannon rounds.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; 0.787cal autocannon ammo</description>
+		<descriptionHyperlinks>
+			<ThingDef>GW_AutocannonammoNonCE</ThingDef>
+		</descriptionHyperlinks>
 		<turretType>Rotatable</turretType>
 		<shotSound>Shot_TurretSniper</shotSound>
 		<projectile>GW_Bullet_Autocannon</projectile>
@@ -166,7 +172,10 @@
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_Baneblade_Lasgun</defName>
 		<label>lasgun</label>
-		<description>A turret-mounted lascannon, used on the Baneblade as secondary turrets. Consumes lascannon battery packs.</description>
+		<description>A turret-mounted lascannon, used on the Baneblade as secondary turrets. Consumes lascannon battery packs.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; lascannon battery packs</description>
+		<descriptionHyperlinks>
+			<ThingDef>GW_LascannonammoNonCE</ThingDef>
+		</descriptionHyperlinks>
 		
 		<turretType>Rotatable</turretType>
 		<shotSound>GW_Lascannon_Gun_Sound</shotSound>
@@ -244,7 +253,10 @@
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_Baneblade_BoltersecondaryTurret</defName>
 		<label>Baneblade main cannon</label>
-		<description>A turret-mounted twin-linked heavy bolter, used as a secondary turret on the Baneblade. Fires 0.998 cal bolts.</description>
+		<description>A turret-mounted twin-linked heavy bolter, used as a secondary turret on the Baneblade. Fires 0.998 cal bolts.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; 0.998cal heavy bolter ammo</description>
+		<descriptionHyperlinks>
+			<ThingDef>GW_HeavyBolterNonCE</ThingDef>
+		</descriptionHyperlinks>
 		<turretType>Rotatable</turretType>
 		<shotSound>GW_Heavy_Bolt_Gun_Sound</shotSound>
 		<projectile>GW_Bullet_HeavyBolter</projectile>
@@ -328,7 +340,10 @@
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_Baneblade_Demolisher</defName>
 		<label>Baneblade main cannon</label>
-		<description>A hull-mounted Demolisher Cannon used on the Baneblade. Fires 380mm demolisher shells.</description>
+		<description>A hull-mounted Demolisher Cannon used on the Baneblade. Fires 380mm demolisher shells.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; 380mm demolisher cannon shells</description>
+		<descriptionHyperlinks>
+			<ThingDef>GW_DemolisherCannonShellNonCE</ThingDef>
+		</descriptionHyperlinks>
 		<turretType>Rotatable</turretType>
 		<shotSound>Shot_TurretSniper</shotSound>
 		<projectile>GW_Bullet_Demolisher_Round</projectile>
@@ -386,7 +401,10 @@
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_Baneblade_HeavyBolter</defName>
 		<label>A twin-linked, sponson-mounted heavy bolter used on the Baneblade. Fires 0.998 cal bolts.</label>
-		<description>bolt.</description>
+		<description>bolt.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; 0.998cal heavy bolter ammo</description>
+		<descriptionHyperlinks>
+			<ThingDef>GW_HeavyBolterNonCE</ThingDef>
+		</descriptionHyperlinks>
 		<turretType>Rotatable</turretType>
 		<shotSound>GW_Heavy_Bolt_Gun_Sound</shotSound>
 		<projectile>GW_Bullet_HeavyBolter</projectile>

@@ -1,0 +1,551 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Combat Extended: turret ammunition text and links (GrimWorld Unofficial, GW-057 Step 02.8).
+
+	Every vehicle turret description ends with an Ammunition line and a link to its ammo; Vehicle Framework
+	shows them in the vehicle's info card for each turret the vehicle has, upgrades included. Under
+	Combat Extended the turrets use CE ammo sets instead of the GrimWorld NonCE ammo (which CE removes),
+	so this file swaps the line and the link to the CE ammo set each turret uses.
+
+	Loaded only with Vehicle Framework (loadFolders: 1.7/Mods/Vehicles) and applied only with Combat Extended.
+-->
+<Patch>
+	<Operation Class="PatchOperationFindMod">
+		<mods>
+			<li>Combat Extended</li>
+		</mods>
+		<match Class="PatchOperationSequence">
+			<operations>
+
+				<!--===== GW_AMbike_MainB =====-->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_AMbike_MainB"]/description</xpath>
+					<value>
+						<description>A fixed, front-mounted heavy bolter attached to the front of an Astra Militarum Bike. Fires 0.998 cal bolts.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; .998 cal bolter shells</description>
+					</value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_AMbike_MainB"]/descriptionHyperlinks</xpath>
+					<value>
+						<descriptionHyperlinks>
+							<CombatExtended.AmmoSetDef>AmmoSet_Bolter998</CombatExtended.AmmoSetDef>
+						</descriptionHyperlinks>
+					</value>
+				</li>
+
+				<!--===== GW_Baneblade_PrimaryTurret =====-->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Baneblade_PrimaryTurret"]/description</xpath>
+					<value>
+						<description>A turret-mounted Baneblade Cannon, used on the eponymous Baneblade heavy tank. Fires 250mm Battle Cannon shells.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; 120x570mmR cannon shells</description>
+					</value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Baneblade_PrimaryTurret"]/descriptionHyperlinks</xpath>
+					<value>
+						<descriptionHyperlinks>
+							<CombatExtended.AmmoSetDef>AmmoSet_120mmCannonShell</CombatExtended.AmmoSetDef>
+						</descriptionHyperlinks>
+					</value>
+				</li>
+
+				<!--===== GW_Baneblade_CoaaxTurret =====-->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Baneblade_CoaaxTurret"]/description</xpath>
+					<value>
+						<description>A coaxial autocannon slaved to the Baneblade Cannon. Fires 0.787 cal autocannon rounds.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; 20x102mm NATO rounds</description>
+					</value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Baneblade_CoaaxTurret"]/descriptionHyperlinks</xpath>
+					<value>
+						<descriptionHyperlinks>
+							<CombatExtended.AmmoSetDef>AmmoSet_20x102mmNATO</CombatExtended.AmmoSetDef>
+						</descriptionHyperlinks>
+					</value>
+				</li>
+
+				<!--===== GW_Baneblade_Lasgun =====-->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Baneblade_Lasgun"]/description</xpath>
+					<value>
+						<description>A turret-mounted lascannon, used on the Baneblade as secondary turrets. Consumes lascannon battery packs.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; lasgun power packs</description>
+					</value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Baneblade_Lasgun"]/descriptionHyperlinks</xpath>
+					<value>
+						<descriptionHyperlinks>
+							<CombatExtended.AmmoSetDef>AmmoSet_Lasgun_Cannon</CombatExtended.AmmoSetDef>
+						</descriptionHyperlinks>
+					</value>
+				</li>
+
+				<!--===== GW_Baneblade_BoltersecondaryTurret =====-->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Baneblade_BoltersecondaryTurret"]/description</xpath>
+					<value>
+						<description>A turret-mounted twin-linked heavy bolter, used as a secondary turret on the Baneblade. Fires 0.998 cal bolts.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; .998 cal bolter shells</description>
+					</value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Baneblade_BoltersecondaryTurret"]/descriptionHyperlinks</xpath>
+					<value>
+						<descriptionHyperlinks>
+							<CombatExtended.AmmoSetDef>AmmoSet_Bolter998</CombatExtended.AmmoSetDef>
+						</descriptionHyperlinks>
+					</value>
+				</li>
+
+				<!--===== GW_Baneblade_Demolisher =====-->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Baneblade_Demolisher"]/description</xpath>
+					<value>
+						<description>A hull-mounted Demolisher Cannon used on the Baneblade. Fires 380mm demolisher shells.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; 155mm howitzer shells</description>
+					</value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Baneblade_Demolisher"]/descriptionHyperlinks</xpath>
+					<value>
+						<descriptionHyperlinks>
+							<CombatExtended.AmmoSetDef>AmmoSet_155mmHowitzerShell_directfire</CombatExtended.AmmoSetDef>
+						</descriptionHyperlinks>
+					</value>
+				</li>
+
+				<!--===== GW_Baneblade_HeavyBolter =====-->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Baneblade_HeavyBolter"]/description</xpath>
+					<value>
+						<description>bolt.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; .998 cal bolter shells</description>
+					</value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Baneblade_HeavyBolter"]/descriptionHyperlinks</xpath>
+					<value>
+						<descriptionHyperlinks>
+							<CombatExtended.AmmoSetDef>AmmoSet_Bolter998</CombatExtended.AmmoSetDef>
+						</descriptionHyperlinks>
+					</value>
+				</li>
+
+				<!--===== GW_Chimera_HeavyBolter =====-->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Chimera_HeavyBolter"]/description</xpath>
+					<value>
+						<description>A turret-mounted twin-linked heavy bolter used on the Chimera. Fires 0.998 cal bolts.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; .998 cal bolter shells</description>
+					</value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Chimera_HeavyBolter"]/descriptionHyperlinks</xpath>
+					<value>
+						<descriptionHyperlinks>
+							<CombatExtended.AmmoSetDef>AmmoSet_Bolter998</CombatExtended.AmmoSetDef>
+						</descriptionHyperlinks>
+					</value>
+				</li>
+
+				<!--===== GW_Chimera_MainBolter =====-->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Chimera_MainBolter"]/description</xpath>
+					<value>
+						<description>ToDo.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; .998 cal bolter shells</description>
+					</value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Chimera_MainBolter"]/descriptionHyperlinks</xpath>
+					<value>
+						<descriptionHyperlinks>
+							<CombatExtended.AmmoSetDef>AmmoSet_Bolter998</CombatExtended.AmmoSetDef>
+						</descriptionHyperlinks>
+					</value>
+				</li>
+
+				<!--===== GW_Chimera_MainLaser =====-->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Chimera_MainLaser"]/description</xpath>
+					<value>
+						<description>Chimera multi-laser is a turret-mounted energy weapon that fires rapid, concentrated laser beams, effective against infantry and lightly armored targets.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; lasgun power packs</description>
+					</value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Chimera_MainLaser"]/descriptionHyperlinks</xpath>
+					<value>
+						<descriptionHyperlinks>
+							<CombatExtended.AmmoSetDef>AmmoSet_Lasgun_Cannon</CombatExtended.AmmoSetDef>
+						</descriptionHyperlinks>
+					</value>
+				</li>
+
+				<!--===== GW_Chimera_Sponsor =====-->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Chimera_Sponsor"]/description</xpath>
+					<value>
+						<description>A sponson mounted heavy bolter turrets.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; .998 cal bolter shells</description>
+					</value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Chimera_Sponsor"]/descriptionHyperlinks</xpath>
+					<value>
+						<descriptionHyperlinks>
+							<CombatExtended.AmmoSetDef>AmmoSet_Bolter998</CombatExtended.AmmoSetDef>
+						</descriptionHyperlinks>
+					</value>
+				</li>
+
+				<!--===== GW_Vehicle_HeavyBolter =====-->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Vehicle_HeavyBolter"]/description</xpath>
+					<value>
+						<description>A sponson-mounted heavy bolter used on the Imperial vehicles. Fires 0.998 cal bolts.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; .998 cal bolter shells</description>
+					</value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Vehicle_HeavyBolter"]/descriptionHyperlinks</xpath>
+					<value>
+						<descriptionHyperlinks>
+							<CombatExtended.AmmoSetDef>AmmoSet_Bolter998</CombatExtended.AmmoSetDef>
+						</descriptionHyperlinks>
+					</value>
+				</li>
+
+				<!--===== GW_Vehicle_HeavyFlamer =====-->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Vehicle_HeavyFlamer"]/description</xpath>
+					<value>
+						<description>A sponson-mounted heavy flamer used on the Imperial vehicles.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; flamethrower fuel</description>
+					</value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Vehicle_HeavyFlamer"]/descriptionHyperlinks</xpath>
+					<value>
+						<descriptionHyperlinks>
+							<CombatExtended.AmmoSetDef>AmmoSet_Flamethrower</CombatExtended.AmmoSetDef>
+						</descriptionHyperlinks>
+					</value>
+				</li>
+
+				<!--===== GW_LemanRuss_BattleCannonTurret =====-->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_BattleCannonTurret"]/description</xpath>
+					<value>
+						<description>A turret-mounted Battle Cannon used on the Leman Russ battle tank. Fires 120mm battle cannon shells.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; 120x570mmR cannon shells</description>
+					</value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_BattleCannonTurret"]/descriptionHyperlinks</xpath>
+					<value>
+						<descriptionHyperlinks>
+							<CombatExtended.AmmoSetDef>AmmoSet_120mmCannonShell</CombatExtended.AmmoSetDef>
+						</descriptionHyperlinks>
+					</value>
+				</li>
+
+				<!--===== GW_LemanRuss_AnnihilatorTurret =====-->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_AnnihilatorTurret"]/description</xpath>
+					<value>
+						<description>Leman Russ Annihilator cannons are twin lascannon weapons mounted in the turret, designed to destroy heavily armored vehicles and fortified positions with precise, high-energy shots.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; lasgun power packs</description>
+					</value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_AnnihilatorTurret"]/descriptionHyperlinks</xpath>
+					<value>
+						<descriptionHyperlinks>
+							<CombatExtended.AmmoSetDef>AmmoSet_Lasgun_Cannon</CombatExtended.AmmoSetDef>
+						</descriptionHyperlinks>
+					</value>
+				</li>
+
+				<!--===== GW_LemanRuss_ExterminatorTurret =====-->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_ExterminatorTurret"]/description</xpath>
+					<value>
+						<description>Leman Russ Exterminator cannons are twin-linked autocannons mounted in the turret, built for sustained rapid fire against infantry, light vehicles, and aircraft.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; 40x365mm Bofors shells</description>
+					</value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_ExterminatorTurret"]/descriptionHyperlinks</xpath>
+					<value>
+						<descriptionHyperlinks>
+							<CombatExtended.AmmoSetDef>AmmoSet_40x365mmBofors</CombatExtended.AmmoSetDef>
+						</descriptionHyperlinks>
+					</value>
+				</li>
+
+				<!--===== GW_LemanRuss_PunisherTurret =====-->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_PunisherTurret"]/description</xpath>
+					<value>
+						<description>Leman Russ Punisher cannon is a Gatling-style weapon that fires a relentless hail of high-velocity rounds, ideal for shredding infantry and lightly armored targets.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; 20x102mm NATO rounds</description>
+					</value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_PunisherTurret"]/descriptionHyperlinks</xpath>
+					<value>
+						<descriptionHyperlinks>
+							<CombatExtended.AmmoSetDef>AmmoSet_20x102mmNATO</CombatExtended.AmmoSetDef>
+						</descriptionHyperlinks>
+					</value>
+				</li>
+
+				<!--===== GW_LemanRuss_ExecutionerTurret =====-->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_ExecutionerTurret"]/description</xpath>
+					<value>
+						<description>Leman Russ plasma cannon is a high-energy turret-mounted weapon that fires superheated plasma bolts, capable of melting through armored targets and fortified positions with devastating effect.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; plasma canisters</description>
+					</value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_ExecutionerTurret"]/descriptionHyperlinks</xpath>
+					<value>
+						<descriptionHyperlinks>
+							<CombatExtended.AmmoSetDef>AmmoSet_PlasmaCanister_Destroyer</CombatExtended.AmmoSetDef>
+						</descriptionHyperlinks>
+					</value>
+				</li>
+
+				<!--===== GW_LemanRuss_VanquisherTurret =====-->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_VanquisherTurret"]/description</xpath>
+					<value>
+						<description>A turret-mounted Vanquisher Cannon used on the Leman Russ battle tank. Good for Anti-Tank duties.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; 120x570mmR cannon shells</description>
+					</value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_VanquisherTurret"]/descriptionHyperlinks</xpath>
+					<value>
+						<descriptionHyperlinks>
+							<CombatExtended.AmmoSetDef>AmmoSet_120mmCannonShell</CombatExtended.AmmoSetDef>
+						</descriptionHyperlinks>
+					</value>
+				</li>
+
+				<!--===== GW_LemanRuss_DemolisherTurret =====-->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_DemolisherTurret"]/description</xpath>
+					<value>
+						<description>A turret-mounted Demolisher Cannon used on the Leman Russ battle tank. Good for bunker busting.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; 155mm howitzer shells</description>
+					</value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_DemolisherTurret"]/descriptionHyperlinks</xpath>
+					<value>
+						<descriptionHyperlinks>
+							<CombatExtended.AmmoSetDef>AmmoSet_155mmHowitzerShell_directfire</CombatExtended.AmmoSetDef>
+						</descriptionHyperlinks>
+					</value>
+				</li>
+
+				<!--===== GW_LemanRuss_HullLascannon =====-->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_HullLascannon"]/description</xpath>
+					<value>
+						<description>A hull-mounted lascannon used on the Imperial vehicles.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; lasgun power packs</description>
+					</value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_HullLascannon"]/descriptionHyperlinks</xpath>
+					<value>
+						<descriptionHyperlinks>
+							<CombatExtended.AmmoSetDef>AmmoSet_Lasgun_Cannon</CombatExtended.AmmoSetDef>
+						</descriptionHyperlinks>
+					</value>
+				</li>
+
+				<!--===== GW_LemanRuss_MultiMelta =====-->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_MultiMelta"]/description</xpath>
+					<value>
+						<description>Leman Russ multimelta is a short-range, high-intensity energy weapon that melts through heavy armor and fortified targets with concentrated thermal blasts.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; melta charges</description>
+					</value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_MultiMelta"]/descriptionHyperlinks</xpath>
+					<value>
+						<descriptionHyperlinks>
+							<CombatExtended.AmmoSetDef>AmmoSet_MeltaCharge</CombatExtended.AmmoSetDef>
+						</descriptionHyperlinks>
+					</value>
+				</li>
+
+				<!--===== GW_LemanRuss_PlasmaSponson =====-->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_PlasmaSponson"]/description</xpath>
+					<value>
+						<description>Leman Russ plasma cannon sponsons are side-mounted high-energy weapons that fire superheated plasma bolts, designed to pierce armored vehicles and fortified positions with precision.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; plasma canisters</description>
+					</value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_LemanRuss_PlasmaSponson"]/descriptionHyperlinks</xpath>
+					<value>
+						<descriptionHyperlinks>
+							<CombatExtended.AmmoSetDef>AmmoSet_PlasmaCanister_Cannon</CombatExtended.AmmoSetDef>
+						</descriptionHyperlinks>
+					</value>
+				</li>
+
+				<!--===== GW_Marauder_Bomber_Las =====-->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Marauder_Bomber_Las"]/description</xpath>
+					<value>
+						<description>The Lascannon, a devastating energy weapon, is mounted on a formidable vehicle in the war-ridden GrimWorld 40,000. With a sleek design and ominous presence, this armament is affixed to the vehicle's battle-hardened chassis, embodying precision and destructive power against heavily armored foes. Bearing the Imperial Aquila, it symbolizes the unwavering might of the Imperium in the relentless struggle against darkness.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; lasgun power packs</description>
+					</value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Marauder_Bomber_Las"]/descriptionHyperlinks</xpath>
+					<value>
+						<descriptionHyperlinks>
+							<CombatExtended.AmmoSetDef>AmmoSet_Lasgun_Cannon</CombatExtended.AmmoSetDef>
+						</descriptionHyperlinks>
+					</value>
+				</li>
+
+				<!--===== GW_Marauder_Bolter =====-->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Marauder_Bolter"]/description</xpath>
+					<value>
+						<description>The Heavy Bolter, a formidable weapon in the Warhammer 40,000 universe, is often mounted on vehicles to enhance their firepower. This versatile weapon, characterized by its rapid and powerful firepower, serves as a potent anti-infantry and suppressive tool on the battlefield. When mounted on a vehicle, it becomes a symbol of mobile and devastating firepower, capable of mowing down enemy infantry and providing valuable support in diverse combat scenarios.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; .998 cal bolter shells</description>
+					</value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Marauder_Bolter"]/descriptionHyperlinks</xpath>
+					<value>
+						<descriptionHyperlinks>
+							<CombatExtended.AmmoSetDef>AmmoSet_Bolter998</CombatExtended.AmmoSetDef>
+						</descriptionHyperlinks>
+					</value>
+				</li>
+
+				<!--===== GW_Marauder_Assault =====-->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Marauder_Assault"]/description</xpath>
+					<value>
+						<description>Marauder assault cannon turret is a rotating, high-rate-of-fire weapon that unleashes a storm of explosive rounds, effective against infantry, light vehicles, and aircraft.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; 20x102mm NATO rounds</description>
+					</value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Marauder_Assault"]/descriptionHyperlinks</xpath>
+					<value>
+						<descriptionHyperlinks>
+							<CombatExtended.AmmoSetDef>AmmoSet_20x102mmNATO</CombatExtended.AmmoSetDef>
+						</descriptionHyperlinks>
+					</value>
+				</li>
+
+				<!--===== GW_Marauder_NoseAutoCannons =====-->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Marauder_NoseAutoCannons"]/description</xpath>
+					<value>
+						<description>Marauder autocannons are turret-mounted rapid-fire weapons, designed to engage infantry and light vehicles with sustained, high-velocity fire.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; 40x365mm Bofors shells</description>
+					</value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Marauder_NoseAutoCannons"]/descriptionHyperlinks</xpath>
+					<value>
+						<descriptionHyperlinks>
+							<CombatExtended.AmmoSetDef>AmmoSet_40x365mmBofors</CombatExtended.AmmoSetDef>
+						</descriptionHyperlinks>
+					</value>
+				</li>
+
+				<!--===== GW_Stormhammer_PrimaryTwins =====-->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Stormhammer_PrimaryTwins"]/description</xpath>
+					<value>
+						<description>Primary Stormhammer cannon.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; 120x570mmR cannon shells</description>
+					</value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Stormhammer_PrimaryTwins"]/descriptionHyperlinks</xpath>
+					<value>
+						<descriptionHyperlinks>
+							<CombatExtended.AmmoSetDef>AmmoSet_120mmCannonShell</CombatExtended.AmmoSetDef>
+						</descriptionHyperlinks>
+					</value>
+				</li>
+
+				<!--===== GW_Stormhammer_Lasgun =====-->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Stormhammer_Lasgun"]/description</xpath>
+					<value>
+						<description>The Lascannon, a devastating energy weapon, is mounted on a formidable vehicle in the war-ridden GrimWorld 40,000. With a sleek design and ominous presence, this armament is affixed to the vehicle's battle-hardened chassis, embodying precision and destructive power against heavily armored foes. Bearing the Imperial Aquila, it symbolizes the unwavering might of the Imperium in the relentless struggle against darkness.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; lasgun power packs</description>
+					</value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Stormhammer_Lasgun"]/descriptionHyperlinks</xpath>
+					<value>
+						<descriptionHyperlinks>
+							<CombatExtended.AmmoSetDef>AmmoSet_Lasgun_Cannon</CombatExtended.AmmoSetDef>
+						</descriptionHyperlinks>
+					</value>
+				</li>
+
+				<!--===== GW_Stormhammer_HeavyBolter =====-->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Stormhammer_HeavyBolter"]/description</xpath>
+					<value>
+						<description>Armored Bolter Baneblade cannon.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; .998 cal bolter shells</description>
+					</value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Stormhammer_HeavyBolter"]/descriptionHyperlinks</xpath>
+					<value>
+						<descriptionHyperlinks>
+							<CombatExtended.AmmoSetDef>AmmoSet_Bolter998</CombatExtended.AmmoSetDef>
+						</descriptionHyperlinks>
+					</value>
+				</li>
+
+				<!--===== GW_Stormhammer_HeavyBolterCen =====-->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Stormhammer_HeavyBolterCen"]/description</xpath>
+					<value>
+						<description>Armored Bolter Baneblade cannon.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; .998 cal bolter shells</description>
+					</value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Stormhammer_HeavyBolterCen"]/descriptionHyperlinks</xpath>
+					<value>
+						<descriptionHyperlinks>
+							<CombatExtended.AmmoSetDef>AmmoSet_Bolter998</CombatExtended.AmmoSetDef>
+						</descriptionHyperlinks>
+					</value>
+				</li>
+
+				<!--===== GW_Valkyrie_Lasgun =====-->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Valkyrie_Lasgun"]/description</xpath>
+					<value>
+						<description>The Lascannon, a devastating energy weapon, is mounted on a formidable vehicle in the war-ridden GrimWorld 40,000. With a sleek design and ominous presence, this armament is affixed to the vehicle's battle-hardened chassis, embodying precision and destructive power against heavily armored foes. Bearing the Imperial Aquila, it symbolizes the unwavering might of the Imperium in the relentless struggle against darkness.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; lasgun power packs</description>
+					</value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Valkyrie_Lasgun"]/descriptionHyperlinks</xpath>
+					<value>
+						<descriptionHyperlinks>
+							<CombatExtended.AmmoSetDef>AmmoSet_Lasgun_Cannon</CombatExtended.AmmoSetDef>
+						</descriptionHyperlinks>
+					</value>
+				</li>
+
+				<!--===== GW_Valkyrie_Bolter =====-->
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Valkyrie_Bolter"]/description</xpath>
+					<value>
+						<description>The Heavy Bolter, a formidable weapon in the Warhammer 40,000 universe, is often mounted on vehicles to enhance their firepower. This versatile weapon, characterized by its rapid and powerful firepower, serves as a potent anti-infantry and suppressive tool on the battlefield. When mounted on a vehicle, it becomes a symbol of mobile and devastating firepower, capable of mowing down enemy infantry and providing valuable support in diverse combat scenarios.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; .998 cal bolter shells</description>
+					</value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/Vehicles.VehicleTurretDef[defName="GW_Valkyrie_Bolter"]/descriptionHyperlinks</xpath>
+					<value>
+						<descriptionHyperlinks>
+							<CombatExtended.AmmoSetDef>AmmoSet_Bolter998</CombatExtended.AmmoSetDef>
+						</descriptionHyperlinks>
+					</value>
+				</li>
+
+			</operations>
+		</match>
+	</Operation>
+</Patch>

@@ -48,7 +48,10 @@
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_LemanRuss_BattleCannonTurret</defName>
 		<label>Leman Russ battle cannon cannon</label>
-		<description>A turret-mounted Battle Cannon used on the Leman Russ battle tank. Fires 120mm battle cannon shells.</description>
+		<description>A turret-mounted Battle Cannon used on the Leman Russ battle tank. Fires 120mm battle cannon shells.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; 120mm battle cannon shells</description>
+		<descriptionHyperlinks>
+			<ThingDef>GW_BattleCannonShellNonCE</ThingDef>
+		</descriptionHyperlinks>
 		<turretType>Rotatable</turretType>
 		<shotSound>Shot_TurretSniper</shotSound>
 		<projectile>Bullet_LemanRuss_BattleCannon</projectile>
@@ -106,7 +109,10 @@
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_LemanRuss_AnnihilatorTurret</defName>
 		<label>Leman Russ annihilator cannons</label>
-		<description>Leman Russ Annihilator cannons are twin lascannon weapons mounted in the turret, designed to destroy heavily armored vehicles and fortified positions with precise, high-energy shots.</description>
+		<description>Leman Russ Annihilator cannons are twin lascannon weapons mounted in the turret, designed to destroy heavily armored vehicles and fortified positions with precise, high-energy shots.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; lascannon battery packs</description>
+		<descriptionHyperlinks>
+			<ThingDef>GW_LascannonammoNonCE</ThingDef>
+		</descriptionHyperlinks>
 		<turretType>Rotatable</turretType>
 		<shotSound>GW_AM_Lascannon</shotSound>
 		<projectile>GW_LascanonShot</projectile>
@@ -156,7 +162,10 @@
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_LemanRuss_ExterminatorTurret</defName>
 		<label>Leman Russ exterminator cannons</label>
-		<description>Leman Russ Exterminator cannons are twin-linked autocannons mounted in the turret, built for sustained rapid fire against infantry, light vehicles, and aircraft.</description>
+		<description>Leman Russ Exterminator cannons are twin-linked autocannons mounted in the turret, built for sustained rapid fire against infantry, light vehicles, and aircraft.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; 0.787cal autocannon ammo</description>
+		<descriptionHyperlinks>
+			<ThingDef>GW_AutocannonammoNonCE</ThingDef>
+		</descriptionHyperlinks>
 		<turretType>Rotatable</turretType>
 		<shotSound>Shot_Autocannon</shotSound>
 		<projectile>GW_Bullet_Autocannon</projectile>
@@ -219,7 +228,10 @@
 		<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_LemanRuss_PunisherTurret</defName>
 		<label>Leman Russ punisher cannon</label>
-		<description>Leman Russ Punisher cannon is a Gatling-style weapon that fires a relentless hail of high-velocity rounds, ideal for shredding infantry and lightly armored targets.</description>
+		<description>Leman Russ Punisher cannon is a Gatling-style weapon that fires a relentless hail of high-velocity rounds, ideal for shredding infantry and lightly armored targets.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; 0.998cal heavy bolter ammo</description>
+		<descriptionHyperlinks>
+			<ThingDef>GW_HeavyBolterNonCE</ThingDef>
+		</descriptionHyperlinks>
 		<turretType>Rotatable</turretType>
 		<shotSound>Shot_Autocannon</shotSound>
 		<projectile>GW_Bullet_Assaultcannon</projectile>
@@ -285,7 +297,10 @@
 		<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_LemanRuss_ExecutionerTurret</defName>
 		<label>Leman Russ executioner plasma cannon</label>
-		<description>Leman Russ plasma cannon is a high-energy turret-mounted weapon that fires superheated plasma bolts, capable of melting through armored targets and fortified positions with devastating effect.</description>
+		<description>Leman Russ plasma cannon is a high-energy turret-mounted weapon that fires superheated plasma bolts, capable of melting through armored targets and fortified positions with devastating effect.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; plasma cannon cartridges</description>
+		<descriptionHyperlinks>
+			<ThingDef>GW_HeavyPlasmaNonCE</ThingDef>
+		</descriptionHyperlinks>
 		<turretType>Rotatable</turretType>
 		<shotSound>Shot_TurretSniper</shotSound>
 		<projectile>GW_Tank_PlasmaShot</projectile>
@@ -346,7 +361,10 @@
 		<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_LemanRuss_VanquisherTurret</defName>
 		<label>Leman Russ vanquisher cannon</label>
-		<description>A turret-mounted Vanquisher Cannon used on the Leman Russ battle tank. Good for Anti-Tank duties.</description>
+		<description>A turret-mounted Vanquisher Cannon used on the Leman Russ battle tank. Good for Anti-Tank duties.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; 120mm vanquisher cannon shells</description>
+		<descriptionHyperlinks>
+			<ThingDef>GW_VanquisherCannonShellNonCE</ThingDef>
+		</descriptionHyperlinks>
 		<turretType>Rotatable</turretType>
 		<shotSound>Shot_TurretSniper</shotSound>
 		<projectile>Bullet_LemanRuss_VanquisherCannon</projectile>
@@ -407,7 +425,10 @@
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_LemanRuss_DemolisherTurret</defName>
 		<label>Leman Russ demolisher cannon</label>
-		<description>A turret-mounted Demolisher Cannon used on the Leman Russ battle tank. Good for bunker busting.</description>
+		<description>A turret-mounted Demolisher Cannon used on the Leman Russ battle tank. Good for bunker busting.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; 380mm demolisher cannon shells</description>
+		<descriptionHyperlinks>
+			<ThingDef>GW_DemolisherCannonShellNonCE</ThingDef>
+		</descriptionHyperlinks>
 		<turretType>Rotatable</turretType>
 		<shotSound>Shot_TurretSniper</shotSound>
 		<projectile>GW_Bullet_Demolisher_Round</projectile>
@@ -465,7 +486,10 @@
 	 <Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_LemanRuss_HullLascannon</defName>
 		<label>Lascannon</label>
-		<description>A hull-mounted lascannon used on the Imperial vehicles.</description>
+		<description>A hull-mounted lascannon used on the Imperial vehicles.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; lascannon battery packs</description>
+		<descriptionHyperlinks>
+			<ThingDef>GW_LascannonammoNonCE</ThingDef>
+		</descriptionHyperlinks>
 		<turretType>Rotatable</turretType>
 		<shotSound>GW_AM_Lascannon</shotSound>
 		<projectile>GW_LascanonShot</projectile>
@@ -510,7 +534,10 @@
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_LemanRuss_MultiMelta</defName>
 		<label>Multimelta</label>
-		<description>Leman Russ multimelta is a short-range, high-intensity energy weapon that melts through heavy armor and fortified targets with concentrated thermal blasts.</description>
+		<description>Leman Russ multimelta is a short-range, high-intensity energy weapon that melts through heavy armor and fortified targets with concentrated thermal blasts.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; lascannon battery packs</description>
+		<descriptionHyperlinks>
+			<ThingDef>GW_LascannonammoNonCE</ThingDef>
+		</descriptionHyperlinks>
 		<turretType>Rotatable</turretType>
 		<shotSound>GW_Multi_Melta_Gun_Sound</shotSound>
 		<projectile>GW_Bullet_MultiMelta</projectile>
@@ -556,7 +583,10 @@
 		<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_LemanRuss_PlasmaSponson</defName>
 		<label>Sponson plasma cannon</label>
-		<description>Leman Russ plasma cannon sponsons are side-mounted high-energy weapons that fire superheated plasma bolts, designed to pierce armored vehicles and fortified positions with precision.</description>
+		<description>Leman Russ plasma cannon sponsons are side-mounted high-energy weapons that fire superheated plasma bolts, designed to pierce armored vehicles and fortified positions with precision.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; lascannon battery packs</description>
+		<descriptionHyperlinks>
+			<ThingDef>GW_LascannonammoNonCE</ThingDef>
+		</descriptionHyperlinks>
 		<turretType>Rotatable</turretType>
 		<shotSound>GW_Plasma_Gun_Sound</shotSound>
 		<projectile>GW_Bullet_Plasma_CannonShot</projectile>

@@ -7,7 +7,10 @@
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 		<defName>GW_Marauder_Bomber_Las</defName>
 		<label>lascannon</label>
-		<description>The Lascannon, a devastating energy weapon, is mounted on a formidable vehicle in the war-ridden GrimWorld 40,000. With a sleek design and ominous presence, this armament is affixed to the vehicle's battle-hardened chassis, embodying precision and destructive power against heavily armored foes. Bearing the Imperial Aquila, it symbolizes the unwavering might of the Imperium in the relentless struggle against darkness.</description>
+		<description>The Lascannon, a devastating energy weapon, is mounted on a formidable vehicle in the war-ridden GrimWorld 40,000. With a sleek design and ominous presence, this armament is affixed to the vehicle's battle-hardened chassis, embodying precision and destructive power against heavily armored foes. Bearing the Imperial Aquila, it symbolizes the unwavering might of the Imperium in the relentless struggle against darkness.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; lascannon battery packs</description>
+		<descriptionHyperlinks>
+			<ThingDef>GW_LascannonammoNonCE</ThingDef>
+		</descriptionHyperlinks>
 		
 		<turretType>Rotatable</turretType>
 		<shotSound>GW_AM_Lascannon</shotSound>
@@ -88,7 +91,10 @@
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 			<defName>GW_Marauder_Bolter</defName>
 			<label>heavy bolter turret</label>
-			<description>The Heavy Bolter, a formidable weapon in the Warhammer 40,000 universe, is often mounted on vehicles to enhance their firepower. This versatile weapon, characterized by its rapid and powerful firepower, serves as a potent anti-infantry and suppressive tool on the battlefield. When mounted on a vehicle, it becomes a symbol of mobile and devastating firepower, capable of mowing down enemy infantry and providing valuable support in diverse combat scenarios.</description>
+			<description>The Heavy Bolter, a formidable weapon in the Warhammer 40,000 universe, is often mounted on vehicles to enhance their firepower. This versatile weapon, characterized by its rapid and powerful firepower, serves as a potent anti-infantry and suppressive tool on the battlefield. When mounted on a vehicle, it becomes a symbol of mobile and devastating firepower, capable of mowing down enemy infantry and providing valuable support in diverse combat scenarios.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; 0.998cal heavy bolter ammo</description>
+			<descriptionHyperlinks>
+				<ThingDef>GW_HeavyBolterNonCE</ThingDef>
+			</descriptionHyperlinks>
 			<turretType>Rotatable</turretType>
 
 			<shotSound>Shot_Autocannon</shotSound>
@@ -170,7 +176,10 @@
 	<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 			<defName>GW_Marauder_Assault</defName>
 			<label>assault cannon turret</label>
-			<description>Marauder assault cannon turret is a rotating, high-rate-of-fire weapon that unleashes a storm of explosive rounds, effective against infantry, light vehicles, and aircraft.</description>
+			<description>Marauder assault cannon turret is a rotating, high-rate-of-fire weapon that unleashes a storm of explosive rounds, effective against infantry, light vehicles, and aircraft.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; 0.998cal heavy bolter ammo</description>
+			<descriptionHyperlinks>
+				<ThingDef>GW_HeavyBolterNonCE</ThingDef>
+			</descriptionHyperlinks>
 			<turretType>Rotatable</turretType>
 
 			<shotSound>Shot_Autocannon</shotSound>
@@ -252,7 +261,10 @@
 		<Vehicles.VehicleTurretDef ParentName="VehicleTurretBase">
 			<defName>GW_Marauder_NoseAutoCannons</defName>
 			<label>twin-linked autocannons</label>
-			<description>Marauder autocannons are turret-mounted rapid-fire weapons, designed to engage infantry and light vehicles with sustained, high-velocity fire.</description>
+			<description>Marauder autocannons are turret-mounted rapid-fire weapons, designed to engage infantry and light vehicles with sustained, high-velocity fire.\n\n&lt;color=#bb8f04&gt;Ammunition:&lt;/color&gt; 0.787cal autocannon ammo</description>
+			<descriptionHyperlinks>
+				<ThingDef>GW_AutocannonammoNonCE</ThingDef>
+			</descriptionHyperlinks>
 			<turretType>Static</turretType>
 
 			<shotSound>Shot_Autocannon</shotSound>
