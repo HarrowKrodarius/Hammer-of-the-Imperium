@@ -32,11 +32,12 @@
 			<CarryBulk>5</CarryBulk>
 		</value>
 	</Operation>
-	<!-- GW_HOI_KarskinMedicalBackpack -->
+	<!-- GW_HOI_KarskinMedicalBackpack: Kasrkin gear carries more than the Guard medicae pack (GW-057 Step 02.6.2) -->
 	<Operation Class="PatchOperationAdd">
 		<xpath>Defs/ThingDef[defName="GW_HOI_KarskinMedicalBackpack"]/equippedStatOffsets</xpath>
 		<value>
-			<CarryBulk>5</CarryBulk>
+			<CarryBulk>15</CarryBulk>
+			<CarryWeight>10</CarryWeight>
 		</value>
 	</Operation>
 	<!-- GW_HOI_KarskinPowerBackpack -->
@@ -65,20 +66,22 @@
 			</value>
 		</nomatch>
 	</Operation>
-	<!-- GW_HOI_KarskinVoxBackpack: limited carry space next to the vox-caster (GW-057 Step 02.6.1, same as the medicae packs) -->
+	<!-- GW_HOI_KarskinVoxBackpack: Kasrkin gear carries more than the Guard vox-caster (GW-057 Steps 02.6.1 and 02.6.2) -->
 	<Operation Class="PatchOperationConditional">
 		<xpath>Defs/ThingDef[defName="GW_HOI_KarskinVoxBackpack"]/equippedStatOffsets</xpath>
 		<match Class="PatchOperationAdd">
 			<xpath>Defs/ThingDef[defName="GW_HOI_KarskinVoxBackpack"]/equippedStatOffsets</xpath>
 			<value>
-				<CarryBulk>5</CarryBulk>
+				<CarryBulk>15</CarryBulk>
+				<CarryWeight>10</CarryWeight>
 			</value>
 		</match>
 		<nomatch Class="PatchOperationAdd">
 			<xpath>Defs/ThingDef[defName="GW_HOI_KarskinVoxBackpack"]</xpath>
 			<value>
 				<equippedStatOffsets>
-					<CarryBulk>5</CarryBulk>
+					<CarryBulk>15</CarryBulk>
+					<CarryWeight>10</CarryWeight>
 				</equippedStatOffsets>
 			</value>
 		</nomatch>
