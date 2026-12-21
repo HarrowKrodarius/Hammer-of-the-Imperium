@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Combat Extended: Commissar gorget (GrimWorld Unofficial, GW-057 Step 02.7).
+
+	Combat Extended's own Hammer patch covers the Cadian officer gorget but not the Commissar gorget;
+	it gets the same values.
+
+	Loaded only with Combat Extended active (loadFolders: IfModActive CETeam.CombatExtended). Every stat
+	is set conditionally (replace when present, add when missing), so the file stays correct if Combat
+	Extended's own GrimWorld patch later covers the same items.
+-->
+<Patch>
+
+	<!-- Commissar gorget: same as the Cadian officer gorget in Combat Extended's Hammer patch (webbing layer, shoulders) -->
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_Cadian_CommissarGorget"]/apparel/layers/li[.="Belt"]</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_HOI_Cadian_CommissarGorget"]/apparel/layers/li[.="Belt"]</xpath>
+			<value>
+				<li>Webbing</li>
+			</value>
+		</match>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_Cadian_CommissarGorget"]/apparel/bodyPartGroups/li[.="Waist"]</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_HOI_Cadian_CommissarGorget"]/apparel/bodyPartGroups/li[.="Waist"]</xpath>
+			<value>
+				<li>Shoulders</li>
+			</value>
+		</match>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_Cadian_CommissarGorget"]/statBases/Bulk</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_HOI_Cadian_CommissarGorget"]/statBases/Bulk</xpath>
+			<value>
+				<Bulk>0.5</Bulk>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_Cadian_CommissarGorget"]/statBases</xpath>
+			<value>
+				<Bulk>0.5</Bulk>
+			</value>
+		</nomatch>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_Cadian_CommissarGorget"]/statBases/WornBulk</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_HOI_Cadian_CommissarGorget"]/statBases/WornBulk</xpath>
+			<value>
+				<WornBulk>0</WornBulk>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_Cadian_CommissarGorget"]/statBases</xpath>
+			<value>
+				<WornBulk>0</WornBulk>
+			</value>
+		</nomatch>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_Cadian_CommissarGorget"]/statBases/StuffEffectMultiplierArmor</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_HOI_Cadian_CommissarGorget"]/statBases/StuffEffectMultiplierArmor</xpath>
+			<value>
+				<StuffEffectMultiplierArmor>3.0</StuffEffectMultiplierArmor>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_Cadian_CommissarGorget"]/statBases</xpath>
+			<value>
+				<StuffEffectMultiplierArmor>3.0</StuffEffectMultiplierArmor>
+			</value>
+		</nomatch>
+	</Operation>
+
+</Patch>

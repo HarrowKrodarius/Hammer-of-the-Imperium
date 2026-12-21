@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Combat Extended: Enginseer robe (GrimWorld Unofficial, GW-057 Step 02.7).
+
+	Combat Extended's own Hammer patch gives the Enginseer robe the commissar coat values, but under the
+	defName "GW_HOI_Enginseerer" (ours is GW_HOI_Engineseerer), so they never applied. Same values here.
+
+	Loaded only with Combat Extended active (loadFolders: IfModActive CETeam.CombatExtended). Every stat
+	is set conditionally (replace when present, add when missing), so the file stays correct if Combat
+	Extended's own GrimWorld patch later covers the same items.
+-->
+<Patch>
+
+	<!-- Enginseer robe: Combat Extended's Hammer patch targets "GW_HOI_Enginseerer", so its values never applied -->
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_Engineseerer"]/statBases/StuffEffectMultiplierArmor</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_HOI_Engineseerer"]/statBases/StuffEffectMultiplierArmor</xpath>
+			<value>
+				<StuffEffectMultiplierArmor>5</StuffEffectMultiplierArmor>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_Engineseerer"]/statBases</xpath>
+			<value>
+				<StuffEffectMultiplierArmor>5</StuffEffectMultiplierArmor>
+			</value>
+		</nomatch>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_Engineseerer"]/statBases/Bulk</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_HOI_Engineseerer"]/statBases/Bulk</xpath>
+			<value>
+				<Bulk>5</Bulk>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_Engineseerer"]/statBases</xpath>
+			<value>
+				<Bulk>5</Bulk>
+			</value>
+		</nomatch>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_Engineseerer"]/statBases/WornBulk</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_HOI_Engineseerer"]/statBases/WornBulk</xpath>
+			<value>
+				<WornBulk>2.5</WornBulk>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_Engineseerer"]/statBases</xpath>
+			<value>
+				<WornBulk>2.5</WornBulk>
+			</value>
+		</nomatch>
+	</Operation>
+
+</Patch>

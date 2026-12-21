@@ -87,4 +87,170 @@
 		</nomatch>
 	</Operation>
 
+	<!-- Cadian flamer webbing and powerpack webbing: like the Cadian combat webbing (CE Hammer patch), with less carry space (GW-057 Step 02.7) -->
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_CadianFlamerWebbing"]/statBases/Bulk</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_HOI_CadianFlamerWebbing"]/statBases/Bulk</xpath>
+			<value>
+				<Bulk>6</Bulk>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_CadianFlamerWebbing"]/statBases</xpath>
+			<value>
+				<Bulk>6</Bulk>
+			</value>
+		</nomatch>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_CadianFlamerWebbing"]/statBases/WornBulk</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_HOI_CadianFlamerWebbing"]/statBases/WornBulk</xpath>
+			<value>
+				<WornBulk>3</WornBulk>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_CadianFlamerWebbing"]/statBases</xpath>
+			<value>
+				<WornBulk>3</WornBulk>
+			</value>
+		</nomatch>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_CadianFlamerWebbing"]/equippedStatOffsets</xpath>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_CadianFlamerWebbing"]</xpath>
+			<value>
+				<equippedStatOffsets />
+			</value>
+		</nomatch>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_CadianFlamerWebbing"]/equippedStatOffsets/CarryBulk</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_HOI_CadianFlamerWebbing"]/equippedStatOffsets/CarryBulk</xpath>
+			<value>
+				<CarryBulk>10</CarryBulk>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_CadianFlamerWebbing"]/equippedStatOffsets</xpath>
+			<value>
+				<CarryBulk>10</CarryBulk>
+			</value>
+		</nomatch>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_CadianFlamerWebbing"]/equippedStatOffsets/ReloadSpeed</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_HOI_CadianFlamerWebbing"]/equippedStatOffsets/ReloadSpeed</xpath>
+			<value>
+				<ReloadSpeed>0.1</ReloadSpeed>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_CadianFlamerWebbing"]/equippedStatOffsets</xpath>
+			<value>
+				<ReloadSpeed>0.1</ReloadSpeed>
+			</value>
+		</nomatch>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_PowerpackWebbing"]/statBases/Bulk</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_HOI_PowerpackWebbing"]/statBases/Bulk</xpath>
+			<value>
+				<Bulk>6</Bulk>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_PowerpackWebbing"]/statBases</xpath>
+			<value>
+				<Bulk>6</Bulk>
+			</value>
+		</nomatch>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_PowerpackWebbing"]/statBases/WornBulk</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_HOI_PowerpackWebbing"]/statBases/WornBulk</xpath>
+			<value>
+				<WornBulk>3</WornBulk>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_PowerpackWebbing"]/statBases</xpath>
+			<value>
+				<WornBulk>3</WornBulk>
+			</value>
+		</nomatch>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_PowerpackWebbing"]/equippedStatOffsets</xpath>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_PowerpackWebbing"]</xpath>
+			<value>
+				<equippedStatOffsets />
+			</value>
+		</nomatch>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_PowerpackWebbing"]/equippedStatOffsets/CarryBulk</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_HOI_PowerpackWebbing"]/equippedStatOffsets/CarryBulk</xpath>
+			<value>
+				<CarryBulk>10</CarryBulk>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_PowerpackWebbing"]/equippedStatOffsets</xpath>
+			<value>
+				<CarryBulk>10</CarryBulk>
+			</value>
+		</nomatch>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_PowerpackWebbing"]/equippedStatOffsets/ReloadSpeed</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_HOI_PowerpackWebbing"]/equippedStatOffsets/ReloadSpeed</xpath>
+			<value>
+				<ReloadSpeed>0.1</ReloadSpeed>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_PowerpackWebbing"]/equippedStatOffsets</xpath>
+			<value>
+				<ReloadSpeed>0.1</ReloadSpeed>
+			</value>
+		</nomatch>
+	</Operation>
+
+	<!-- Enginseer backpack: same small carry space as the medicae and vox-caster packs (GW-057 Step 02.7) -->
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_EngineseererBackpack"]/equippedStatOffsets</xpath>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_EngineseererBackpack"]</xpath>
+			<value>
+				<equippedStatOffsets />
+			</value>
+		</nomatch>
+	</Operation>
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_EngineseererBackpack"]/equippedStatOffsets/CarryBulk</xpath>
+		<match Class="PatchOperationReplace">
+			<xpath>Defs/ThingDef[defName="GW_HOI_EngineseererBackpack"]/equippedStatOffsets/CarryBulk</xpath>
+			<value>
+				<CarryBulk>5</CarryBulk>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_EngineseererBackpack"]/equippedStatOffsets</xpath>
+			<value>
+				<CarryBulk>5</CarryBulk>
+			</value>
+		</nomatch>
+	</Operation>
+
 </Patch>
