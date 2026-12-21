@@ -77,8 +77,10 @@
                 <options>
                     <GW_HOI_Cadian_RangedTier1>5</GW_HOI_Cadian_RangedTier1>
                     <GW_HOI_Cadian_MeleeTier1>3</GW_HOI_Cadian_MeleeTier1>
-                    <GW_HOI_Cadian_RangedTier2>7</GW_HOI_Cadian_RangedTier2>
+                    <GW_HOI_Cadian_RangedTier2>5</GW_HOI_Cadian_RangedTier2>
                     <GW_HOI_Cadian_MeleeTier2>5</GW_HOI_Cadian_MeleeTier2>
+                    <GW_HOI_Cadian_Medic>1</GW_HOI_Cadian_Medic>
+                    <GW_HOI_Cadian_Vox>1</GW_HOI_Cadian_Vox>
                     <GW_HOI_Cadian_RangedTier3>6</GW_HOI_Cadian_RangedTier3>
                     <GW_HOI_Cadian_KasrkinSpecialist>2</GW_HOI_Cadian_KasrkinSpecialist>
                     <GW_HOI_Cadian_KasrkinMedic>1</GW_HOI_Cadian_KasrkinMedic>
@@ -104,8 +106,9 @@
                     <Elephant>1</Elephant>
                 </carriers>
                 <guards>
-                    <GW_HOI_Cadian_RangedTier2>3</GW_HOI_Cadian_RangedTier2>
+                    <GW_HOI_Cadian_RangedTier2>2</GW_HOI_Cadian_RangedTier2>
                     <GW_HOI_Cadian_MeleeTier2>2</GW_HOI_Cadian_MeleeTier2>
+                    <GW_HOI_Cadian_Medic>1</GW_HOI_Cadian_Medic>
                     <GW_HOI_Cadian_RangedTier3>2</GW_HOI_Cadian_RangedTier3>
                     <GW_HOI_Cadian_KasrkinSpecialist>1</GW_HOI_Cadian_KasrkinSpecialist>
                     <GW_HOI_Cadian_KasrkinMedic>1</GW_HOI_Cadian_KasrkinMedic>
@@ -115,8 +118,9 @@
             <li>
                 <kindDef>Peaceful</kindDef>
                 <options>
-                    <GW_HOI_Cadian_RangedTier2>3</GW_HOI_Cadian_RangedTier2>
+                    <GW_HOI_Cadian_RangedTier2>2</GW_HOI_Cadian_RangedTier2>
                     <GW_HOI_Cadian_MeleeTier2>2</GW_HOI_Cadian_MeleeTier2>
+                    <GW_HOI_Cadian_Medic>1</GW_HOI_Cadian_Medic>
                     <GW_HOI_Cadian_RangedTier3>2</GW_HOI_Cadian_RangedTier3>
                     <GW_HOI_Cadian_KasrkinSpecialist>1</GW_HOI_Cadian_KasrkinSpecialist>
                     <GW_HOI_Cadian_KasrkinMedic>1</GW_HOI_Cadian_KasrkinMedic>
@@ -126,8 +130,9 @@
             <li>
                 <kindDef>Settlement</kindDef>
                 <options>
-                    <GW_HOI_Cadian_RangedTier2>3</GW_HOI_Cadian_RangedTier2>
+                    <GW_HOI_Cadian_RangedTier2>2</GW_HOI_Cadian_RangedTier2>
                     <GW_HOI_Cadian_MeleeTier2>2</GW_HOI_Cadian_MeleeTier2>
+                    <GW_HOI_Cadian_Medic>1</GW_HOI_Cadian_Medic>
                     <GW_HOI_Cadian_RangedTier3>2</GW_HOI_Cadian_RangedTier3>
                     <GW_HOI_Cadian_KasrkinSpecialist>1</GW_HOI_Cadian_KasrkinSpecialist>
                     <GW_HOI_Cadian_KasrkinMedic>1</GW_HOI_Cadian_KasrkinMedic>

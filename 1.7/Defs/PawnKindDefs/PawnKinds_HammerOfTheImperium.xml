@@ -240,6 +240,7 @@
             <li>GW_HOI_Cadian_FlakArmor</li>
             <li>GW_HOI_Cadian_Helmet</li>
             <li>GW_HOI_Cadian_Fatigues</li>
+            <li>GW_HOI_SmallBackpack</li>
         </apparelRequired>
     </PawnKindDef>
 
@@ -253,6 +254,7 @@
             <li>GW_HOI_Cadian_FlakArmor</li>
             <li>GW_HOI_Cadian_Helmet</li>
             <li>GW_HOI_Cadian_Fatigues</li>
+            <li>GW_HOI_SmallBackpack</li>
         </apparelRequired>
     </PawnKindDef>
 
@@ -269,6 +271,7 @@
             <li>GW_HOI_Cadian_FlakArmor</li>
             <li>GW_HOI_Cadian_Helmet</li>
             <li>GW_HOI_Cadian_Fatigues</li>
+            <li>GW_HOI_SmallBackpack</li>
         </apparelRequired>
     </PawnKindDef>
 
@@ -287,6 +290,7 @@
             <li>GW_HOI_Cadian_FlakArmor</li>
             <li>GW_HOI_Cadian_Helmet</li>
             <li>GW_HOI_Cadian_Fatigues</li>
+            <li>GW_HOI_SmallBackpack</li>
         </apparelRequired>
     </PawnKindDef>
 
@@ -300,6 +304,51 @@
             <li>GW_HOI_Cadian_FlakArmor</li>
             <li>GW_HOI_Cadian_Helmet</li>
             <li>GW_HOI_Cadian_Fatigues</li>
+            <li>GW_HOI_SmallBackpack</li>
+        </apparelRequired>
+    </PawnKindDef>
+
+    <PawnKindDef ParentName="GW_HOI_RangedTier2">
+        <defName>GW_HOI_Cadian_Medic</defName>
+        <label>cadian medic</label>
+        <apparelTags Inherit="False">
+            <li>40kCadianGuard</li>
+        </apparelTags>
+        <weaponTags Inherit="False">
+            <li>GW_HOI_CadianLasGun</li>
+        </weaponTags>
+        <apparelRequired>
+            <li>GW_HOI_Cadian_FlakArmor</li>
+            <li>GW_HOI_Cadian_Helmet</li>
+            <li>GW_HOI_Cadian_Fatigues</li>
+            <li>GW_HOI_MedicalBackpack</li>
+        </apparelRequired>
+        <skills>
+            <li>
+                <skill>Medicine</skill>
+                <range>6~10</range>
+            </li>
+        </skills>
+        <!-- Always carries one of the Guard medkits (the base kinds only have a 10% chance). -->
+        <inventoryOptions>
+            <skipChance>0</skipChance>
+        </inventoryOptions>
+    </PawnKindDef>
+
+    <PawnKindDef ParentName="GW_HOI_RangedTier2">
+        <defName>GW_HOI_Cadian_Vox</defName>
+        <label>cadian vox operator</label>
+        <apparelTags Inherit="False">
+            <li>40kCadianGuard</li>
+        </apparelTags>
+        <weaponTags Inherit="False">
+            <li>GW_HOI_CadianLasGun</li>
+        </weaponTags>
+        <apparelRequired>
+            <li>GW_HOI_Cadian_FlakArmor</li>
+            <li>GW_HOI_Cadian_Helmet</li>
+            <li>GW_HOI_Cadian_Fatigues</li>
+            <li>GW_HOI_VoxBackpack</li>
         </apparelRequired>
     </PawnKindDef>
 
@@ -411,6 +460,7 @@
             <li>GW_HOI_CadianCommanderArmor</li>
             <li>GW_HOI_CadianOfficerCap</li>
             <li>GW_HOI_CadianCommanderFatigues</li>
+            <li>GW_HOI_SmallBackpack</li>
         </apparelRequired>
     </PawnKindDef>
 
