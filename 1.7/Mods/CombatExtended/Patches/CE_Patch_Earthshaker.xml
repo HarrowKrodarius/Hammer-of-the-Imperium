@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Combat Extended: Earthshaker cannon (GrimWorld Unofficial, GW-057).
+
+	Combat Extended converts the vanilla mortar through the BaseArtilleryBuilding parent, but the
+	Earthshaker sets its own vanilla thingClass and loads shells through CompProperties_ChangeableProjectile,
+	so under Combat Extended it still fired Hammer's 132mm shells the vanilla way (GW-057 probe, 2026-12-21).
+	This turns it into a Combat Extended mortar-style gun with its own ammo set
+	(Defs/Ammo_Earthshaker.xml): the four 132mm shells (HE, AP, incendiary, smoke) become Combat Extended
+	ammo in place, keeping their defNames, recipes and textures.
+
+	Loaded only with Combat Extended active (loadFolders: IfModActive CETeam.CombatExtended).
+	Each block is skipped when it has already been applied (the gun already has an ammo user, a shell
+	already has an ammo class), so nothing is applied twice.
+-->
+<Patch>
+
+	<!--===== GW_HOI_132mm_HighExplosive: Combat Extended ammo (GrenadeHE) =====-->
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_132mm_HighExplosive"]/ammoClass</xpath>
+		<nomatch Class="PatchOperationSequence">
+			<operations>
+				<li Class="PatchOperationAttributeSet">
+					<xpath>Defs/ThingDef[defName="GW_HOI_132mm_HighExplosive"]</xpath>
+					<attribute>Class</attribute>
+					<value>CombatExtended.AmmoDef</value>
+				</li>
+				<li Class="PatchOperationRemove">
+					<xpath>Defs/ThingDef[defName="GW_HOI_132mm_HighExplosive"]/projectileWhenLoaded</xpath>
+				</li>
+				<li Class="PatchOperationRemove">
+					<xpath>Defs/ThingDef[defName="GW_HOI_132mm_HighExplosive"]/comps/li[@Class="CompProperties_Explosive"]</xpath>
+				</li>
+				<li Class="PatchOperationAdd">
+					<xpath>Defs/ThingDef[defName="GW_HOI_132mm_HighExplosive"]</xpath>
+					<value>
+						<thingClass>CombatExtended.AmmoThing</thingClass>
+						<ammoClass>GrenadeHE</ammoClass>
+						<detonateProjectile>GW_HOI_Bullet_132mm_HighExplosive_CE</detonateProjectile>
+						<isMortarAmmo>true</isMortarAmmo>
+						<cookOffFlashScale>30</cookOffFlashScale>
+						<cookOffSound>MortarBomb_Explode</cookOffSound>
+					</value>
+				</li>
+				<li Class="PatchOperationConditional">
+					<xpath>Defs/ThingDef[defName="GW_HOI_132mm_HighExplosive"]/statBases</xpath>
+					<match Class="PatchOperationAdd">
+						<xpath>Defs/ThingDef[defName="GW_HOI_132mm_HighExplosive"]/statBases</xpath>
+						<value>
+							<Bulk>30</Bulk>
+						</value>
+					</match>
+					<nomatch Class="PatchOperationAdd">
+						<xpath>Defs/ThingDef[defName="GW_HOI_132mm_HighExplosive"]</xpath>
+						<value>
+							<statBases>
+								<Bulk>30</Bulk>
+							</statBases>
+						</value>
+					</nomatch>
+				</li>
+			</operations>
+		</nomatch>
+	</Operation>
+
+	<!--===== GW_HOI_132mm_AP: Combat Extended ammo (GrenadeHEDP) =====-->
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_132mm_AP"]/ammoClass</xpath>
+		<nomatch Class="PatchOperationSequence">
+			<operations>
+				<li Class="PatchOperationAttributeSet">
+					<xpath>Defs/ThingDef[defName="GW_HOI_132mm_AP"]</xpath>
+					<attribute>Class</attribute>
+					<value>CombatExtended.AmmoDef</value>
+				</li>
+				<li Class="PatchOperationRemove">
+					<xpath>Defs/ThingDef[defName="GW_HOI_132mm_AP"]/projectileWhenLoaded</xpath>
+				</li>
+				<li Class="PatchOperationRemove">
+					<xpath>Defs/ThingDef[defName="GW_HOI_132mm_AP"]/comps/li[@Class="CompProperties_Explosive"]</xpath>
+				</li>
+				<li Class="PatchOperationAdd">
+					<xpath>Defs/ThingDef[defName="GW_HOI_132mm_AP"]</xpath>
+					<value>
+						<thingClass>CombatExtended.AmmoThing</thingClass>
+						<ammoClass>GrenadeHEDP</ammoClass>
+						<detonateProjectile>GW_HOI_Bullet_132mm_AP_CE</detonateProjectile>
+						<isMortarAmmo>true</isMortarAmmo>
+						<cookOffFlashScale>30</cookOffFlashScale>
+						<cookOffSound>MortarBomb_Explode</cookOffSound>
+					</value>
+				</li>
+				<li Class="PatchOperationConditional">
+					<xpath>Defs/ThingDef[defName="GW_HOI_132mm_AP"]/statBases</xpath>
+					<match Class="PatchOperationAdd">
+						<xpath>Defs/ThingDef[defName="GW_HOI_132mm_AP"]/statBases</xpath>
+						<value>
+							<Bulk>30</Bulk>
+						</value>
+					</match>
+					<nomatch Class="PatchOperationAdd">
+						<xpath>Defs/ThingDef[defName="GW_HOI_132mm_AP"]</xpath>
+						<value>
+							<statBases>
+								<Bulk>30</Bulk>
+							</statBases>
+						</value>
+					</nomatch>
+				</li>
+			</operations>
+		</nomatch>
+	</Operation>
+
+	<!--===== GW_HOI_132mm_Incendiary: Combat Extended ammo (GrenadeIncendiary) =====-->
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_132mm_Incendiary"]/ammoClass</xpath>
+		<nomatch Class="PatchOperationSequence">
+			<operations>
+				<li Class="PatchOperationAttributeSet">
+					<xpath>Defs/ThingDef[defName="GW_HOI_132mm_Incendiary"]</xpath>
+					<attribute>Class</attribute>
+					<value>CombatExtended.AmmoDef</value>
+				</li>
+				<li Class="PatchOperationRemove">
+					<xpath>Defs/ThingDef[defName="GW_HOI_132mm_Incendiary"]/projectileWhenLoaded</xpath>
+				</li>
+				<li Class="PatchOperationRemove">
+					<xpath>Defs/ThingDef[defName="GW_HOI_132mm_Incendiary"]/comps/li[@Class="CompProperties_Explosive"]</xpath>
+				</li>
+				<li Class="PatchOperationAdd">
+					<xpath>Defs/ThingDef[defName="GW_HOI_132mm_Incendiary"]</xpath>
+					<value>
+						<thingClass>CombatExtended.AmmoThing</thingClass>
+						<ammoClass>GrenadeIncendiary</ammoClass>
+						<detonateProjectile>GW_HOI_Bullet_132mm_Incendiary_CE</detonateProjectile>
+						<isMortarAmmo>true</isMortarAmmo>
+						<cookOffFlashScale>30</cookOffFlashScale>
+						<cookOffSound>MortarBomb_Explode</cookOffSound>
+					</value>
+				</li>
+				<li Class="PatchOperationConditional">
+					<xpath>Defs/ThingDef[defName="GW_HOI_132mm_Incendiary"]/statBases</xpath>
+					<match Class="PatchOperationAdd">
+						<xpath>Defs/ThingDef[defName="GW_HOI_132mm_Incendiary"]/statBases</xpath>
+						<value>
+							<Bulk>30</Bulk>
+						</value>
+					</match>
+					<nomatch Class="PatchOperationAdd">
+						<xpath>Defs/ThingDef[defName="GW_HOI_132mm_Incendiary"]</xpath>
+						<value>
+							<statBases>
+								<Bulk>30</Bulk>
+							</statBases>
+						</value>
+					</nomatch>
+				</li>
+			</operations>
+		</nomatch>
+	</Operation>
+
+	<!--===== GW_HOI_132mm_Smoke: Combat Extended ammo (Smoke) =====-->
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_132mm_Smoke"]/ammoClass</xpath>
+		<nomatch Class="PatchOperationSequence">
+			<operations>
+				<li Class="PatchOperationAttributeSet">
+					<xpath>Defs/ThingDef[defName="GW_HOI_132mm_Smoke"]</xpath>
+					<attribute>Class</attribute>
+					<value>CombatExtended.AmmoDef</value>
+				</li>
+				<li Class="PatchOperationRemove">
+					<xpath>Defs/ThingDef[defName="GW_HOI_132mm_Smoke"]/projectileWhenLoaded</xpath>
+				</li>
+				<li Class="PatchOperationRemove">
+					<xpath>Defs/ThingDef[defName="GW_HOI_132mm_Smoke"]/comps/li[@Class="CompProperties_Explosive"]</xpath>
+				</li>
+				<li Class="PatchOperationAdd">
+					<xpath>Defs/ThingDef[defName="GW_HOI_132mm_Smoke"]</xpath>
+					<value>
+						<thingClass>CombatExtended.AmmoThing</thingClass>
+						<ammoClass>Smoke</ammoClass>
+						<detonateProjectile>GW_HOI_Bullet_132mm_Smoke_CE</detonateProjectile>
+						<isMortarAmmo>true</isMortarAmmo>
+						<cookOffFlashScale>30</cookOffFlashScale>
+						<cookOffSound>MortarBomb_Explode</cookOffSound>
+					</value>
+				</li>
+				<li Class="PatchOperationConditional">
+					<xpath>Defs/ThingDef[defName="GW_HOI_132mm_Smoke"]/statBases</xpath>
+					<match Class="PatchOperationAdd">
+						<xpath>Defs/ThingDef[defName="GW_HOI_132mm_Smoke"]/statBases</xpath>
+						<value>
+							<Bulk>30</Bulk>
+						</value>
+					</match>
+					<nomatch Class="PatchOperationAdd">
+						<xpath>Defs/ThingDef[defName="GW_HOI_132mm_Smoke"]</xpath>
+						<value>
+							<statBases>
+								<Bulk>30</Bulk>
+							</statBases>
+						</value>
+					</nomatch>
+				</li>
+			</operations>
+		</nomatch>
+	</Operation>
+
+	<!--===== Gun: Combat Extended mortar verb, charges and ammo =====-->
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_Artillery_Earthshaker"]/comps/li[@Class="CombatExtended.CompProperties_AmmoUser"]</xpath>
+		<nomatch Class="PatchOperationSequence">
+			<operations>
+				<li Class="PatchOperationRemove">
+					<xpath>Defs/ThingDef[defName="GW_HOI_Artillery_Earthshaker"]/comps/li[@Class="CompProperties_ChangeableProjectile"]</xpath>
+				</li>
+				<li Class="PatchOperationAdd">
+					<xpath>Defs/ThingDef[defName="GW_HOI_Artillery_Earthshaker"]/comps</xpath>
+					<value>
+						<li Class="CombatExtended.CompProperties_Charges">
+							<chargeSpeeds>
+								<li>30</li>
+								<li>50</li>
+								<li>70</li>
+								<li>90</li>
+								<li>110</li>
+							</chargeSpeeds>
+						</li>
+						<li Class="CombatExtended.CompProperties_AmmoUser">
+							<magazineSize>1</magazineSize>
+							<reloadTime>6</reloadTime>
+							<ammoSet>GW_HOI_AmmoSet_132mmEarthshaker</ammoSet>
+						</li>
+					</value>
+				</li>
+				<li Class="PatchOperationAdd">
+					<xpath>Defs/ThingDef[defName="GW_HOI_Artillery_Earthshaker"]/statBases</xpath>
+					<value>
+						<SightsEfficiency>0.5</SightsEfficiency>
+					</value>
+				</li>
+				<li Class="PatchOperationAdd">
+					<xpath>Defs/ThingDef[defName="GW_HOI_Artillery_Earthshaker"]/weaponTags</xpath>
+					<value>
+						<li>TurretGun</li>
+					</value>
+				</li>
+				<li Class="PatchOperationReplace">
+					<xpath>Defs/ThingDef[defName="GW_HOI_Artillery_Earthshaker"]/verbs</xpath>
+					<value>
+						<verbs>
+							<li Class="CombatExtended.VerbPropertiesCE">
+								<verbClass>CombatExtended.Verb_ShootMortarCE</verbClass>
+								<forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+								<hasStandardCommand>true</hasStandardCommand>
+								<defaultProjectile>GW_HOI_Bullet_132mm_HighExplosive_CE</defaultProjectile>
+								<warmupTime>2</warmupTime>
+								<minRange>29.9</minRange>
+								<range>700</range>
+								<burstShotCount>1</burstShotCount>
+								<soundCast>GW_EarthshakerArty</soundCast>
+								<muzzleFlashScale>32</muzzleFlashScale>
+								<circularError>1</circularError>
+								<indirectFirePenalty>0.2</indirectFirePenalty>
+								<targetParams>
+									<canTargetLocations>true</canTargetLocations>
+								</targetParams>
+							</li>
+						</verbs>
+					</value>
+				</li>
+			</operations>
+		</nomatch>
+	</Operation>
+
+	<!--===== Building: Combat Extended turret class (as Combat Extended does for BaseArtilleryBuilding) =====-->
+	<Operation Class="PatchOperationReplace">
+		<xpath>Defs/ThingDef[defName="GW_HOI_Turret_Earthshaker"]/thingClass</xpath>
+		<value>
+			<thingClass>CombatExtended.Building_TurretGunCE</thingClass>
+		</value>
+	</Operation>
+
+</Patch>

@@ -1,15 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-	Combat Extended: spare ammunition for Cadian ranged pawn kinds (GrimWorld Unofficial, GW-057).
+	Combat Extended: spare ammunition for Cadian pawn kinds (GrimWorld Unofficial, GW-057).
 
 	The ranged pawn kinds inherit CombatExtended.LoadoutPropertiesExtension from GW_HOI_RangedTier1/2/3
-	(3 to 5 spare magazines), but under Combat Extended a guardsman's flak armour, fatigues, helmet and
-	lasgun fill the 20 bulk a pawn carries on its own, so the magazines did not fit and most pawns
-	spawned without spare ammo (GW-057 probe, 2026-12-21). Each Cadian ranged pawn kind now also wears
-	the small backpack (+15 CarryBulk under CE), which leaves room for the magazines.
+	and GW_HOI_Officer (3 to 5 spare magazines), but under Combat Extended a guardsman's flak armour,
+	fatigues, helmet and lasgun fill the 20 bulk a pawn carries on its own, so the magazines did not fit
+	and most pawns spawned without spare ammo (GW-057 probe, 2026-12-21). Each of these kinds now also
+	wears a backpack that adds bulk under Combat Extended:
+	- small backpack (+15 CarryBulk): Cadian ranged tier 1 and 2, special weapon trooper, Cadian officer;
+	- Kasrkin backpack (+15 CarryBulk): Kasrkin (ranged tier 3) and the Lord General, who wear Kasrkin gear.
 
 	Loaded only with Combat Extended active (loadFolders: IfModActive CETeam.CombatExtended), so pawns
-	without Combat Extended are unchanged. Each addition is skipped when the backpack is already
+	without Combat Extended are unchanged. Each addition is skipped when that backpack is already
 	required, so the file is safe to apply after any later change.
 -->
 <Patch>
@@ -45,11 +47,31 @@
 	</Operation>
 
 	<Operation Class="PatchOperationConditional">
-		<xpath>Defs/PawnKindDef[defName="GW_HOI_Cadian_RangedTier3"]/apparelRequired/li[text()="GW_HOI_SmallBackpack"]</xpath>
+		<xpath>Defs/PawnKindDef[defName="GW_HOI_Cadian_Officer"]/apparelRequired/li[text()="GW_HOI_SmallBackpack"]</xpath>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/PawnKindDef[defName="GW_HOI_Cadian_Officer"]/apparelRequired</xpath>
+			<value>
+				<li>GW_HOI_SmallBackpack</li>
+			</value>
+		</nomatch>
+	</Operation>
+
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/PawnKindDef[defName="GW_HOI_Cadian_RangedTier3"]/apparelRequired/li[text()="GW_HOI_KarskinPowerBackpack"]</xpath>
 		<nomatch Class="PatchOperationAdd">
 			<xpath>Defs/PawnKindDef[defName="GW_HOI_Cadian_RangedTier3"]/apparelRequired</xpath>
 			<value>
-				<li>GW_HOI_SmallBackpack</li>
+				<li>GW_HOI_KarskinPowerBackpack</li>
+			</value>
+		</nomatch>
+	</Operation>
+
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/PawnKindDef[defName="GW_HOI_LordGeneral"]/apparelRequired/li[text()="GW_HOI_KarskinPowerBackpack"]</xpath>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/PawnKindDef[defName="GW_HOI_LordGeneral"]/apparelRequired</xpath>
+			<value>
+				<li>GW_HOI_KarskinPowerBackpack</li>
 			</value>
 		</nomatch>
 	</Operation>
