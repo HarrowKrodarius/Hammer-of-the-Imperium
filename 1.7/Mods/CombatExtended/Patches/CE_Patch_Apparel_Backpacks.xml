@@ -47,5 +47,41 @@
 			<CarryWeight>20</CarryWeight>
 		</value>
 	</Operation>
+	<!-- GW_HOI_VoxBackpack: limited carry space next to the vox-caster (GW-057 Step 02.6.1, same as the medicae packs) -->
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_VoxBackpack"]/equippedStatOffsets</xpath>
+		<match Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_VoxBackpack"]/equippedStatOffsets</xpath>
+			<value>
+				<CarryBulk>5</CarryBulk>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_VoxBackpack"]</xpath>
+			<value>
+				<equippedStatOffsets>
+					<CarryBulk>5</CarryBulk>
+				</equippedStatOffsets>
+			</value>
+		</nomatch>
+	</Operation>
+	<!-- GW_HOI_KarskinVoxBackpack: limited carry space next to the vox-caster (GW-057 Step 02.6.1, same as the medicae packs) -->
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ThingDef[defName="GW_HOI_KarskinVoxBackpack"]/equippedStatOffsets</xpath>
+		<match Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_KarskinVoxBackpack"]/equippedStatOffsets</xpath>
+			<value>
+				<CarryBulk>5</CarryBulk>
+			</value>
+		</match>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ThingDef[defName="GW_HOI_KarskinVoxBackpack"]</xpath>
+			<value>
+				<equippedStatOffsets>
+					<CarryBulk>5</CarryBulk>
+				</equippedStatOffsets>
+			</value>
+		</nomatch>
+	</Operation>
 
 </Patch>
