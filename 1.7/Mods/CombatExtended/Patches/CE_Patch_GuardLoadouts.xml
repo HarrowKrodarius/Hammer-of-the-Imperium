@@ -8,7 +8,7 @@
 	and most pawns spawned without spare ammo (GW-057 probe, 2026-12-21). Each of these kinds now also
 	wears a backpack that adds bulk under Combat Extended:
 	- small backpack (+15 CarryBulk): Cadian ranged tier 1 and 2, special weapon trooper, Cadian officer;
-	- Kasrkin backpack (+15 CarryBulk): Kasrkin (ranged tier 3) and the Lord General, who wear Kasrkin gear.
+	(All Kasrkin kinds and the Lord General wear a Kasrkin backpack in their defs since GW-057 Step 02.5.)
 
 	Loaded only with Combat Extended active (loadFolders: IfModActive CETeam.CombatExtended), so pawns
 	without Combat Extended are unchanged. Each addition is skipped when that backpack is already
@@ -52,36 +52,6 @@
 			<xpath>Defs/PawnKindDef[defName="GW_HOI_Cadian_Officer"]/apparelRequired</xpath>
 			<value>
 				<li>GW_HOI_SmallBackpack</li>
-			</value>
-		</nomatch>
-	</Operation>
-
-	<Operation Class="PatchOperationConditional">
-		<xpath>Defs/PawnKindDef[defName="GW_HOI_Cadian_RangedTier3"]/apparelRequired/li[text()="GW_HOI_KarskinPowerBackpack"]</xpath>
-		<nomatch Class="PatchOperationAdd">
-			<xpath>Defs/PawnKindDef[defName="GW_HOI_Cadian_RangedTier3"]/apparelRequired</xpath>
-			<value>
-				<li>GW_HOI_KarskinPowerBackpack</li>
-			</value>
-		</nomatch>
-	</Operation>
-
-	<Operation Class="PatchOperationConditional">
-		<xpath>Defs/PawnKindDef[defName="GW_HOI_Cadian_KasrkinSpecialist"]/apparelRequired/li[text()="GW_HOI_KarskinPowerBackpack"]</xpath>
-		<nomatch Class="PatchOperationAdd">
-			<xpath>Defs/PawnKindDef[defName="GW_HOI_Cadian_KasrkinSpecialist"]/apparelRequired</xpath>
-			<value>
-				<li>GW_HOI_KarskinPowerBackpack</li>
-			</value>
-		</nomatch>
-	</Operation>
-
-	<Operation Class="PatchOperationConditional">
-		<xpath>Defs/PawnKindDef[defName="GW_HOI_LordGeneral"]/apparelRequired/li[text()="GW_HOI_KarskinPowerBackpack"]</xpath>
-		<nomatch Class="PatchOperationAdd">
-			<xpath>Defs/PawnKindDef[defName="GW_HOI_LordGeneral"]/apparelRequired</xpath>
-			<value>
-				<li>GW_HOI_KarskinPowerBackpack</li>
 			</value>
 		</nomatch>
 	</Operation>

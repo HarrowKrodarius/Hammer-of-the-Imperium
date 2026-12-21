@@ -317,6 +317,7 @@
             <li>GW_HOI_CadianKasrkin_FlakArmor</li>
             <li>GW_HOI_CadianKasrkin_Helmet</li>
             <li>GW_HOI_Cadian_Fatigues</li>
+            <li>GW_HOI_KarskinPowerBackpack</li>
         </apparelRequired>
     </PawnKindDef>
 
@@ -334,6 +335,51 @@
             <li>GW_HOI_CadianKasrkin_FlakArmor</li>
             <li>GW_HOI_CadianKasrkin_Helmet</li>
             <li>GW_HOI_Cadian_Fatigues</li>
+            <li>GW_HOI_KarskinPowerBackpack</li>
+        </apparelRequired>
+    </PawnKindDef>
+
+    <PawnKindDef ParentName="GW_HOI_RangedTier3">
+        <defName>GW_HOI_Cadian_KasrkinMedic</defName>
+        <label>Kasrkin medic</label>
+        <apparelTags Inherit="False">
+            <li>40kCadianGuard</li>
+        </apparelTags>
+        <weaponTags Inherit="False">
+            <li>GW_HOI_KasrkinHotShot</li>
+        </weaponTags>
+        <apparelRequired>
+            <li>GW_HOI_CadianKasrkin_FlakArmor</li>
+            <li>GW_HOI_CadianKasrkin_Helmet</li>
+            <li>GW_HOI_Cadian_Fatigues</li>
+            <li>GW_HOI_KarskinMedicalBackpack</li>
+        </apparelRequired>
+        <skills>
+            <li>
+                <skill>Medicine</skill>
+                <range>8~14</range>
+            </li>
+        </skills>
+        <!-- Always carries one of the Guard medkits (the base kinds only have a 10% chance). -->
+        <inventoryOptions>
+            <skipChance>0</skipChance>
+        </inventoryOptions>
+    </PawnKindDef>
+
+    <PawnKindDef ParentName="GW_HOI_RangedTier3">
+        <defName>GW_HOI_Cadian_KasrkinVox</defName>
+        <label>Kasrkin vox operator</label>
+        <apparelTags Inherit="False">
+            <li>40kCadianGuard</li>
+        </apparelTags>
+        <weaponTags Inherit="False">
+            <li>GW_HOI_KasrkinHotShot</li>
+        </weaponTags>
+        <apparelRequired>
+            <li>GW_HOI_CadianKasrkin_FlakArmor</li>
+            <li>GW_HOI_CadianKasrkin_Helmet</li>
+            <li>GW_HOI_Cadian_Fatigues</li>
+            <li>GW_HOI_KarskinVoxBackpack</li>
         </apparelRequired>
     </PawnKindDef>
 
@@ -347,6 +393,7 @@
             <li>GW_HOI_CadianKasrkin_FlakArmor</li>
             <li>GW_HOI_CadianKasrkin_Helmet</li>
             <li>GW_HOI_Cadian_Fatigues</li>
+            <li>GW_HOI_KarskinPowerBackpack</li>
         </apparelRequired>
     </PawnKindDef>
 
@@ -405,6 +452,7 @@
             <li>GW_HOI_Cadian_Fatigues</li>
             <li>GW_HOI_CadianKasrkin_Helmet</li>
             <li>GW_HOI_CadianKasrkin_FlakArmor</li>
+            <li>GW_HOI_KarskinPowerBackpack</li>
         </apparelRequired>
         <techHediffsChance>0.5</techHediffsChance>
         <techHediffsMoney>5800~6000</techHediffsMoney>
