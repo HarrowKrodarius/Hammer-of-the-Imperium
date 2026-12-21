@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Combat Extended: starting ammunition for the Faulty Recon scenario (GrimWorld Unofficial, GW-057).
+
+	Faulty Recon starts with Kantrael lasguns and an Agripina autogun. Combat Extended adds their ammo
+	only from its Dead Men patch folder, so with Hammer of the Imperium alone the colony starts without
+	ammo. This adds the same amounts Combat Extended uses (960 lasgun power packs, 400 8.25mm FMJ), and
+	only when the scenario has no lasgun power packs yet, so nothing doubles when Dead Men is active.
+
+	Loaded only with Combat Extended active (loadFolders: IfModActive CETeam.CombatExtended).
+-->
+<Patch>
+
+	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/ScenarioDef[defName="HOI_FaultyRecon"]/scenario/parts/li[thingDef="Ammo_LasgunPowerPack"]</xpath>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/ScenarioDef[defName="HOI_FaultyRecon"]/scenario/parts</xpath>
+			<value>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>Ammo_LasgunPowerPack</thingDef>
+					<count>960</count>
+				</li>
+				<li Class="ScenPart_StartingThing_Defined">
+					<def>StartingThing_Defined</def>
+					<thingDef>Ammo_825mmLong_FMJ</thingDef>
+					<count>400</count>
+				</li>
+			</value>
+		</nomatch>
+	</Operation>
+
+</Patch>

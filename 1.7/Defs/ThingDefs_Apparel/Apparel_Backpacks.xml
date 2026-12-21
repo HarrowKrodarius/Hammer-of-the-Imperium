@@ -251,6 +251,7 @@
 			<MedicalTendQuality>0.3</MedicalTendQuality>
 			<!-- <MedicalOperationSpeed>0.2</MedicalOperationSpeed> -->
 			<MedicalSurgerySuccessChance>0.15</MedicalSurgerySuccessChance>
+			<CarryBulk MayRequire="CETeam.CombatExtended">5</CarryBulk>
 		</equippedStatOffsets>
 		<costList>
 			<Cloth>150</Cloth>
@@ -305,6 +306,7 @@
 			<MedicalTendQuality>0.3</MedicalTendQuality>
 			<!-- <MedicalOperationSpeed>0.2</MedicalOperationSpeed> -->
 			<MedicalSurgerySuccessChance>0.15</MedicalSurgerySuccessChance>
+			<CarryBulk MayRequire="CETeam.CombatExtended">5</CarryBulk>
 		</equippedStatOffsets>
 		<stuffCategories Inherit="false" IsNull="True" />
 		<costStuffCount Inherit="false" />
