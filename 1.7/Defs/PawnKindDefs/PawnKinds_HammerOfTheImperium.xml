@@ -409,6 +409,27 @@
         <apparelTags Inherit="False">
             <li>40kCadianGuard</li>
         </apparelTags>
+        <!-- Kasrkin troopers carry hot-shot lasguns; plasma, melta, flamer and grenade launcher go to the Kasrkin specialist. -->
+        <weaponTags Inherit="False">
+            <li>GW_HOI_KasrkinHotShot</li>
+        </weaponTags>
+        <apparelRequired>
+            <li>GW_HOI_CadianKasrkin_FlakArmor</li>
+            <li>GW_HOI_CadianKasrkin_Helmet</li>
+            <li>GW_HOI_Cadian_Fatigues</li>
+        </apparelRequired>
+    </PawnKindDef>
+
+    <PawnKindDef ParentName="GW_HOI_RangedTier3">
+        <defName>GW_HOI_Cadian_KasrkinSpecialist</defName>
+        <label>Kasrkin specialist</label>
+        <apparelTags Inherit="False">
+            <li>40kCadianGuard</li>
+        </apparelTags>
+        <weaponTags Inherit="False">
+            <li>GW_HOI_SpecialWeapons</li>
+            <li>GW_HOI_CadianGrenaeLauncer</li>
+        </weaponTags>
         <apparelRequired>
             <li>GW_HOI_CadianKasrkin_FlakArmor</li>
             <li>GW_HOI_CadianKasrkin_Helmet</li>

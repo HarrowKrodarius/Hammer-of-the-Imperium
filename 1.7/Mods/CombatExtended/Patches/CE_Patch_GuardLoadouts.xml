@@ -67,6 +67,16 @@
 	</Operation>
 
 	<Operation Class="PatchOperationConditional">
+		<xpath>Defs/PawnKindDef[defName="GW_HOI_Cadian_KasrkinSpecialist"]/apparelRequired/li[text()="GW_HOI_KarskinPowerBackpack"]</xpath>
+		<nomatch Class="PatchOperationAdd">
+			<xpath>Defs/PawnKindDef[defName="GW_HOI_Cadian_KasrkinSpecialist"]/apparelRequired</xpath>
+			<value>
+				<li>GW_HOI_KarskinPowerBackpack</li>
+			</value>
+		</nomatch>
+	</Operation>
+
+	<Operation Class="PatchOperationConditional">
 		<xpath>Defs/PawnKindDef[defName="GW_HOI_LordGeneral"]/apparelRequired/li[text()="GW_HOI_KarskinPowerBackpack"]</xpath>
 		<nomatch Class="PatchOperationAdd">
 			<xpath>Defs/PawnKindDef[defName="GW_HOI_LordGeneral"]/apparelRequired</xpath>

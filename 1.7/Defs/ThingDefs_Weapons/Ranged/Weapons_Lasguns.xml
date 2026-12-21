@@ -273,6 +273,7 @@
         <weaponTags Inherit="False">
             <li>SpacerGun</li>
             <li>GW_AM_SpacerRanged</li>
+            <li>GW_HOI_KasrkinHotShot</li>
         </weaponTags>
         <verbs>
             <li>

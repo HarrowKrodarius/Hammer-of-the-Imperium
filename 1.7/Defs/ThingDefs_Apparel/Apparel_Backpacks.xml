@@ -596,7 +596,8 @@
 			<WorkSpeedGlobal>0.2</WorkSpeedGlobal>
 			<CarryingCapacity>25</CarryingCapacity>
 			<VEF_MassCarryCapacity>25</VEF_MassCarryCapacity>
-			<CarryBulk MayRequire="CETeam.CombatExtended">25</CarryBulk>
+			<CarryBulk MayRequire="CETeam.CombatExtended">35</CarryBulk>
+			<CarryWeight MayRequire="CETeam.CombatExtended">20</CarryWeight>
 		</equippedStatOffsets>
 		<stuffCategories Inherit="false" IsNull="True" />
 		<costStuffCount Inherit="false" />
